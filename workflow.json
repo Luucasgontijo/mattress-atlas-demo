@@ -1,0 +1,54 @@
+{
+  "id": "ogsMattressAtlas01",
+  "name": "Mattress Atlas \u00b7 Build monthly capture",
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "nodes": [
+    {
+      "id": "atlas-start",
+      "name": "Start capture",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "atlas-build",
+      "name": "Discover themes and rebuild evidence index",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        320,
+        0
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:18342/rebuild",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\"capture\": \"capture-2026-11\", \"rediscover\": false}",
+        "options": {
+          "timeout": 600000
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Start capture": {
+      "main": [
+        [
+          {
+            "node": "Discover themes and rebuild evidence index",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}
