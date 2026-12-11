@@ -1,0 +1,15 @@
+{
+ "chunks": 2586,
+ "total_chunks": 6905,
+ "test_chunks": 60,
+ "test_identical": 58,
+ "test_phrases_macbook": 79,
+ "test_phrases_mac_mini": 82,
+ "test_phrases_shared": 78,
+ "model": "qwen2.5:7b (same file as the MacBook)",
+ "script": "analysis/n8n_helper.py",
+ "logs": [
+  "analysis/n8n_helper_chunks.jsonl",
+  "analysis/n8n_helper_compare.jsonl"
+ ]
+}

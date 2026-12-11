@@ -4,7 +4,7 @@
    validation.json (sample checks) and, on demand, evidence.json (the quoted passage behind each tag).
    Nothing is typed in: the HTML only holds fallbacks for readers without JavaScript. */
 (async function () {
-  const VER = '?v=2026-12-11m';
+  const VER = '?v=2026-12-11n';
   const $ = s => document.querySelector(s);
   const $$ = s => [...document.querySelectorAll(s)];
   const fmt = n => Number(n).toLocaleString('en-US');
@@ -333,17 +333,22 @@
     const pat = n => n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/[-\s]+/g, '[-\\s]?');
     const names = [...A.brands.map(b => b.name), ...Object.keys(A.retail || {})];
     const common = new Set(['Bear', 'Owl', 'Plank', 'Titan', 'Birch', 'Emma', 'Spindle', 'Cocoon', 'Siena', 'Lull', 'Purple', 'Avocado', 'Big Fig', 'Vaya', 'Layla', 'Puffy']);
-    const brandRx = [new RegExp(`\\b(?:${names.filter(n => !common.has(n)).map(pat).join('|')})\\b`, 'i'),
-      new RegExp(`\\b(?:${names.filter(n => common.has(n)).map(pat).join('|')})\\b`)];
+    const brandRx = [new RegExp(`\\b(?:${names.filter(n => !common.has(n)).map(pat).join('|')})s?\\b`, 'i'),   // "WinkBeds" too
+      new RegExp(`\\b(?:${names.filter(n => common.has(n)).map(pat).join('|')})s?\\b`)];
+    // A phrase that spells out a website the answers cite ("Sleepopolis", "Sleep Like the Dead") is a name too.
+    const flat = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '');
+    const plain = new Set(['mattress', 'mattresses', 'sleep', 'pillow', 'bedding', 'reviews']);   // site names that are ordinary words
+    const siteNames = new Set((A.sites || []).map(s => flat(s.site.replace(/^www\./, '').split('.')[0])).filter(n => n.length > 4 && !plain.has(n)));
+    const isSite = ph => { const f = flat(ph); return siteNames.has(f) || siteNames.has('the' + f) || siteNames.has(f.replace(/^the/, '')); };
     const miss = {};
     let covered = 0, named = 0;
     for (const ph of phrases) {
       if (tests.some(r => r.test(ph))) covered++;
-      else if (brandRx.some(r => r.test(ph))) named++;
+      else if (brandRx.some(r => r.test(ph)) || isSite(ph)) named++;
       else { const k = ph.toLowerCase().replace(/\s+/g, ' ').slice(0, 60); miss[k] = (miss[k] || 0) + 1; }
     }
-    const helper = help && help.chunks ? ` The Mac mini read ${fmt(help.chunks)} of those chunks with the same model file, prompt and check, to finish sooner${help.test_chunks ? `; on ${fmt(help.test_chunks)} chunks read on both machines, ${fmt(help.test_identical)} came back identical and ${fmt(help.test_phrases_shared)} of the MacBook’s ${fmt(help.test_phrases_macbook)} phrases were named by both, since the same model on a different chip can word a phrase differently` : ''}.` : '';
-    $('#n8nCheck').innerHTML = `<h4>1 · n8n discovery run (MacBook${help && help.chunks ? ' + Mac mini' : ''})</h4><p class="note">Qwen 2.5 7B, called by n8n through LiteLLM, read ${fmt(d.chunks)} chunks of ${fmt(d.answers)} answers and named ${fmt(phrases.length)} buying phrases found word for word in the text.${helper} <b>${pct(covered, phrases.length)}%</b> fall under one of the ${T.length} themes and <b>${pct(named, phrases.length)}%</b> are brand, product or store names, which the Brands section counts. The rest is a long tail: no other phrase was named more than ${fmt(ranked(miss)[0]?.[1] || 0)} times. The most frequent of those:</p>
+    const helper = help && help.chunks ? ` n8n on the MacBook read ${fmt(d.chunks - help.chunks)} of them through LiteLLM; the Mac mini read the other ${fmt(help.chunks)} with the same model file, prompt and check, to finish sooner${help.test_chunks ? `; on ${fmt(help.test_chunks)} chunks read on both machines, ${fmt(help.test_identical)} came back identical and ${fmt(help.test_phrases_shared)} of the MacBook’s ${fmt(help.test_phrases_macbook)} phrases were named by both, since the same model on a different chip can word a phrase differently` : ''}.` : '';
+    $('#n8nCheck').innerHTML = `<h4>1 · n8n discovery run (MacBook${help && help.chunks ? ' + Mac mini' : ''})</h4><p class="note">Qwen 2.5 7B${help && help.chunks ? '' : ', called by n8n through LiteLLM,'} read ${fmt(d.chunks)} chunks of ${fmt(d.answers)} answers and named ${fmt(phrases.length)} buying phrases found word for word in the text.${helper} <b>${pct(covered, phrases.length)}%</b> fall under one of the ${T.length} themes and <b>${pct(named, phrases.length)}%</b> are names: brands, products and stores, which the Brands section counts, or websites the answers cite, such as Sleepopolis. The rest is a long tail: no other phrase was named more than ${fmt(ranked(miss)[0]?.[1] || 0)} times. The most frequent of those:</p>
       <ul class="cross">${ranked(miss).slice(0, 12).map(([k, n]) => `<li><span>${esc(k)}</span><span>${fmt(n)}</span></li>`).join('')}</ul>`;
   }
   n8nBlock(null);

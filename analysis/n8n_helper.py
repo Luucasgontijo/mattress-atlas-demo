@@ -121,7 +121,9 @@ def save(row, findings, review):
 
 
 def compare(n):
-    rows = json.loads(sql(CHUNK_SQL.format(done='NOT NULL', order='random()', limit=n)))
+    mine = {(c['question_id'], c['engine'], c['part_no']) for c in map(json.loads, LOG.open())} if LOG.exists() else set()
+    rows = [r for r in json.loads(sql(CHUNK_SQL.format(done='NOT NULL', order='random()', limit=n * 3)))
+            if (r['question_id'], r['engine'], r['part_no']) not in mine][:n]  # only chunks the MacBook saved
     keys = ','.join(f"('{r['question_id']}','{r['engine']}','{r['source_hash']}',{int(r['part_no'])})" for r in rows)
     stored = {(s['question_id'], s['engine'], s['part_no']): s for s in json.loads(sql(
         f"SELECT json_agg(json_build_object('question_id',question_id,'engine',engine,'part_no',part_no,'findings',findings,'review',review)) "
