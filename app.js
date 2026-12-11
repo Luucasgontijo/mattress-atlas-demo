@@ -4,7 +4,7 @@
    validation.json (sample checks) and, on demand, evidence.json (the quoted passage behind each tag).
    Nothing is typed in: the HTML only holds fallbacks for readers without JavaScript. */
 (async function () {
-  const VER = '?v=2026-12-11i';
+  const VER = '?v=2026-12-11j';
   const $ = s => document.querySelector(s);
   const $$ = s => [...document.querySelectorAll(s)];
   const fmt = n => Number(n).toLocaleString('en-US');
@@ -167,12 +167,12 @@
         <div><b>${fmt(askedBack)}</b>answers ask the shopper about it</div>
       </div>
       <p class="check">${v && v.judged ? `Sample check: <b>${v.yes} of ${v.judged}</b> random matches confirmed by a reviewer.` : ''} ${brandLine}</p>
-      <ol class="quotes" id="quoteList"><li class="who">Loading quotes…</li></ol>
-      <nav class="pager" id="quotePager" aria-label="Quote pages" hidden></nav>
       <details><summary>How this theme is matched</summary>
         <p class="note">An answer counts once if any of these phrases appears in its text (case ignored, whole words). Headings the answers themselves use for it: ${t.labels.slice(0, 6).map(l => '“' + esc(l[0]) + '”').join(', ') || 'none common'}.</p>
         <ul class="patterns">${t.patterns.map(p => `<li>${esc(p)}</li>`).join('')}</ul>
-      </details>`;
+      </details>
+      <ol class="quotes" id="quoteList" tabindex="0" aria-label="Quotes for this theme"><li class="who">Loading quotes…</li></ol>
+      <nav class="pager" id="quotePager" aria-label="Quote pages" hidden></nav>`;
     const ev = await loadEvidence().catch(() => null);
     if (current !== t.id) return;
     const list = $('#quoteList');
@@ -193,7 +193,7 @@
       list.innerHTML = hits.slice(from, from + per).map(quote).join('') || '<li class="who">No answer in this view raises this theme.</li>';
       pager(nav, quotePage, pages, go, `Quotes ${fmt(from + 1)}–${fmt(Math.min(from + per, hits.length))} of ${fmt(hits.length)}`);
     };
-    const go = p => { const above = list.getBoundingClientRect().top < 72; show(p); if (above) list.scrollIntoView({ block: 'start' }); };
+    const go = p => { show(p); list.scrollTop = 0; };
     show(quotePage);
   }
   fEngine.addEventListener('change', () => { quotePage = 1; renderThemes(); });
@@ -231,19 +231,27 @@
         <span>${esc(x.name)}<small>${fmt(x.n)} answers</small></span>
         <span class="pair"><span class="track lead1"><i style="width:${(100 * x.lead[1] / x.n) / maxShare}%"></i></span><span><b>${esc(x.lead[0])}</b> ${pct1(x.lead[1], x.n)}%</span>
         <span class="track lead2"><i style="width:${(100 * x.second[1] / x.n) / maxShare}%"></i></span><span>${esc(x.second[0])} ${pct1(x.second[1], x.n)}%</span></span></div>`;
-    const LEAD_PER = 7, leadPages = Math.ceil(list.length / LEAD_PER);
-    let leadMin = 0; // tallest page so far, so the page buttons stay put on a shorter last page
-    addEventListener('resize', () => { leadMin = 0; }, { passive: true });
+    const LEAD_PER = 7, leadPages = Math.ceil(list.length / LEAD_PER), chart = $('#leaderChart');
+    let leadPage = 1;
+    const renderLead = p => { const from = (p - 1) * LEAD_PER; chart.innerHTML = list.slice(from, from + LEAD_PER).map(leadRow).join(''); return from; };
     const showLead = p => {
-      const from = (p - 1) * LEAD_PER, chart = $('#leaderChart');
-      chart.innerHTML = list.slice(from, from + LEAD_PER).map(leadRow).join('');
-      chart.style.minHeight = '';
-      leadMin = Math.max(leadMin, chart.offsetHeight);
-      chart.style.minHeight = leadMin + 'px';
+      leadPage = p;
+      const from = renderLead(p);
+      chart.scrollTop = 0;
       pager($('#leaderPager'), p, leadPages, showLead, `Subjects ${from + 1}–${Math.min(from + LEAD_PER, list.length)} of ${list.length}, largest first`);
     };
-    showLead(1);
-    $('#leaderNote').textContent = `${themeBrand.filter(x => x.n < MIN_THEME).map(x => x.name).join(', ')} have fewer than ${MIN_THEME} answers to questions without a brand and are left out.`;
+    // On phones the chart is held at its tallest page, so the page buttons never move.
+    const fitLead = () => {
+      let max = 0;
+      chart.style.setProperty('--lead-min', '0px');
+      for (let p = 1; p <= leadPages; p++) { renderLead(p); max = Math.max(max, Math.ceil(chart.getBoundingClientRect().height)); }
+      chart.style.setProperty('--lead-min', max + 'px');
+      showLead(leadPage);
+    };
+    fitLead();
+    let fitTimer;
+    addEventListener('resize', () => { clearTimeout(fitTimer); fitTimer = setTimeout(fitLead, 150); }, { passive: true });
+    $('#leaderNote').textContent = `Left out, under ${MIN_THEME} answers: ${themeBrand.filter(x => x.n < MIN_THEME).map(x => x.name).join(', ')}.`;
     const pages = A.own_sites.flatMap(o => o.pages.map(([title, n]) => [title, n, o.site])).sort((a, b) => b[1] - a[1]).slice(0, 8);
     $('#sitePages').innerHTML = pages.map(([title, n, site]) => `<li><span>${esc(title)}<small>${esc(site)}</small></span><b>${n}</b></li>`).join('');
     $('#ownTable').innerHTML = '<thead><tr><th>Brand site</th><th>Cited in</th><th>Brand named</th></tr></thead><tbody>' +

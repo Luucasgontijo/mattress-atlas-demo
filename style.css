@@ -121,6 +121,24 @@ mark{background:var(--citron);color:var(--ink);padding:0 2px}
 .dark mark{background:transparent;color:var(--citron);text-decoration:underline 2px;text-underline-offset:4px;padding:0}
 .textbtn{display:inline-flex;align-items:center;gap:10px;margin-top:14px;padding:10px 16px;background:transparent;color:inherit;border:1px solid currentColor;font-size:16px}
 .textbtn:hover,.textbtn:focus-visible{background:var(--paper-ink);color:var(--paper);border-color:var(--paper-ink)}
+/* Paged boxes: fixed height, the list scrolls inside, the page buttons stay at the bottom. */
+#themeDetail .quotes,.leadbox #leaderChart{overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
+#themeDetail .quotes{border-bottom:1px solid var(--line)}
+@media (min-width:1001px){
+  .theme-layout{align-items:stretch}
+  #themeDetail{position:relative;top:auto;contain:size;display:flex;flex-direction:column}
+  #themeDetail>*{flex:none}
+  #themeDetail .quotes{flex:1 1 0;min-height:0}
+  #brands .brand-grid{grid-template-rows:auto auto 1fr;row-gap:0}
+  #brands .brand-grid>div{display:grid;grid-row:span 3;grid-template-rows:subgrid;align-content:start}
+  .leadbox{display:flex;flex-direction:column;contain:size;min-height:0}
+  .leadbox #leaderChart{flex:1 1 0;min-height:0}
+  .leadbox .pager{flex:none}
+}
+@media (max-width:1000px){
+  #themeDetail .quotes{height:min(62vh,540px)}
+  .leadbox #leaderChart{min-height:var(--lead-min,0)}
+}
 .pager{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin-top:16px}
 .pager button{min-width:36px;height:36px;padding:0 8px;background:transparent;color:var(--paper-ink);border:1px solid var(--line);font:500 14px/1 var(--mono)}
 .pager button:hover:not(:disabled),.pager button:focus-visible{background:var(--paper-ink);color:var(--paper);border-color:var(--paper-ink)}
@@ -160,7 +178,7 @@ summary{cursor:pointer;font-weight:600;font-size:16px}
 .brandrow.casper .track i{background:var(--coral-ink)}
 .brandrow b{font:500 15px var(--mono);text-align:right}
 .brandrow small{font:12px var(--mono);color:var(--mute-ink);text-align:right;white-space:nowrap}
-.leadrow{display:grid;grid-template-columns:minmax(9em,13em) 1fr;align-items:center;gap:14px;padding:7px 0;border-top:1px solid var(--line);font-size:15px}
+.leadrow{display:grid;grid-template-columns:minmax(9em,13em) 1fr;align-items:center;gap:14px;padding:6px 0;border-top:1px solid var(--line);font-size:15px}
 .leadrow small{display:block;font:12px var(--mono);color:var(--mute-ink)}
 .leadrow .pair{display:grid;grid-template-columns:minmax(0,1fr) 10.5rem;align-items:center;column-gap:10px;row-gap:5px}
 .leadrow .pair .track{height:8px}
