@@ -1,0 +1,482 @@
+{
+ "passages": {
+  "position:q_1e3c0853879aefe4d6f474dc:c": {
+   "v": "yes"
+  },
+  "position:q_5439a5a8b59864fda53e52d3:g": {
+   "v": "yes"
+  },
+  "position:q_efb6f60f27d869beca1c1feb:g": {
+   "v": "yes"
+  },
+  "position:q_543fed24bf72ca53d4e4e948:c": {
+   "v": "yes"
+  },
+  "position:q_86c711e2d07ab6d632a856d1:g": {
+   "v": "yes"
+  },
+  "position:q_a60ca50333e8cee7835cfa2c:c": {
+   "v": "yes"
+  },
+  "position:q_43067029847f3bd307c93606:g": {
+   "v": "yes"
+  },
+  "position:q_15511322649eb3f88f2fd7e8:g": {
+   "v": "yes"
+  },
+  "position:q_640c5e7ca5c84c235ccd86f3:g": {
+   "v": "yes"
+  },
+  "position:q_52db587828f8352a83293f4e:g": {
+   "v": "yes"
+  },
+  "position:q_92efb998ffaf83718e8e1f2c:g": {
+   "v": "yes"
+  },
+  "position:q_0d9111b324cb035a2283ffc9:c": {
+   "v": "yes"
+  },
+  "position:q_08864ce94fea226c9e9f4f81:g": {
+   "v": "yes"
+  },
+  "position:q_ff0d5c030d43a57f74beba49:g": {
+   "v": "yes"
+  },
+  "position:q_c76eae91002f46ce5e5bf0ee:c": {
+   "v": "yes"
+  },
+  "position:q_74955f1a5b14c2c8f6d2e029:g": {
+   "v": "yes"
+  },
+  "position:q_0a36734db03ff4fbe1fa068e:c": {
+   "v": "yes"
+  },
+  "position:q_6bd8c03bfd367aa07c3ef5f5:g": {
+   "v": "yes"
+  },
+  "position:q_91e693b56783ec6b439a24a9:c": {
+   "v": "yes"
+  },
+  "position:q_a07aa5ad83f7d0639dc34fe4:g": {
+   "v": "yes"
+  },
+  "firmness:q_06c5229faa1035eaf802eb29:c": {
+   "v": "yes"
+  },
+  "firmness:q_85b520eb2dbf9a1f8a825972:c": {
+   "v": "yes"
+  },
+  "firmness:q_3f605fb2979f461e02771304:c": {
+   "v": "yes"
+  },
+  "firmness:q_23652b90f6c415dac452d019:c": {
+   "v": "yes"
+  },
+  "firmness:q_f3ac1ecd57134a5462128bbe:g": {
+   "v": "yes"
+  },
+  "firmness:q_bfe7afd51b9e3644b648a9d9:c": {
+   "v": "yes"
+  },
+  "firmness:q_a589b2253efdfa5e228cfd24:g": {
+   "v": "yes"
+  },
+  "firmness:q_4e824a1beb21c4f0502cec5f:c": {
+   "v": "yes"
+  },
+  "firmness:q_461e4f4c9565c16b48ee5aa4:c": {
+   "v": "yes"
+  },
+  "firmness:q_0af713c7617e91a7768911db:c": {
+   "v": "yes"
+  },
+  "firmness:q_0b369111095815a2c76f93a9:c": {
+   "v": "yes"
+  },
+  "firmness:q_52c63d0cb1829a52cb9320d5:c": {
+   "v": "no",
+   "why": "'Firmer' describes support foam durability, not mattress feel"
+  },
+  "firmness:q_f717a46fb570dd07387472ab:c": {
+   "v": "yes"
+  },
+  "firmness:q_592cce5a5945049ccbb41e79:c": {
+   "v": "yes"
+  },
+  "firmness:q_e0784ef319cecfb054d7a724:c": {
+   "v": "yes"
+  },
+  "firmness:q_a31b41077b4501142d5705ac:g": {
+   "v": "yes"
+  },
+  "firmness:q_8bc084b36b2bd0d4a3bd2f70:g": {
+   "v": "yes"
+  },
+  "firmness:q_63cec24af2e81861de002190:c": {
+   "v": "yes"
+  },
+  "firmness:q_10f2e240d9933fe95126f97d:c": {
+   "v": "yes"
+  },
+  "firmness:q_ff7034061be7a3e9b23e6aab:g": {
+   "v": "yes"
+  },
+  "materials:q_1fce6bac941305e7674f9dfc:c": {
+   "v": "unclear",
+   "why": "'Type of mattress' heading; could mean firmness or construction"
+  },
+  "materials:q_1090ff1dfaf9f6bfa380a4c2:c": {
+   "v": "yes"
+  },
+  "materials:q_744d4aff26221917096e075b:g": {
+   "v": "yes"
+  },
+  "materials:q_bfb4bd8464984354bb2deb20:c": {
+   "v": "yes"
+  },
+  "materials:q_c5c7e884540026134a643f9b:c": {
+   "v": "yes"
+  },
+  "materials:q_c84c75d4c825e38db68845ec:g": {
+   "v": "yes"
+  },
+  "materials:q_cdc15bc80d4cb5e78c0c9bb8:g": {
+   "v": "yes"
+  },
+  "materials:q_5222b3385d369f5b95470f05:c": {
+   "v": "yes"
+  },
+  "materials:q_3fc55eda0fb0d8ffbc7d9db9:g": {
+   "v": "yes"
+  },
+  "materials:q_7ab0ed307795e33b5a09e30b:g": {
+   "v": "no",
+   "why": "Emotional reassurance; 'fabric and springs' not about mattress construction"
+  },
+  "materials:q_9b7f70208c229725a6de5f76:g": {
+   "v": "yes"
+  },
+  "materials:q_a79b16be4c9383d2269b1f5e:g": {
+   "v": "yes"
+  },
+  "materials:q_4722b55bd5bca1b3eb2204f4:c": {
+   "v": "yes"
+  },
+  "materials:q_229e0a69e771510101ed336b:c": {
+   "v": "yes"
+  },
+  "materials:q_52313d8d6bbfeabf9c7fa5a9:g": {
+   "v": "yes"
+  },
+  "materials:q_a07aa5ad83f7d0639dc34fe4:c": {
+   "v": "yes"
+  },
+  "materials:q_379d9d0d3bf98c108d748caa:c": {
+   "v": "yes"
+  },
+  "materials:q_095414bcfaaa44e06576bb32:c": {
+   "v": "yes"
+  },
+  "materials:q_c76eae91002f46ce5e5bf0ee:c": {
+   "v": "yes"
+  },
+  "materials:q_74955f1a5b14c2c8f6d2e029:c": {
+   "v": "yes"
+  },
+  "weight:q_1e3c0853879aefe4d6f474dc:c": {
+   "v": "no",
+   "why": "Weight distribution for pressure, not sleeper's weight"
+  },
+  "weight:q_3ac22b57c070e4d4ae6b1ec2:g": {
+   "v": "no",
+   "why": "Body weight used for break-in, not sleeper weight class"
+  },
+  "weight:q_469ecc15dc8d3ecea130ede6:c": {
+   "v": "no",
+   "why": "Foam compressing under any body, not heavier/lighter sleepers"
+  },
+  "weight:q_0cd8ff26542baf36f50b1de6:g": {
+   "v": "yes"
+  },
+  "weight:q_74e79320ee4abc8393cbbb1a:g": {
+   "v": "yes"
+  },
+  "weight:q_bc6dec85a1467d982a5ff62a:c": {
+   "v": "yes"
+  },
+  "weight:q_45c0c7ff85401e00104ccd64:g": {
+   "v": "no",
+   "why": "Distributing body weight evenly, not sleeper weight"
+  },
+  "weight:q_48a91ab9d10a343aec028b66:g": {
+   "v": "yes"
+  },
+  "weight:q_16b1f9ec7546a00f138d68ff:g": {
+   "v": "yes"
+  },
+  "weight:q_4ff95513dedc69add76bb419:g": {
+   "v": "yes"
+  },
+  "weight:q_f599c3c2501d245617ee4684:c": {
+   "v": "yes"
+  },
+  "weight:q_f96d29fd38f6bf29996b221b:c": {
+   "v": "yes"
+  },
+  "weight:q_79a5e84a8058f5c08c4b67d9:g": {
+   "v": "no",
+   "why": "Heaving body weight when rolling over, about pain"
+  },
+  "weight:q_61367cb2a4f118d1f37c4357:c": {
+   "v": "no",
+   "why": "Weight distribution causing stiffness, not sleeper weight"
+  },
+  "weight:q_40cf9491435528df0e73c777:c": {
+   "v": "no",
+   "why": "Pressure-distribution test, not sleeper weight"
+  },
+  "weight:q_76b9bebe96bcb6a541443068:g": {
+   "v": "no",
+   "why": "Sitting weight on adjustable base hinges"
+  },
+  "weight:q_ec0cd743760937ff5deba05a:c": {
+   "v": "no",
+   "why": "Weight distribution benefit, not sleeper weight"
+  },
+  "weight:q_a31b41077b4501142d5705ac:c": {
+   "v": "yes"
+  },
+  "weight:q_f0da8159931bcef464c15e26:c": {
+   "v": "no",
+   "why": "Foam compressing under body generally, not weight class"
+  },
+  "weight:q_f599c3c2501d245617ee4684:g": {
+   "v": "yes"
+  },
+  "price:q_a693737f2879892fd894a210:g": {
+   "v": "yes"
+  },
+  "price:q_09a59bf94e9cfa6cd1a49dd9:c": {
+   "v": "yes"
+  },
+  "price:q_aa486976383bda7d7768cef6:g": {
+   "v": "yes"
+  },
+  "price:q_10e61fb8731804c111429597:c": {
+   "v": "yes"
+  },
+  "price:q_7c6147e50c39599140459513:c": {
+   "v": "yes"
+  },
+  "price:q_5b69e2b87e5e10efd3056482:c": {
+   "v": "yes"
+  },
+  "price:q_5eb16a2d0fa46b08c0b820c2:c": {
+   "v": "yes"
+  },
+  "price:q_e50ff0f9c2e3c756170d352e:g": {
+   "v": "yes"
+  },
+  "price:q_27259f0cf2aa7b721e85ed10:c": {
+   "v": "yes"
+  },
+  "price:q_e0b73423b6bce8c116b775e4:c": {
+   "v": "yes"
+  },
+  "price:q_9cf8c3e239cd429c80a8f595:c": {
+   "v": "yes"
+  },
+  "price:q_a64de2086b5fb1532b574dab:g": {
+   "v": "yes"
+  },
+  "price:q_542f02e581e898b94c18e814:c": {
+   "v": "yes"
+  },
+  "price:q_11dc9348c7fd1a394c936cb3:c": {
+   "v": "yes"
+  },
+  "price:q_a913f5f9bc9fbf612cb0484a:g": {
+   "v": "yes"
+  },
+  "price:q_8da1a251d932fb7e97deb30f:g": {
+   "v": "yes"
+  },
+  "price:q_461e4f4c9565c16b48ee5aa4:c": {
+   "v": "yes"
+  },
+  "price:q_7aa530dd359ac5616c8c12e2:c": {
+   "v": "yes"
+  },
+  "price:q_b75a58b505c0c9bae7f6d43c:c": {
+   "v": "yes"
+  },
+  "price:q_03569a3c9332fd6b038565a4:g": {
+   "v": "yes"
+  },
+  "pain:q_95f0672ff796cc8560f19e00:g": {
+   "v": "yes"
+  },
+  "pain:q_5b69e2b87e5e10efd3056482:g": {
+   "v": "yes"
+  },
+  "pain:q_fe147cf32454a12d650ace34:g": {
+   "v": "yes"
+  },
+  "pain:q_ced8d96189c3d18964d75c17:g": {
+   "v": "yes"
+  },
+  "pain:q_9bc89ce0fbbfc23e2edf589f:g": {
+   "v": "yes"
+  },
+  "pain:q_b0301e0cd32b5cd6b7c53d75:c": {
+   "v": "yes"
+  },
+  "pain:q_f40143a5843cdc72ea5af072:c": {
+   "v": "yes"
+  },
+  "pain:q_640c5e7ca5c84c235ccd86f3:g": {
+   "v": "yes"
+  },
+  "pain:q_b4ce82c8062df428ab31950e:c": {
+   "v": "yes"
+  },
+  "pain:q_73a30bcf572af35f352ab061:g": {
+   "v": "yes"
+  },
+  "pain:q_ecce5d2b411494c07d82ee46:g": {
+   "v": "yes"
+  },
+  "pain:q_63b6ace4f339d016674389dd:g": {
+   "v": "yes"
+  },
+  "pain:q_3a8ceef6b6eebb5cb4581a68:g": {
+   "v": "yes"
+  },
+  "pain:q_d5329b4193fba434a412449f:c": {
+   "v": "no",
+   "why": "Injury from adjustable bed misuse, not pain condition"
+  },
+  "pain:q_e3cbd69f6a21f784444e492d:g": {
+   "v": "yes"
+  },
+  "pain:q_ff389d957e3ff25d0f38fd80:g": {
+   "v": "yes"
+  },
+  "pain:q_09a59bf94e9cfa6cd1a49dd9:g": {
+   "v": "yes"
+  },
+  "pain:q_ce64aff405c72f437fdf27db:c": {
+   "v": "yes"
+  },
+  "pain:q_34b5808bb6ffbb6dfe8ca843:g": {
+   "v": "yes"
+  },
+  "pain:q_e54f31ef36dd71dcf668c684:c": {
+   "v": "yes"
+  },
+  "pressure:q_5e16692b00ae875dcee5f5dc:g": {
+   "v": "yes"
+  },
+  "pressure:q_5e7c5433e01d8bf7cb11c500:g": {
+   "v": "yes"
+  },
+  "pressure:q_94eae8a4dcbcc6122cbb3b1e:g": {
+   "v": "yes"
+  },
+  "pressure:q_cdde7f0d2210aff4bf861408:g": {
+   "v": "yes"
+  },
+  "pressure:q_5d826397657514ec911dfe81:c": {
+   "v": "yes"
+  },
+  "pressure:q_94eae8a4dcbcc6122cbb3b1e:c": {
+   "v": "yes"
+  },
+  "pressure:q_02fcbebb8950b2020aacd42a:g": {
+   "v": "yes"
+  },
+  "pressure:q_6a84af797e1f06902f7f1a4b:g": {
+   "v": "yes"
+  },
+  "pressure:q_f67c4a4f47456a790ffb5fe8:c": {
+   "v": "yes"
+  },
+  "pressure:q_305cd6c2a2b793aebdfc87e3:g": {
+   "v": "no",
+   "why": "Contouring mentioned only as cause of heat retention"
+  },
+  "pressure:q_8baa07d90a09a2e5276c4f1a:c": {
+   "v": "yes"
+  },
+  "pressure:q_54aa7bc653a41add3d78aa8f:c": {
+   "v": "yes"
+  },
+  "pressure:q_ae606022920a681447d4a810:g": {
+   "v": "no",
+   "why": "Break-in softening, not pressure relief"
+  },
+  "pressure:q_17ad9394218e4d6f3612f694:c": {
+   "v": "yes"
+  },
+  "pressure:q_c8765fce754bce83124e53e4:c": {
+   "v": "yes"
+  },
+  "pressure:q_003957b1cb9d9e1cefaebbf5:g": {
+   "v": "yes"
+  },
+  "pressure:q_6aed98b69aa6caed6f1eab94:g": {
+   "v": "yes"
+  },
+  "pressure:q_4abeee28a3ed2187738cdec0:c": {
+   "v": "yes"
+  },
+  "pressure:q_8d981ed4d2563f63abec3ea8:c": {
+   "v": "yes"
+  },
+  "pressure:q_3aae291b6b077b4c29e77dc7:c": {
+   "v": "yes"
+  },
+  "spine:q_bfe5822ab6494f0fed92b71f:c": {
+   "v": "yes"
+  },
+  "spine:q_27d9010365a6f23c8256dd91:c": {
+   "v": "no",
+   "why": "Support boards for the mattress, not spinal support"
+  },
+  "spine:q_25b52fcd0589846bc00760ac:g": {
+   "v": "yes"
+  },
+  "spine:q_54915c067938a1177af24cf7:g": {
+   "v": "yes"
+  },
+  "spine:q_dd19d6e6f59e69afbe70c037:g": {
+   "v": "no",
+   "why": "'Alignment' means sales holiday timing"
+  },
+  "spine:q_2499ac93c37523ef97895c31:g": {
+   "v": "yes"
+  },
+  "spine:q_fdc461dd47403b3828224318:g": {
+   "v": "yes"
+  },
+  "spine:q_225c4c654da36295ce349972:c": {
+   "v": "yes"
+  },
+  "spine:q_2a0d6c95a5c75b558e21f370:c": {
+   "v": "no",
+   "why": "Foundation supporting mattress, not spinal support"
+  },
+  "spine:q_858882971f905e61376bdc24:g": {
+   "v": "yes"
+  },
+  "spine:q_1b839088461020d3555876ea:c": {
+   "v": "yes"
+  },
+  "spine:q_cc4a659b5e6a5c518c128017:c": {
+   "v": "yes"
+  },
+  "spine:q_807646648cbddd4ceefb3e7b:c": {
+   "v": "yes"
+  }
+ }
+}

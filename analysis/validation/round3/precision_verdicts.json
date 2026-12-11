@@ -1,0 +1,263 @@
+{
+ "passages": {
+  "weight:q_20a8d1ff97c36128d29ac84c:c": {
+   "v": "yes"
+  },
+  "weight:q_92efb998ffaf83718e8e1f2c:g": {
+   "v": "yes"
+  },
+  "weight:q_19f7cdbfc12dd850701fdd68:c": {
+   "v": "no",
+   "why": "Generic mechanics of foam compressing under weight, not sleeper weight"
+  },
+  "weight:q_469ecc15dc8d3ecea130ede6:c": {
+   "v": "no",
+   "why": "Generic foam compression under weight, not sleeper weight needs"
+  },
+  "weight:q_6246673fb6a7210ab4c6b21c:g": {
+   "v": "yes"
+  },
+  "weight:q_7f315840e66ed4e19f920e1f:g": {
+   "v": "yes"
+  },
+  "weight:q_a0048b2941a8deba8d89c82d:g": {
+   "v": "yes"
+  },
+  "weight:q_18dd876ab65ecf1fcd90f36a:g": {
+   "v": "unclear",
+   "why": "Vague 'various body types' product claim; weight not clearly discussed"
+  },
+  "weight:q_94eae8a4dcbcc6122cbb3b1e:c": {
+   "v": "yes"
+  },
+  "weight:q_59467d7629f38c2a6c4a76ef:c": {
+   "v": "yes"
+  },
+  "weight:q_716b6cb002abc738c4d959be:g": {
+   "v": "yes"
+  },
+  "weight:q_98e6deb65c31ea152c54ba4e:g": {
+   "v": "yes"
+  },
+  "weight:q_94206fdb7fba38a42b4060bd:c": {
+   "v": "yes"
+  },
+  "weight:q_8948aa56597d1ba1152a6de1:c": {
+   "v": "yes"
+  },
+  "weight:q_10c498237d6e4a44c8fbf6aa:g": {
+   "v": "yes"
+  },
+  "weight:q_5e16692b00ae875dcee5f5dc:c": {
+   "v": "yes"
+  },
+  "weight:q_7bed6d06094e6f121b547895:g": {
+   "v": "no",
+   "why": "Weight on layers when flipping; generic mechanics, not sleeper weight"
+  },
+  "weight:q_c82eb9c2444842d11a23e392:c": {
+   "v": "no",
+   "why": "Generic compression under weight, not heavier/lighter sleeper needs"
+  },
+  "weight:q_0de92a3a1f2e55a75f188a5f:c": {
+   "v": "yes"
+  },
+  "weight:q_0e14b85ed0a4539f2d4464d8:c": {
+   "v": "yes"
+  },
+  "spine:q_e3f7e616223e11d1ce340fc3:g": {
+   "v": "yes"
+  },
+  "spine:q_1be97dd195c6ef57a09b684a:g": {
+   "v": "yes"
+  },
+  "spine:q_eed166438ace0184f8652337:g": {
+   "v": "yes"
+  },
+  "spine:q_cdbc5e0298212494fcf66f13:c": {
+   "v": "yes"
+  },
+  "spine:q_2cc10f0b34cbfdae88904699:g": {
+   "v": "yes"
+  },
+  "spine:q_30a6bd8df087b7c7eb2f81ac:c": {
+   "v": "yes"
+  },
+  "spine:q_a9e6978a18d53d0cfe99d4cb:g": {
+   "v": "yes"
+  },
+  "spine:q_a8326b3aaa3fab1496b6934d:g": {
+   "v": "yes"
+  },
+  "spine:q_d5d43ac759eda60c97c27c49:c": {
+   "v": "yes"
+  },
+  "spine:q_e0784ef319cecfb054d7a724:g": {
+   "v": "yes"
+  },
+  "spine:q_675249e6077e5be13a9bdd58:g": {
+   "v": "yes"
+  },
+  "spine:q_ec20d32988abacc9bced5817:c": {
+   "v": "yes"
+  },
+  "spine:q_19a233b2ebcbeb508f7b56c6:g": {
+   "v": "no",
+   "why": "Spinal alignment from pillows, not mattress choice"
+  },
+  "spine:q_69f878f3388d7c95dd833162:c": {
+   "v": "yes"
+  },
+  "spine:q_6b2d312619ac1413aa80a714:c": {
+   "v": "yes"
+  },
+  "spine:q_7e8c4b3a9eba762cbba5efe6:g": {
+   "v": "yes"
+  },
+  "spine:q_a589b2253efdfa5e228cfd24:c": {
+   "v": "yes"
+  },
+  "spine:q_10739f448503fee90f2b00aa:c": {
+   "v": "yes"
+  },
+  "spine:q_abf42b713d48a70ba6a45f31:g": {
+   "v": "yes"
+  },
+  "spine:q_f96d29fd38f6bf29996b221b:g": {
+   "v": "yes"
+  },
+  "size:q_f67c4a4f47456a790ffb5fe8:c": {
+   "v": "no",
+   "why": "Size mentioned incidentally as context, not choosing a size"
+  },
+  "size:q_951b4c97581e29e8411f59d6:c": {
+   "v": "yes"
+  },
+  "size:q_28de046cf246cd5d99e3be00:c": {
+   "v": "no",
+   "why": "Size only as a topper product spec"
+  },
+  "size:q_8baa07d90a09a2e5276c4f1a:g": {
+   "v": "no",
+   "why": "King shell named as product spec for split comfort"
+  },
+  "size:q_9b7f70208c229725a6de5f76:c": {
+   "v": "no",
+   "why": "Dimensions as a spec to compare models"
+  },
+  "size:q_efe67de8171d95e3a97b637c:g": {
+   "v": "yes"
+  },
+  "size:q_78841731295978a754b474c9:g": {
+   "v": "yes"
+  },
+  "size:q_2a0d6c95a5c75b558e21f370:c": {
+   "v": "no",
+   "why": "Sizes named as condition for foundation support, not size choice"
+  },
+  "size:q_654ffed5741e4f686c80ec90:c": {
+   "v": "no",
+   "why": "Usable sleeping space from edge support, not mattress size"
+  },
+  "size:q_4a5e0eef7acc4e5ac2f2f3d0:c": {
+   "v": "unclear",
+   "why": "Asks size, apparently only to quote discount prices"
+  },
+  "size:q_628a361e0f3c1eea139496be:c": {
+   "v": "yes"
+  },
+  "size:q_3708a1cb99222996bdff32ba:c": {
+   "v": "no",
+   "why": "Size used only as price table reference"
+  },
+  "size:q_6a84af797e1f06902f7f1a4b:c": {
+   "v": "yes"
+  },
+  "size:q_dcba3c8dced78a2ceba5bf51:c": {
+   "v": "yes"
+  },
+  "size:q_258501053bf5cab5d1b01be4:c": {
+   "v": "no",
+   "why": "Size named as condition for a priority, not size choice"
+  },
+  "size:q_cdbc5e0298212494fcf66f13:c": {
+   "v": "no",
+   "why": "Size as spec reference for coil count"
+  },
+  "size:q_b070496a52f49c6b04a2a03f:c": {
+   "v": "no",
+   "why": "Usable space from edge support, not mattress size"
+  },
+  "size:q_b9136f0e187ae5703fc75482:g": {
+   "v": "yes"
+  },
+  "size:q_6b2d312619ac1413aa80a714:c": {
+   "v": "yes"
+  },
+  "size:q_8b3d8c7e15ec6562d17c19b6:c": {
+   "v": "no",
+   "why": "Usable space from edge support, not mattress size"
+  },
+  "lifespan:q_27d9010365a6f23c8256dd91:g": {
+   "v": "yes"
+  },
+  "lifespan:q_1e9c948a2ada6c772c3f6963:c": {
+   "v": "yes"
+  },
+  "lifespan:q_ecbdf54905068e55b8cc255c:g": {
+   "v": "yes"
+  },
+  "lifespan:q_2a3c0bce6cdae97f52568f66:c": {
+   "v": "yes"
+  },
+  "lifespan:q_3da351764b9fab3b1afee3a7:g": {
+   "v": "yes"
+  },
+  "lifespan:q_4c698da831506dc3418984e2:g": {
+   "v": "yes"
+  },
+  "lifespan:q_7e8c4b3a9eba762cbba5efe6:g": {
+   "v": "no",
+   "why": "Edge sinking under load, not long-term wear"
+  },
+  "lifespan:q_91e693b56783ec6b439a24a9:g": {
+   "v": "yes"
+  },
+  "lifespan:q_c03052f5c2d6d5f7484d66a1:g": {
+   "v": "yes"
+  },
+  "lifespan:q_223e15e4ae465e9495d1e2d7:g": {
+   "v": "yes"
+  },
+  "lifespan:q_63da1b880c3f8a95d7c10734:g": {
+   "v": "yes"
+  },
+  "lifespan:q_b9102a4af42aa8b88debcef0:c": {
+   "v": "yes"
+  },
+  "lifespan:q_38ca63ff7fa3a622992f5ce9:c": {
+   "v": "yes"
+  },
+  "lifespan:q_c8408bf20758191263ea34e9:c": {
+   "v": "yes"
+  },
+  "lifespan:q_806c31b733c976de834d8841:g": {
+   "v": "yes"
+  },
+  "lifespan:q_044823915af91b95b2d1a179:g": {
+   "v": "yes"
+  },
+  "lifespan:q_1a7dfa614ed65b6030c62e77:c": {
+   "v": "yes"
+  },
+  "lifespan:q_76b9bebe96bcb6a541443068:c": {
+   "v": "yes"
+  },
+  "lifespan:q_5f088922d8c0ae3c53bfa8e5:c": {
+   "v": "yes"
+  },
+  "lifespan:q_f657368dfcd7b5cb43452509:c": {
+   "v": "yes"
+  }
+ }
+}

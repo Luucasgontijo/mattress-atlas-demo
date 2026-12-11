@@ -1,0 +1,132 @@
+{
+  "q_a8326b3aaa3fab1496b6934d:c": [
+    "materials",
+    "firmness",
+    "lifespan",
+    "base",
+    "spine"
+  ],
+  "q_606fab0ff95c4806ff0a9995:c": [
+    "pain",
+    "position",
+    "spine"
+  ],
+  "q_28bf0b11f7f248d62b2a8922:c": [
+    "heat",
+    "materials",
+    "position",
+    "firmness",
+    "pressure",
+    "spine",
+    "trial",
+    "price",
+    "trust",
+    "partner",
+    "safety",
+    "toppers"
+  ],
+  "q_6ce00f0a052827af9c64a8c9:g": [
+    "safety",
+    "materials"
+  ],
+  "q_a8ba1e95e902ae791b165bdd:g": [
+    "toppers",
+    "materials",
+    "firmness",
+    "pressure",
+    "pain",
+    "base",
+    "lifespan",
+    "heat",
+    "spine"
+  ],
+  "q_fcbb7736006c0edf821e6863:g": [
+    "trust",
+    "firmness",
+    "edge",
+    "pain",
+    "trial",
+    "buying"
+  ],
+  "q_93d8ffc11f1517a8cb1da0aa:c": [
+    "trust",
+    "pressure",
+    "position",
+    "materials",
+    "spine",
+    "lifespan",
+    "edge",
+    "firmness",
+    "price",
+    "size"
+  ],
+  "q_790cc1de6aba7e546e5e32df:c": [
+    "trust",
+    "lifespan",
+    "firmness",
+    "spine",
+    "partner",
+    "materials",
+    "pressure",
+    "heat",
+    "weight",
+    "position",
+    "trial",
+    "age"
+  ],
+  "q_bbe69d894db9ddb6dde39515:c": [
+    "price",
+    "buying",
+    "materials",
+    "size",
+    "trial",
+    "delivery"
+  ],
+  "q_63b6ace4f339d016674389dd:c": [
+    "trial",
+    "firmness",
+    "pressure",
+    "heat",
+    "spine",
+    "lifespan",
+    "materials",
+    "pain",
+    "breakin",
+    "base",
+    "price",
+    "buying"
+  ],
+  "q_b6b5d4314c4b3079dcb4082d:c": [
+    "trial",
+    "breakin",
+    "buying"
+  ],
+  "q_fdc461dd47403b3828224318:c": [
+    "pain",
+    "position",
+    "firmness",
+    "materials",
+    "pressure",
+    "spine",
+    "weight",
+    "trust"
+  ],
+  "q_31a1cf6235ad8f43522aa042:g": [
+    "size",
+    "partner",
+    "price"
+  ],
+  "q_5add02eb03d22783140e10bd:c": [
+    "base",
+    "materials",
+    "pain"
+  ],
+  "q_4aab5d086c72a4fa4fa83f78:c": [
+    "base",
+    "trial",
+    "size",
+    "lifespan",
+    "materials",
+    "allergy"
+  ]
+}

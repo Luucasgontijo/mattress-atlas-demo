@@ -1,0 +1,496 @@
+{
+ "passages": {
+  "position:q_3ecbcb575a8e323eadf3b80e:c": {
+   "v": "yes"
+  },
+  "position:q_ddde2ea90e3f7f70510bab3e:g": {
+   "v": "yes"
+  },
+  "position:q_16b1f9ec7546a00f138d68ff:g": {
+   "v": "yes"
+  },
+  "position:q_cdcb35df6013124d6a589482:c": {
+   "v": "yes"
+  },
+  "position:q_89fbf869f0088178940ae962:g": {
+   "v": "yes"
+  },
+  "position:q_cdc15bc80d4cb5e78c0c9bb8:c": {
+   "v": "yes"
+  },
+  "position:q_98e6deb65c31ea152c54ba4e:c": {
+   "v": "yes"
+  },
+  "position:q_2499ac93c37523ef97895c31:g": {
+   "v": "yes"
+  },
+  "position:q_7da7123eb2f3ceb160a645e0:c": {
+   "v": "yes"
+  },
+  "position:q_fb25e3af20d4207112a35c99:c": {
+   "v": "yes"
+  },
+  "position:q_959fc1b3725f801314e7e223:c": {
+   "v": "yes"
+  },
+  "position:q_d652ecebcf73db49b85e4371:g": {
+   "v": "yes"
+  },
+  "position:q_5d826397657514ec911dfe81:c": {
+   "v": "yes"
+  },
+  "position:q_c9464b2fd14dbff403b36f43:g": {
+   "v": "yes"
+  },
+  "position:q_7c8c46ff7bf4050e8316ad98:c": {
+   "v": "yes"
+  },
+  "position:q_f40143a5843cdc72ea5af072:c": {
+   "v": "unclear",
+   "why": "Likely a spot on the bed being tested, not sleep posture."
+  },
+  "position:q_2c161caf27eaedbae72039d7:g": {
+   "v": "yes"
+  },
+  "position:q_6f0275e37b89281c64b3aba0:c": {
+   "v": "yes"
+  },
+  "position:q_10739f448503fee90f2b00aa:c": {
+   "v": "yes"
+  },
+  "position:q_5c88e50bdda390deead62f9b:c": {
+   "v": "yes"
+  },
+  "firmness:q_bba7bdf85f1dc16c5fe6416c:c": {
+   "v": "yes"
+  },
+  "firmness:q_43067029847f3bd307c93606:c": {
+   "v": "yes"
+  },
+  "firmness:q_8d981ed4d2563f63abec3ea8:c": {
+   "v": "yes"
+  },
+  "firmness:q_a24ac0dd6e4b9c80516d663e:c": {
+   "v": "yes"
+  },
+  "firmness:q_65862dbb09c67bd50a143623:c": {
+   "v": "yes"
+  },
+  "firmness:q_fec508e654db9676d2ce83fd:c": {
+   "v": "yes"
+  },
+  "firmness:q_10c498237d6e4a44c8fbf6aa:c": {
+   "v": "yes"
+  },
+  "firmness:q_6bd8c03bfd367aa07c3ef5f5:c": {
+   "v": "no",
+   "why": "'Feel' refers to apparent sagging from frame, not firmness."
+  },
+  "firmness:q_73a9c9c1b05a165b4482def7:c": {
+   "v": "yes"
+  },
+  "firmness:q_52c63d0cb1829a52cb9320d5:c": {
+   "v": "yes"
+  },
+  "firmness:q_7aebab9c78f950cfd825b51c:c": {
+   "v": "yes"
+  },
+  "firmness:q_6789fab2b72eb061e0676e30:c": {
+   "v": "yes"
+  },
+  "firmness:q_bbc97f8dccad401ed82cdb57:c": {
+   "v": "yes"
+  },
+  "firmness:q_a79b16be4c9383d2269b1f5e:c": {
+   "v": "yes"
+  },
+  "firmness:q_47d8925d121fba80a5857c7b:c": {
+   "v": "no",
+   "why": "'Firm deadline' for delivery, not mattress firmness."
+  },
+  "firmness:q_709baeb0837f847ae48c8340:g": {
+   "v": "yes"
+  },
+  "firmness:q_7ec07e9378275f6d092096b4:g": {
+   "v": "yes"
+  },
+  "firmness:q_f6c66999168de43ead1d3c80:g": {
+   "v": "yes"
+  },
+  "firmness:q_7c6147e50c39599140459513:g": {
+   "v": "yes"
+  },
+  "firmness:q_fd9f6d645716f123d35697c9:g": {
+   "v": "yes"
+  },
+  "materials:q_f41ef268fc8a40480f585c7b:g": {
+   "v": "yes"
+  },
+  "materials:q_3e4cc015f7a93b5530240648:g": {
+   "v": "yes"
+  },
+  "materials:q_5cae756a27d768793c9960a4:c": {
+   "v": "yes"
+  },
+  "materials:q_85e06ed15c9d8faefa45fdce:c": {
+   "v": "yes"
+  },
+  "materials:q_468e6ae762034c76ef2e66da:g": {
+   "v": "yes"
+  },
+  "materials:q_7ecc70bfbcf81a1924ca64a9:c": {
+   "v": "yes"
+  },
+  "materials:q_d83c77943a1e8b3aa67cd5d3:g": {
+   "v": "yes"
+  },
+  "materials:q_8558b42a10334e597d6797d9:c": {
+   "v": "yes"
+  },
+  "materials:q_5e13149a46db1e3f4cd29b2d:g": {
+   "v": "yes"
+  },
+  "materials:q_9df8c94acf5129dfc0a8e24c:c": {
+   "v": "yes"
+  },
+  "materials:q_ca4f41916fe6a98a2e5b0730:g": {
+   "v": "yes"
+  },
+  "materials:q_1480e8e8a3dfba27e37be4c3:c": {
+   "v": "yes"
+  },
+  "materials:q_052e87b47b4caf9fe0c7ea1b:g": {
+   "v": "yes"
+  },
+  "materials:q_40b6d907fb4484f60cc36024:g": {
+   "v": "yes"
+  },
+  "materials:q_61367cb2a4f118d1f37c4357:g": {
+   "v": "yes"
+  },
+  "materials:q_00d8018e8a0d4c13e5d6c426:g": {
+   "v": "no",
+   "why": "Seam-bridging accessory for split king, not mattress materials."
+  },
+  "materials:q_b70975021a232ef5589f5ae8:c": {
+   "v": "yes"
+  },
+  "materials:q_0de92a3a1f2e55a75f188a5f:c": {
+   "v": "yes"
+  },
+  "materials:q_07feb842a621f4818cc8b207:g": {
+   "v": "yes"
+  },
+  "materials:q_eaa9d597a94888122f9b5e3a:g": {
+   "v": "yes"
+  },
+  "weight:q_904074959c0000a2e27a63a2:g": {
+   "v": "no",
+   "why": "General weight distribution, not sleeper's weight category."
+  },
+  "weight:q_fa00bda02c3962b00e94caf7:c": {
+   "v": "yes"
+  },
+  "weight:q_74955f1a5b14c2c8f6d2e029:g": {
+   "v": "yes"
+  },
+  "weight:q_fd9f6d645716f123d35697c9:c": {
+   "v": "yes"
+  },
+  "weight:q_02fcbebb8950b2020aacd42a:c": {
+   "v": "yes"
+  },
+  "weight:q_ce64aff405c72f437fdf27db:g": {
+   "v": "yes"
+  },
+  "weight:q_9df41bcd1ca49742a9d5cdbb:g": {
+   "v": "no",
+   "why": "'Heavier body parts' means shoulders/hips, not sleeper weight."
+  },
+  "weight:q_3919b76cf59e0ae8fddd3318:g": {
+   "v": "yes"
+  },
+  "weight:q_54915c067938a1177af24cf7:g": {
+   "v": "yes"
+  },
+  "weight:q_74e79320ee4abc8393cbbb1a:g": {
+   "v": "yes"
+  },
+  "weight:q_e9f13ffd88ef5d1cd838eacd:g": {
+   "v": "no",
+   "why": "Small body size for bed space, not weight-based support."
+  },
+  "weight:q_101ddb7109f58c4c5812a4ee:g": {
+   "v": "yes"
+  },
+  "weight:q_48c469b848fea87d6e55e25d:c": {
+   "v": "yes"
+  },
+  "weight:q_b9136f0e187ae5703fc75482:c": {
+   "v": "yes"
+  },
+  "weight:q_bbdd31385fc03bdeb0c7879f:g": {
+   "v": "no",
+   "why": "'Weigh' means compare options, not body weight."
+  },
+  "weight:q_559de37d047bf415688dbdd8:g": {
+   "v": "yes"
+  },
+  "weight:q_f67c4a4f47456a790ffb5fe8:c": {
+   "v": "yes"
+  },
+  "weight:q_4c62c285752e2f9e80cbcf98:g": {
+   "v": "yes"
+  },
+  "weight:q_aa81180352b27ac580c21105:g": {
+   "v": "yes"
+  },
+  "weight:q_cf9e8ce6f13bba9515332cf7:g": {
+   "v": "yes"
+  },
+  "price:q_1585128378787b54fc53a3fe:c": {
+   "v": "yes"
+  },
+  "price:q_0b11d5b3cb49741f4c1d0604:c": {
+   "v": "yes"
+  },
+  "price:q_4e824a1beb21c4f0502cec5f:g": {
+   "v": "yes"
+  },
+  "price:q_3e31db24d82aba160b51829c:g": {
+   "v": "yes"
+  },
+  "price:q_cf2c0332fa89723cefccc5e6:c": {
+   "v": "yes"
+  },
+  "price:q_0560daa7e5e9c8b3d2518dfe:g": {
+   "v": "yes"
+  },
+  "price:q_f7f5e296c1d238cdff7a458f:c": {
+   "v": "yes"
+  },
+  "price:q_f9712db8fb8c7a296a28149b:g": {
+   "v": "yes"
+  },
+  "price:q_64a19a85f780aa274d07a10d:c": {
+   "v": "yes"
+  },
+  "price:q_a3017b59663f82d59d69087b:g": {
+   "v": "yes"
+  },
+  "price:q_ffda9e656e7ea36e9738c797:c": {
+   "v": "yes"
+  },
+  "price:q_f970465f9790611550ab9337:c": {
+   "v": "yes"
+  },
+  "price:q_96a2542520c8d5e9a17a5d63:c": {
+   "v": "yes"
+  },
+  "price:q_225c4c654da36295ce349972:g": {
+   "v": "yes"
+  },
+  "price:q_a2fbeffe8ff50317054f51ec:c": {
+   "v": "yes"
+  },
+  "price:q_6989dc55734e2f258f506d39:g": {
+   "v": "yes"
+  },
+  "price:q_1e50ae8802163af6691225de:g": {
+   "v": "no",
+   "why": "'Cheap' means flimsy craftsmanship, not price."
+  },
+  "price:q_780d31a62c93cee0e21242eb:g": {
+   "v": "yes"
+  },
+  "price:q_886284cd9430e379fecb6706:c": {
+   "v": "yes"
+  },
+  "price:q_1ab521199aae6e59cb364a06:c": {
+   "v": "yes"
+  },
+  "pain:q_0db4a7ae82e660ac1eda326d:g": {
+   "v": "yes"
+  },
+  "pain:q_6cc08e630c4fdc1a481f4186:g": {
+   "v": "yes"
+  },
+  "pain:q_2978424171dd90b61c5372d2:g": {
+   "v": "yes"
+  },
+  "pain:q_866099a48e0f61f917eabe94:c": {
+   "v": "yes"
+  },
+  "pain:q_bfb4bd8464984354bb2deb20:g": {
+   "v": "yes"
+  },
+  "pain:q_02fcbebb8950b2020aacd42a:c": {
+   "v": "yes"
+  },
+  "pain:q_3d8947d0cb4ea61689301066:g": {
+   "v": "yes"
+  },
+  "pain:q_5d826397657514ec911dfe81:g": {
+   "v": "yes"
+  },
+  "pain:q_9bc89ce0fbbfc23e2edf589f:g": {
+   "v": "yes"
+  },
+  "pain:q_ff389d957e3ff25d0f38fd80:c": {
+   "v": "yes"
+  },
+  "pain:q_155413379da760c09ef34f73:g": {
+   "v": "yes"
+  },
+  "pain:q_5eba477f7ac370d3f072998f:c": {
+   "v": "yes"
+  },
+  "pain:q_74a2faa168e0f26b002cbea6:g": {
+   "v": "yes"
+  },
+  "pain:q_a06ac3e3aa8b941aa651e229:g": {
+   "v": "yes"
+  },
+  "pain:q_3ac22b57c070e4d4ae6b1ec2:c": {
+   "v": "no",
+   "why": "'Stiff' describes mattress layers, not body pain."
+  },
+  "pain:q_5e7c5433e01d8bf7cb11c500:c": {
+   "v": "yes"
+  },
+  "pain:q_be4ec241442205ed052c8821:g": {
+   "v": "yes"
+  },
+  "pain:q_8e20e4e3d001907c6d6f3262:g": {
+   "v": "yes"
+  },
+  "pain:q_cf2c0332fa89723cefccc5e6:c": {
+   "v": "yes"
+  },
+  "pain:q_bec0f1b898b50b1e5ec50b04:g": {
+   "v": "yes"
+  },
+  "pressure:q_1febc0157c56642b59dfe304:g": {
+   "v": "yes"
+  },
+  "pressure:q_f599c3c2501d245617ee4684:g": {
+   "v": "yes"
+  },
+  "pressure:q_3b083755551ebd0f0e1a4f52:c": {
+   "v": "yes"
+  },
+  "pressure:q_85b90d731106e0b07f5875f8:c": {
+   "v": "yes"
+  },
+  "pressure:q_c45cd957e908cae1cf6f0e91:c": {
+   "v": "yes"
+  },
+  "pressure:q_1be97dd195c6ef57a09b684a:c": {
+   "v": "yes"
+  },
+  "pressure:q_30a6bd8df087b7c7eb2f81ac:c": {
+   "v": "yes"
+  },
+  "pressure:q_7e8c4b3a9eba762cbba5efe6:c": {
+   "v": "yes"
+  },
+  "pressure:q_1f9fc619d3e248f18b80cf9b:c": {
+   "v": "yes"
+  },
+  "pressure:q_159372d129cd0cfb9fdb1d45:g": {
+   "v": "no",
+   "why": "'Contour5' is a model name, not pressure relief."
+  },
+  "pressure:q_0b11d5b3cb49741f4c1d0604:c": {
+   "v": "yes"
+  },
+  "pressure:q_b1698191265b78282d4bcaf5:c": {
+   "v": "yes"
+  },
+  "pressure:q_468e6ae762034c76ef2e66da:c": {
+   "v": "yes"
+  },
+  "pressure:q_26e1a030c8fb01a3eed56eb8:c": {
+   "v": "yes"
+  },
+  "pressure:q_904074959c0000a2e27a63a2:c": {
+   "v": "yes"
+  },
+  "pressure:q_e6429d26056778f726e5be6f:g": {
+   "v": "yes"
+  },
+  "pressure:q_ecbdf54905068e55b8cc255c:c": {
+   "v": "yes"
+  },
+  "pressure:q_801133bb7f0761529fd30ad5:c": {
+   "v": "yes"
+  },
+  "pressure:q_052befc51fb7a814643f0446:g": {
+   "v": "yes"
+  },
+  "pressure:q_5c88e50bdda390deead62f9b:g": {
+   "v": "yes"
+  },
+  "spine:q_904074959c0000a2e27a63a2:c": {
+   "v": "yes"
+  },
+  "spine:q_5b69e2b87e5e10efd3056482:g": {
+   "v": "yes"
+  },
+  "spine:q_a1ee214c8b6beea682766eef:g": {
+   "v": "yes"
+  },
+  "spine:q_675249e6077e5be13a9bdd58:g": {
+   "v": "yes"
+  },
+  "spine:q_34b5808bb6ffbb6dfe8ca843:g": {
+   "v": "yes"
+  },
+  "spine:q_950c8485b4c5615d611a0e5a:g": {
+   "v": "yes"
+  },
+  "spine:q_84a11a6eefc0eacc6a38c1b9:g": {
+   "v": "yes"
+  },
+  "spine:q_a71cc0a4f0596ff33238e2de:c": {
+   "v": "yes"
+  },
+  "spine:q_0db4a7ae82e660ac1eda326d:c": {
+   "v": "yes"
+  },
+  "spine:q_472ca6caf5234665aad5b988:g": {
+   "v": "yes"
+  },
+  "spine:q_d652ecebcf73db49b85e4371:c": {
+   "v": "yes"
+  },
+  "spine:q_78d4b3cc2331cbb73571ea3f:g": {
+   "v": "yes"
+  },
+  "spine:q_20a8d1ff97c36128d29ac84c:c": {
+   "v": "yes"
+  },
+  "spine:q_a5e4df2659bd620f75ed0a7c:c": {
+   "v": "yes"
+  },
+  "spine:q_aa81180352b27ac580c21105:g": {
+   "v": "yes"
+  },
+  "spine:q_c906cab8af469096d4a14e0a:c": {
+   "v": "yes"
+  },
+  "spine:q_6b89b051df97a9e9e2ce0047:g": {
+   "v": "no",
+   "why": "Typographic alignment in publishing software, not spine."
+  },
+  "spine:q_7f76f6e5cc5dc7acc5cc1e25:c": {
+   "v": "yes"
+  },
+  "spine:q_148632fafe1ffc81e2571f8a:c": {
+   "v": "yes"
+  },
+  "spine:q_f288a8d51bd829e94f3baabd:g": {
+   "v": "yes"
+  }
+ }
+}

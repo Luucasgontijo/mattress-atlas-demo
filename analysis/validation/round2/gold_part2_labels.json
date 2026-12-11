@@ -1,0 +1,128 @@
+{
+  "q_00d8018e8a0d4c13e5d6c426:g": [
+    "materials",
+    "partner",
+    "size",
+    "base",
+    "toppers"
+  ],
+  "q_6a4e727c87d931a69ebfc7e8:c": [
+    "firmness",
+    "materials",
+    "edge",
+    "lifespan",
+    "trial",
+    "base",
+    "toppers"
+  ],
+  "q_f201b56c8d42735955891fa5:c": [
+    "firmness",
+    "materials",
+    "price",
+    "pressure",
+    "spine",
+    "partner",
+    "edge",
+    "lifespan",
+    "trial",
+    "base"
+  ],
+  "q_5bba04bc5721348981b9546c:c": [
+    "position",
+    "firmness",
+    "materials",
+    "price",
+    "pressure",
+    "spine",
+    "partner",
+    "lifespan",
+    "trial",
+    "trust"
+  ],
+  "q_73d9a4e4f1a147db613cdbf8:c": [
+    "materials",
+    "lifespan",
+    "trial"
+  ],
+  "q_cc897d13868623777b1d94e2:c": [
+    "materials",
+    "price",
+    "pain",
+    "heat",
+    "partner",
+    "trial",
+    "base",
+    "toppers",
+    "trust"
+  ],
+  "q_77bef6f19c22c798400da830:g": [
+    "firmness",
+    "materials",
+    "weight",
+    "trial",
+    "safety",
+    "breakin",
+    "delivery"
+  ],
+  "q_a46c538773ea900e78fbb34b:g": [
+    "position",
+    "materials",
+    "price",
+    "base",
+    "toppers",
+    "buying"
+  ],
+  "q_ddd2bed1849d29d81387c29e:c": [
+    "position",
+    "firmness",
+    "materials",
+    "pain",
+    "pressure",
+    "spine",
+    "heat",
+    "partner",
+    "edge",
+    "lifespan"
+  ],
+  "q_f9947cb443bae7f305577a1f:c": [
+    "trial",
+    "base"
+  ],
+  "q_f08a58f1d0d1e17f78af8168:c": [
+    "weight",
+    "price",
+    "pressure",
+    "heat",
+    "partner",
+    "edge",
+    "trust"
+  ],
+  "q_0173b081a20590c337f70d7d:g": [
+    "position",
+    "firmness",
+    "weight",
+    "pain",
+    "spine",
+    "heat",
+    "lifespan"
+  ],
+  "q_4443dd1fe57eb7cc45766ba1:g": [
+    "price",
+    "size",
+    "base"
+  ],
+  "q_3a8ceef6b6eebb5cb4581a68:g": [
+    "position",
+    "firmness",
+    "pain",
+    "pressure",
+    "spine"
+  ],
+  "q_780d31a62c93cee0e21242eb:c": [
+    "materials",
+    "price",
+    "trial",
+    "base",
+    "delivery"
+  ]
+}

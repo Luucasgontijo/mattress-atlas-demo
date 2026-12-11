@@ -1,0 +1,451 @@
+{
+ "themes": [
+  {
+   "id": "position",
+   "judged": 20,
+   "yes": 20,
+   "no": 0,
+   "unclear": 0,
+   "precision": 1.0,
+   "round": "round2",
+   "misses": [],
+   "gold_tp": 9,
+   "gold_fp": 1,
+   "gold_fn": 3
+  },
+  {
+   "id": "firmness",
+   "judged": 20,
+   "yes": 19,
+   "no": 1,
+   "unclear": 0,
+   "precision": 0.95,
+   "round": "round2",
+   "misses": [
+    {
+     "why": "'Firmer' describes support foam durability, not mattress feel",
+     "passage": "These materials may break down faster than firmer, denser support foam."
+    }
+   ],
+   "gold_tp": 18,
+   "gold_fp": 1,
+   "gold_fn": 1
+  },
+  {
+   "id": "materials",
+   "judged": 20,
+   "yes": 18,
+   "no": 1,
+   "unclear": 1,
+   "precision": 0.9,
+   "round": "round2",
+   "misses": [
+    {
+     "why": "'Type of mattress' heading; could mean firmness or construction",
+     "passage": "What type of mattress is best for back pain?"
+    },
+    {
+     "why": "Emotional reassurance; 'fabric and springs' not about mattress construction",
+     "passage": "Beds are just fabric and springs; your well-being is what actually matters.To help me give you the best, most practical advice to turn this around, could you tell me a little more about what is actually happening?"
+    }
+   ],
+   "gold_tp": 21,
+   "gold_fp": 1,
+   "gold_fn": 1
+  },
+  {
+   "id": "weight",
+   "judged": 20,
+   "yes": 16,
+   "no": 1,
+   "unclear": 3,
+   "precision": 0.8,
+   "round": "round3",
+   "misses": [
+    {
+     "why": "Tester body types in review method; weight not explicit.",
+     "passage": "Feedback from additional testers with different body types and sleep preferences."
+    },
+    {
+     "why": "'Weigh' means lean toward a feel, not body weight.",
+     "passage": "Whether you weigh more toward a plush or firm feel"
+    },
+    {
+     "why": "Tester body types in review method; weight not explicit.",
+     "passage": "News 360 Reviews: Combines lab testing with a large volume of verified long-term owner surveys and tester feedback across multiple body types and sleeping positions."
+    }
+   ],
+   "gold_tp": 4,
+   "gold_fp": 0,
+   "gold_fn": 1
+  },
+  {
+   "id": "price",
+   "judged": 20,
+   "yes": 20,
+   "no": 0,
+   "unclear": 0,
+   "precision": 1.0,
+   "round": "round2",
+   "misses": [],
+   "gold_tp": 13,
+   "gold_fp": 0,
+   "gold_fn": 1
+  },
+  {
+   "id": "pain",
+   "judged": 20,
+   "yes": 19,
+   "no": 1,
+   "unclear": 0,
+   "precision": 0.95,
+   "round": "round2",
+   "misses": [
+    {
+     "why": "Injury from adjustable bed misuse, not pain condition",
+     "passage": "However, there are some important things you should never do with an adjustable bed to avoid damaging the motor, frame, mattress, or causing injury."
+    }
+   ],
+   "gold_tp": 7,
+   "gold_fp": 0,
+   "gold_fn": 1
+  },
+  {
+   "id": "pressure",
+   "judged": 20,
+   "yes": 18,
+   "no": 2,
+   "unclear": 0,
+   "precision": 0.9,
+   "round": "round2",
+   "misses": [
+    {
+     "why": "Contouring mentioned only as cause of heat retention",
+     "passage": "Heat Retention: All-foam and memory foam mattresses contour closely to the body, which restricts airflow and tends to trap heat."
+    },
+    {
+     "why": "Break-in softening, not pressure relief",
+     "passage": "Memory foam and latex: Usually take 2 to 4 weeks (up to 30–60 days) to soften and contour to your body heat and weight."
+    }
+   ],
+   "gold_tp": 11,
+   "gold_fp": 1,
+   "gold_fn": 1
+  },
+  {
+   "id": "spine",
+   "judged": 20,
+   "yes": 19,
+   "no": 1,
+   "unclear": 0,
+   "precision": 0.95,
+   "round": "round3",
+   "misses": [
+    {
+     "why": "Spinal alignment from pillows, not mattress choice",
+     "passage": "Pillows: Many experts and sleepers find that a single head pillow is ideal for maintaining spinal alignment, especially for side sleepers who may also add a thin knee or body pillow."
+    }
+   ],
+   "gold_tp": 10,
+   "gold_fp": 0,
+   "gold_fn": 5
+  },
+  {
+   "id": "heat",
+   "judged": 20,
+   "yes": 20,
+   "no": 0,
+   "unclear": 0,
+   "precision": 1.0,
+   "round": "round2",
+   "misses": [],
+   "gold_tp": 12,
+   "gold_fp": 1,
+   "gold_fn": 1
+  },
+  {
+   "id": "partner",
+   "judged": 20,
+   "yes": 19,
+   "no": 1,
+   "unclear": 0,
+   "precision": 0.95,
+   "round": "round2",
+   "misses": [
+    {
+     "why": "Only a cited report title; not about sharing the bed.",
+     "passage": "Source: ISPA Sleep Partners Report (519 respondents)."
+    }
+   ],
+   "gold_tp": 8,
+   "gold_fp": 1,
+   "gold_fn": 1
+  },
+  {
+   "id": "edge",
+   "judged": 20,
+   "yes": 20,
+   "no": 0,
+   "unclear": 0,
+   "precision": 1.0,
+   "round": "round2",
+   "misses": [],
+   "gold_tp": 6,
+   "gold_fp": 0,
+   "gold_fn": 0
+  },
+  {
+   "id": "lifespan",
+   "judged": 20,
+   "yes": 19,
+   "no": 1,
+   "unclear": 0,
+   "precision": 0.95,
+   "round": "round3",
+   "misses": [
+    {
+     "why": "Edge sinking under load, not long-term wear",
+     "passage": "Edge Support: Reinforced pocket coils around the perimeter keep the edges from sagging when you sit or sleep near the side."
+    }
+   ],
+   "gold_tp": 10,
+   "gold_fp": 1,
+   "gold_fn": 0
+  },
+  {
+   "id": "trial",
+   "judged": 20,
+   "yes": 20,
+   "no": 0,
+   "unclear": 0,
+   "precision": 1.0,
+   "round": "round2",
+   "misses": [],
+   "gold_tp": 10,
+   "gold_fp": 0,
+   "gold_fn": 0
+  },
+  {
+   "id": "safety",
+   "judged": 20,
+   "yes": 20,
+   "no": 0,
+   "unclear": 0,
+   "precision": 1.0,
+   "round": "round2",
+   "misses": [],
+   "gold_tp": 3,
+   "gold_fp": 0,
+   "gold_fn": 0
+  },
+  {
+   "id": "size",
+   "judged": 20,
+   "yes": 17,
+   "no": 3,
+   "unclear": 0,
+   "precision": 0.85,
+   "round": "round3",
+   "misses": [
+    {
+     "why": "Pillow size, not mattress size.",
+     "passage": "What size or material do you prefer?"
+    },
+    {
+     "why": "Twin XL only describes internal layer split, a construction spec.",
+     "passage": "…Side-by-Side Slabs: Instead of using one wide, continuous piece of foam or coils for the entire bed, the internal layers (such as comfort, transition, and support layers) are split right down the middle (often matching "
+    },
+    {
+     "why": "'Full' means full refund; no mattress size discussed.",
+     "passage": "Free pickup and full refund under the stated return policy."
+    }
+   ],
+   "gold_tp": 4,
+   "gold_fp": 1,
+   "gold_fn": 2
+  },
+  {
+   "id": "base",
+   "judged": 20,
+   "yes": 19,
+   "no": 1,
+   "unclear": 0,
+   "precision": 0.95,
+   "round": "round3",
+   "misses": [
+    {
+     "why": "coil base is internal mattress layer, not bed base",
+     "passage": "Impact on firmness: The steel coil base provides a responsive, bouncy, and structured foundation, while the top comfort layer dictates whether the immediate feel is plush, medium, or firm."
+    }
+   ],
+   "gold_tp": 8,
+   "gold_fp": 1,
+   "gold_fn": 2
+  },
+  {
+   "id": "breakin",
+   "judged": 20,
+   "yes": 20,
+   "no": 0,
+   "unclear": 0,
+   "precision": 1.0,
+   "round": "round2",
+   "misses": [],
+   "gold_tp": 1,
+   "gold_fp": 1,
+   "gold_fn": 1
+  },
+  {
+   "id": "toppers",
+   "judged": 20,
+   "yes": 18,
+   "no": 2,
+   "unclear": 0,
+   "precision": 0.9,
+   "round": "round2",
+   "misses": [
+    {
+     "why": "Topper only listed in a luxury bed's price bundle.",
+     "passage": "Hästens 2000T (King setup including topper, box spring, and headboard) ranges from roughly $55,780 to $75,000."
+    },
+    {
+     "why": "Flippable dual-feel design, not care or toppers.",
+     "passage": "Best to consider if you want a luxury mattress and appreciate the ability to flip it for a different feel."
+    }
+   ],
+   "gold_tp": 6,
+   "gold_fp": 0,
+   "gold_fn": 0
+  },
+  {
+   "id": "trust",
+   "judged": 20,
+   "yes": 20,
+   "no": 0,
+   "unclear": 0,
+   "precision": 1.0,
+   "round": "round2",
+   "misses": [],
+   "gold_tp": 6,
+   "gold_fp": 2,
+   "gold_fn": 3
+  },
+  {
+   "id": "buying",
+   "judged": 20,
+   "yes": 15,
+   "no": 5,
+   "unclear": 0,
+   "precision": 0.75,
+   "round": "round3",
+   "misses": [
+    {
+     "why": "'buying' used generically; passage is about toppers",
+     "passage": "Add a Thick Memory Foam Topper: If buying a new mattress isn't in the budget, a dense 3-inch memory foam or latex topper can absorb a good deal of surface movement."
+    },
+    {
+     "why": "discounted products as reviewer bias, not shopper sales",
+     "passage": "The FTC recognizes free and discounted products as potential material financial connections that may warrant disclosure."
+    },
+    {
+     "why": "DTC describes brand manufacturing, not where to buy",
+     "passage": "…different customer segments (e.g., Birch focuses on organic/natural materials, Bear targets active recovery/athletes, Nolah emphasizes sleep technology and pressure relief, and Brooklyn Bedding handles much of its own d"
+    }
+   ],
+   "gold_tp": 1,
+   "gold_fp": 1,
+   "gold_fn": 2
+  },
+  {
+   "id": "delivery",
+   "judged": 20,
+   "yes": 17,
+   "no": 3,
+   "unclear": 0,
+   "precision": 0.85,
+   "round": "round3",
+   "misses": [
+    {
+     "why": "reviewer unboxing photos as testing proof, not delivery",
+     "passage": "The Fix: True testing leaves a paper trail of physical proof: unboxing photos/videos, actual edge-support measurements, motion-transfer drop tests, or cutting the mattress open to inspect internal foam and coil density ("
+    },
+    {
+     "why": "return shipping fee, not delivery or setup",
+     "passage": "Return shipping fee? | Free"
+    },
+    {
+     "why": "vacuum-sealed refers to latex manufacturing, not packaging",
+     "passage": "Manufacturing Process: The mold is partially filled, vacuum-sealed to expand the latex evenly, flash-frozen, and then baked."
+    }
+   ],
+   "gold_tp": 1,
+   "gold_fp": 0,
+   "gold_fn": 3
+  },
+  {
+   "id": "age",
+   "judged": 20,
+   "yes": 18,
+   "no": 2,
+   "unclear": 0,
+   "precision": 0.9,
+   "round": "round2",
+   "misses": [
+    {
+     "why": "Elderly named only as a certification's sensitive group.",
+     "passage": "The \"Gold\" tier is specifically designed to protect vulnerable individuals, such as children and the elderly:| Feature | Standard GREENGUARD | GREENGUARD Gold"
+    },
+    {
+     "why": "Elderly named only as a certification's sensitive group.",
+     "passage": "Sensitive Populations: The \"Gold\" tier uses stricter limits (set at 1/100th of established governmental exposure levels) to ensure safety for children, schools, healthcare environments, and the elderly."
+    }
+   ],
+   "gold_tp": 0,
+   "gold_fp": 0,
+   "gold_fn": 0
+  },
+  {
+   "id": "allergy",
+   "judged": 20,
+   "yes": 19,
+   "no": 1,
+   "unclear": 0,
+   "precision": 0.95,
+   "round": "round2",
+   "misses": [
+    {
+     "why": "About heat retention; nothing on allergens or hygiene.",
+     "passage": "Memory foam traps body heat mainly because of its dense structure, limited airflow, and ability to mold closely around your body."
+    }
+   ],
+   "gold_tp": 0,
+   "gold_fp": 0,
+   "gold_fn": 0
+  }
+ ],
+ "passages": {
+  "judged": 460,
+  "yes": 430,
+  "precision": 0.935
+ },
+ "gold": {
+  "answers": 30,
+  "reviewer_themes": 198,
+  "rule_themes": 182,
+  "both": 169,
+  "precision": 0.929,
+  "recall": 0.854
+ },
+ "asks": {
+  "judged": 40,
+  "yes": 36
+ },
+ "casper": {
+  "judged": 20,
+  "yes": 20
+ },
+ "tuning": {
+  "round1_passages": 460,
+  "round1_gold_answers": 30
+ }
+}

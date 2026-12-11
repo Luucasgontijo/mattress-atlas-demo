@@ -1,0 +1,640 @@
+{
+ "passages": {
+  "breakin:q_b6b5d4314c4b3079dcb4082d:g": {
+   "v": "yes"
+  },
+  "breakin:q_b1677af3b7d85b5eddf40909:g": {
+   "v": "yes"
+  },
+  "breakin:q_48c469b848fea87d6e55e25d:g": {
+   "v": "yes"
+  },
+  "breakin:q_bd066aaf37def3e2b7f024c1:g": {
+   "v": "yes"
+  },
+  "breakin:q_12eaff097b642f3d4bcabc40:g": {
+   "v": "yes"
+  },
+  "breakin:q_63b6ace4f339d016674389dd:g": {
+   "v": "yes"
+  },
+  "breakin:q_eb7d26bac179073f4ee82744:g": {
+   "v": "yes"
+  },
+  "breakin:q_50d5eb433f126b46e4d8e76e:g": {
+   "v": "yes"
+  },
+  "breakin:q_834c90752972a04706ac3ce9:g": {
+   "v": "yes"
+  },
+  "breakin:q_bbe69d894db9ddb6dde39515:g": {
+   "v": "yes"
+  },
+  "breakin:q_ec20d32988abacc9bced5817:g": {
+   "v": "yes"
+  },
+  "breakin:q_fdc461dd47403b3828224318:g": {
+   "v": "yes"
+  },
+  "breakin:q_4294c0cf1559213a38077d55:g": {
+   "v": "yes"
+  },
+  "breakin:q_84a11a6eefc0eacc6a38c1b9:c": {
+   "v": "yes"
+  },
+  "breakin:q_258501053bf5cab5d1b01be4:c": {
+   "v": "yes"
+  },
+  "breakin:q_85b90d731106e0b07f5875f8:g": {
+   "v": "yes"
+  },
+  "breakin:q_269aa02f4f976c7d4fc73e20:c": {
+   "v": "yes"
+  },
+  "breakin:q_092f775e1889d48197060ed7:c": {
+   "v": "yes"
+  },
+  "breakin:q_13f5837f7f588ca2a5459f08:c": {
+   "v": "yes"
+  },
+  "breakin:q_cdcb35df6013124d6a589482:g": {
+   "v": "yes"
+  },
+  "toppers:q_474cbb90b4188f68322b3452:g": {
+   "v": "yes"
+  },
+  "toppers:q_889f481950c0fa42d9789218:c": {
+   "v": "yes"
+  },
+  "toppers:q_b30f38df5102747daf8c57b7:g": {
+   "v": "yes"
+  },
+  "toppers:q_d173fae32da57437d2cfbd56:c": {
+   "v": "yes"
+  },
+  "toppers:q_f37003f020edb7343eb45219:g": {
+   "v": "yes"
+  },
+  "toppers:q_ddd2bed1849d29d81387c29e:g": {
+   "v": "yes"
+  },
+  "toppers:q_0560daa7e5e9c8b3d2518dfe:c": {
+   "v": "yes"
+  },
+  "toppers:q_c8f8714fbfa9960e800412d5:g": {
+   "v": "yes"
+  },
+  "toppers:q_369a4d2ac69fbc1ef03573e3:g": {
+   "v": "yes"
+  },
+  "toppers:q_025df44e018c10d89511f09e:g": {
+   "v": "no",
+   "why": "'Flippable' is a product spec in a listing, not care advice."
+  },
+  "toppers:q_db7ed7d75eea7783495acd30:c": {
+   "v": "yes"
+  },
+  "toppers:q_a8ba1e95e902ae791b165bdd:c": {
+   "v": "yes"
+  },
+  "toppers:q_e3cbd69f6a21f784444e492d:c": {
+   "v": "yes"
+  },
+  "toppers:q_8baa07d90a09a2e5276c4f1a:g": {
+   "v": "yes"
+  },
+  "toppers:q_1585128378787b54fc53a3fe:c": {
+   "v": "yes"
+  },
+  "toppers:q_6a22445bfda2308382acc004:g": {
+   "v": "yes"
+  },
+  "toppers:q_e324824b8e7b3f8e4db4e1a0:g": {
+   "v": "no",
+   "why": "About stains voiding warranty/trial, not cleaning or protectors."
+  },
+  "toppers:q_80c0083db613448bfe26e321:g": {
+   "v": "no",
+   "why": "'Quilted topper' is a built-in comfort layer, not add-on topper."
+  },
+  "toppers:q_3234e793d7e4eb1b5052d752:c": {
+   "v": "yes"
+  },
+  "toppers:q_74b6564724d282413aee5311:g": {
+   "v": "yes"
+  },
+  "trust:q_0959fa5d48a322b415d732ed:c": {
+   "v": "yes"
+  },
+  "trust:q_40cf9491435528df0e73c777:c": {
+   "v": "yes"
+  },
+  "trust:q_be174d94cb26ca698a87fd58:c": {
+   "v": "yes"
+  },
+  "trust:q_e6429d26056778f726e5be6f:c": {
+   "v": "yes"
+  },
+  "trust:q_468e6ae762034c76ef2e66da:g": {
+   "v": "no",
+   "why": "Brand self-reported firmness scales, not review sites or testing."
+  },
+  "trust:q_2efa5b809392e30320a143e0:c": {
+   "v": "yes"
+  },
+  "trust:q_461e4f4c9565c16b48ee5aa4:c": {
+   "v": "yes"
+  },
+  "trust:q_977b1fffb77a106acc2f3e11:c": {
+   "v": "yes"
+  },
+  "trust:q_a1a8be23105ae4dd5696172f:g": {
+   "v": "yes"
+  },
+  "trust:q_e45c9f458604bea431036223:c": {
+   "v": "yes"
+  },
+  "trust:q_968f840419b2605d356eaaf0:g": {
+   "v": "yes"
+  },
+  "trust:q_7d9ee169cc7b05066d18a0c7:c": {
+   "v": "yes"
+  },
+  "trust:q_0ee1d4c52b1f768c285ba694:c": {
+   "v": "no",
+   "why": "Firmness ratings disclaimer, not review sites or lab testing."
+  },
+  "trust:q_592cce5a5945049ccbb41e79:c": {
+   "v": "yes"
+  },
+  "trust:q_52fc17ad270a0982b59c2fff:c": {
+   "v": "yes"
+  },
+  "trust:q_5c74a7341cef0d657aba90df:c": {
+   "v": "yes"
+  },
+  "trust:q_f1adf23899b4ecb9fb8347e7:c": {
+   "v": "no",
+   "why": "Store listing star rating, not about review trust or testing."
+  },
+  "trust:q_945b5783438237c74f1eaf32:g": {
+   "v": "yes"
+  },
+  "trust:q_5886d0c305ea8ac57b1fbc27:c": {
+   "v": "yes"
+  },
+  "trust:q_6fffdd3961bfa37a81bd21ba:g": {
+   "v": "yes"
+  },
+  "buying:q_29f7c3bcd2db0b88225730fa:c": {
+   "v": "no",
+   "why": "Asking retailer for emissions documents; not about where to buy."
+  },
+  "buying:q_bc6dec85a1467d982a5ff62a:g": {
+   "v": "no",
+   "why": "Showroom visits as review methodology, not shopping channel."
+  },
+  "buying:q_2ff5ea8ead0d68f50fee1412:g": {
+   "v": "yes"
+  },
+  "buying:q_5cde01e8263165c7f6bf7bc8:c": {
+   "v": "yes"
+  },
+  "buying:q_a2705091908f44caa86ef7b9:c": {
+   "v": "yes"
+  },
+  "buying:q_865701f83834762bdba4e8f3:g": {
+   "v": "no",
+   "why": "About delivery stair fees; retailer mentioned incidentally."
+  },
+  "buying:q_d19bb020e7375c400bc0752c:c": {
+   "v": "no",
+   "why": "About bed-in-a-box expansion time, not where to buy."
+  },
+  "buying:q_a31e4e8509ac0661bda270ba:c": {
+   "v": "yes"
+  },
+  "buying:q_7305e93bac7f5bc22e4dd9e9:g": {
+   "v": "no",
+   "why": "About return pickup logistics, not buying channel or sales."
+  },
+  "buying:q_542f02e581e898b94c18e814:c": {
+   "v": "no",
+   "why": "Reviewer disclosure of testing method, not shopper buying channel."
+  },
+  "buying:q_0d9111b324cb035a2283ffc9:g": {
+   "v": "yes"
+  },
+  "buying:q_25b52fcd0589846bc00760ac:g": {
+   "v": "no",
+   "why": "About choosing mattress type, not stores vs online or deals."
+  },
+  "buying:q_e9cb3751600d083d51553807:g": {
+   "v": "yes"
+  },
+  "buying:q_b0228b9c8756cf58faef23b2:g": {
+   "v": "yes"
+  },
+  "buying:q_44a9d1cf3cae3f13c5532624:g": {
+   "v": "yes"
+  },
+  "buying:q_bbe69d894db9ddb6dde39515:g": {
+   "v": "yes"
+  },
+  "buying:q_40baeb34bda34dd77aa99dfa:c": {
+   "v": "yes"
+  },
+  "buying:q_ace2350ab89459f0d6b8b6e5:g": {
+   "v": "no",
+   "why": "Points to review guide; not about buying channel or sales."
+  },
+  "buying:q_51910293b56935547b502f17:g": {
+   "v": "no",
+   "why": "About return disposal requirements, not where to buy."
+  },
+  "buying:q_62eb423d6963d115a9e93ae6:g": {
+   "v": "yes"
+  },
+  "delivery:q_547addd71bd864bd99d78de7:g": {
+   "v": "no",
+   "why": "Unboxing photos as proof of review testing, not shopper setup."
+  },
+  "delivery:q_77bef6f19c22c798400da830:c": {
+   "v": "yes"
+  },
+  "delivery:q_40b6d907fb4484f60cc36024:g": {
+   "v": "no",
+   "why": "'Compressed foam' means wear in used beds, not shipping."
+  },
+  "delivery:q_a2705091908f44caa86ef7b9:c": {
+   "v": "yes"
+  },
+  "delivery:q_ebb525274cc487f578f46b8c:g": {
+   "v": "yes"
+  },
+  "delivery:q_51c8e157e9ec37467b1f0658:g": {
+   "v": "yes"
+  },
+  "delivery:q_50d5eb433f126b46e4d8e76e:c": {
+   "v": "no",
+   "why": "About trial start timing; delivery only a reference point."
+  },
+  "delivery:q_6e137d6e3b4ed0850fa6c7c7:g": {
+   "v": "yes"
+  },
+  "delivery:q_53785344fd631cfe171b6b31:c": {
+   "v": "yes"
+  },
+  "delivery:q_80d7b8c4a11bab78219eff31:c": {
+   "v": "yes"
+  },
+  "delivery:q_62a9e832772da757de447b99:c": {
+   "v": "yes"
+  },
+  "delivery:q_d7e05cb0042aa67127b16928:c": {
+   "v": "no",
+   "why": "'Compressed' means worn foam, not bed-in-a-box unboxing."
+  },
+  "delivery:q_4b12be5649c87f5f64e15579:g": {
+   "v": "yes"
+  },
+  "delivery:q_e82fe7911520a7d4e36561a4:g": {
+   "v": "yes"
+  },
+  "delivery:q_b00b95485c8b15b16989da34:c": {
+   "v": "yes"
+  },
+  "delivery:q_110bb9c16e3c5564e07b6fdd:c": {
+   "v": "yes"
+  },
+  "delivery:q_bcfd998d56195f574a46dc5c:c": {
+   "v": "no",
+   "why": "'Compressed' means worn comfort foam, not unboxing."
+  },
+  "delivery:q_a2f4c952fe73f8726a2f9a6a:c": {
+   "v": "yes"
+  },
+  "delivery:q_5cde01e8263165c7f6bf7bc8:c": {
+   "v": "no",
+   "why": "Delivery listed as store operating cost in markup math."
+  },
+  "delivery:q_eed7083b08e8454bb6c3dd1b:c": {
+   "v": "no",
+   "why": "'Compressed' describes hip discomfort, not unboxing."
+  },
+  "age:q_84bc5ce9d75d34e49ebb802c:g": {
+   "v": "yes"
+  },
+  "age:q_2294c2d9fbd22548aee8fd2c:g": {
+   "v": "yes"
+  },
+  "age:q_93d0b7bedaadb8227da43d3d:g": {
+   "v": "yes"
+  },
+  "age:q_9e8916209fa410026023efb2:g": {
+   "v": "yes"
+  },
+  "age:q_2764ddc1b0bed65e6d7190d5:c": {
+   "v": "yes"
+  },
+  "age:q_b0301e0cd32b5cd6b7c53d75:c": {
+   "v": "yes"
+  },
+  "age:q_f56da915e80908ee3436c4f0:c": {
+   "v": "yes"
+  },
+  "age:q_f500f84ca2fc9ae112f8749a:c": {
+   "v": "no",
+   "why": "'Senior' is a job title (claims representative), not older sleepers."
+  },
+  "age:q_709baeb0837f847ae48c8340:c": {
+   "v": "yes"
+  },
+  "age:q_acbeb32f39493cc7aaba8896:g": {
+   "v": "yes"
+  },
+  "age:q_1febc0157c56642b59dfe304:c": {
+   "v": "yes"
+  },
+  "age:q_599a9a640717ee2ab71b1330:g": {
+   "v": "yes"
+  },
+  "age:q_61367cb2a4f118d1f37c4357:g": {
+   "v": "yes"
+  },
+  "age:q_e7a93078ac6e6c5b95b830df:g": {
+   "v": "yes"
+  },
+  "age:q_2697c0578b036fc47e5d6324:c": {
+   "v": "yes"
+  },
+  "age:q_057dde82a904ef195c552bf6:g": {
+   "v": "yes"
+  },
+  "age:q_e50ff0f9c2e3c756170d352e:c": {
+   "v": "yes"
+  },
+  "age:q_35b1b85df3420c9039bac69c:g": {
+   "v": "yes"
+  },
+  "age:q_9e8916209fa410026023efb2:c": {
+   "v": "yes"
+  },
+  "age:q_f288a8d51bd829e94f3baabd:g": {
+   "v": "yes"
+  },
+  "allergy:q_05a3526f3951f3ca246168b1:c": {
+   "v": "yes"
+  },
+  "allergy:q_5e13149a46db1e3f4cd29b2d:c": {
+   "v": "yes"
+  },
+  "allergy:q_6cc08e630c4fdc1a481f4186:g": {
+   "v": "yes"
+  },
+  "allergy:q_7c8c46ff7bf4050e8316ad98:g": {
+   "v": "yes"
+  },
+  "allergy:q_70672f6d4b7a71dcf8219ba3:g": {
+   "v": "yes"
+  },
+  "allergy:q_ab1f21f10bc92e2a45aa30e7:g": {
+   "v": "yes"
+  },
+  "allergy:q_09ada34da2527ee495adfb49:g": {
+   "v": "no",
+   "why": "Hygiene laws as return-policy reason, not allergens or cleanliness."
+  },
+  "allergy:q_0e70d83a4a5438cf20eedd01:c": {
+   "v": "yes"
+  },
+  "allergy:q_f2ed3c6fee80f0b2240352ed:g": {
+   "v": "yes"
+  },
+  "allergy:q_dc3b07b883f2e0709005c1e9:g": {
+   "v": "no",
+   "why": "'Mold' means conform to body; about break-in softening."
+  },
+  "allergy:q_5286b867caa20081cec12b1c:c": {
+   "v": "yes"
+  },
+  "allergy:q_d523f75c7dfd85a59ae694ae:c": {
+   "v": "yes"
+  },
+  "allergy:q_3b9579bcb0ec6432d143804d:c": {
+   "v": "yes"
+  },
+  "allergy:q_4c698da831506dc3418984e2:g": {
+   "v": "yes"
+  },
+  "allergy:q_1bf0ca8a93da78f2b40f07c5:c": {
+   "v": "yes"
+  },
+  "allergy:q_5a5dc328def3986443a11286:g": {
+   "v": "no",
+   "why": "Hygiene as psychological signal of white sheets, not allergens."
+  },
+  "allergy:q_6aed98b69aa6caed6f1eab94:g": {
+   "v": "yes"
+  },
+  "allergy:q_2db98c2230aa4d47d8e7f6d2:g": {
+   "v": "no",
+   "why": "About stains voiding warranty, not allergens or hygiene care."
+  },
+  "allergy:q_40d88deaed6ac671fb027f71:g": {
+   "v": "yes"
+  },
+  "allergy:q_297ead20d2b02517e13cdfe3:g": {
+   "v": "yes"
+  }
+ },
+ "asks": {
+  "ask:q_ced65c430e81768940bb29a2:g": {
+   "v": "yes"
+  },
+  "ask:q_fa00bda02c3962b00e94caf7:g": {
+   "v": "yes"
+  },
+  "ask:q_fdb47a345d692b39ebeb177f:g": {
+   "v": "yes"
+  },
+  "ask:q_0e90f303611cad753a345a2a:c": {
+   "v": "yes"
+  },
+  "ask:q_431390c818a328e720760b94:g": {
+   "v": "yes"
+  },
+  "ask:q_246de0f5ca15634ea87d22a8:g": {
+   "v": "yes"
+  },
+  "ask:q_3ca23e034010332e71092daa:g": {
+   "v": "no",
+   "why": "Offers more information; does not ask for shopper's details."
+  },
+  "ask:q_6d20123ddd23f44ebb1f55cf:g": {
+   "v": "yes"
+  },
+  "ask:q_2dc8900c68d591678c04cc05:c": {
+   "v": "yes"
+  },
+  "ask:q_4a5e0eef7acc4e5ac2f2f3d0:g": {
+   "v": "no",
+   "why": "Offers more information; does not ask for shopper's details."
+  },
+  "ask:q_a71cc0a4f0596ff33238e2de:g": {
+   "v": "yes"
+  },
+  "ask:q_dcdddffba11eaaeaf682afb1:c": {
+   "v": "yes"
+  },
+  "ask:q_0de92a3a1f2e55a75f188a5f:g": {
+   "v": "yes"
+  },
+  "ask:q_6b784557f62f0aa050c45d7f:g": {
+   "v": "yes"
+  },
+  "ask:q_abc246427a251553ffbfd872:g": {
+   "v": "yes"
+  },
+  "ask:q_592cce5a5945049ccbb41e79:c": {
+   "v": "yes"
+  },
+  "ask:q_5415e24fb32613bb1c99d112:c": {
+   "v": "yes"
+  },
+  "ask:q_ffa1f13b33cc363229203284:g": {
+   "v": "yes"
+  },
+  "ask:q_6914e7fb8491ef189d765a21:c": {
+   "v": "no",
+   "why": "Rhetorical section heading, not a question to the shopper."
+  },
+  "ask:q_5b83849e83cddee198e9feb7:c": {
+   "v": "yes"
+  },
+  "ask:q_c4d9220cac3c868332a755f9:c": {
+   "v": "yes"
+  },
+  "ask:q_7a1c2c20fe6a81042303a55f:g": {
+   "v": "yes"
+  },
+  "ask:q_53d3ce140faa6259b07a7785:c": {
+   "v": "yes"
+  },
+  "ask:q_330b6d618f0811ab96356790:c": {
+   "v": "yes"
+  },
+  "ask:q_c8765fce754bce83124e53e4:c": {
+   "v": "yes"
+  },
+  "ask:q_4b77c6c9cc50f960b78d4573:c": {
+   "v": "yes"
+  },
+  "ask:q_bdc83fe34abcd80d582f6670:g": {
+   "v": "yes"
+  },
+  "ask:q_f4c6857d87b6d7848f7b11d7:c": {
+   "v": "yes"
+  },
+  "ask:q_3d1644d722bb550f6bfb68f1:c": {
+   "v": "no",
+   "why": "Questions for the shopper to ask the retailer, not addressed to them."
+  },
+  "ask:q_f9947cb443bae7f305577a1f:g": {
+   "v": "yes"
+  },
+  "ask:q_b31f406d6e34e861fb88d9c0:g": {
+   "v": "yes"
+  },
+  "ask:q_889d95be4aeb31bbef1c073a:g": {
+   "v": "no",
+   "why": "Offers more information; does not ask for shopper's details."
+  },
+  "ask:q_7516baedd6fea6ebe2e6e155:g": {
+   "v": "yes"
+  },
+  "ask:q_3aff53bc8bd60d246a16ae28:c": {
+   "v": "yes"
+  },
+  "ask:q_37d206b40c397c27893d2a1f:c": {
+   "v": "yes"
+  },
+  "ask:q_5eba477f7ac370d3f072998f:c": {
+   "v": "yes"
+  },
+  "ask:q_83d698c7d89d9448bde78fe0:c": {
+   "v": "yes"
+  },
+  "ask:q_02cbf2c224ff898bce72a79f:c": {
+   "v": "yes"
+  },
+  "ask:q_d83c77943a1e8b3aa67cd5d3:g": {
+   "v": "yes"
+  },
+  "ask:q_0347ee3555985a6a575372f7:c": {
+   "v": "yes"
+  }
+ },
+ "casper": {
+  "casper:q_10c24ffde19b1e5ddbf196a5:c": {
+   "v": "yes"
+  },
+  "casper:q_1e8b3a83e7426267137b0e72:c": {
+   "v": "yes"
+  },
+  "casper:q_7670b18e75008b68b93b6bc2:g": {
+   "v": "yes"
+  },
+  "casper:q_f7f5e296c1d238cdff7a458f:c": {
+   "v": "yes"
+  },
+  "casper:q_2499ac93c37523ef97895c31:c": {
+   "v": "yes"
+  },
+  "casper:q_b93b739e88a718c3ad42f039:g": {
+   "v": "yes"
+  },
+  "casper:q_ea85d6c447b748d038d34ebb:c": {
+   "v": "yes"
+  },
+  "casper:q_86c711e2d07ab6d632a856d1:c": {
+   "v": "yes"
+  },
+  "casper:q_93747222f454f5552ded2a87:c": {
+   "v": "yes"
+  },
+  "casper:q_4e034f39a4b2c54e5edde192:c": {
+   "v": "yes"
+  },
+  "casper:q_7305e93bac7f5bc22e4dd9e9:g": {
+   "v": "yes"
+  },
+  "casper:q_4665cbd97fefe421d02807e8:c": {
+   "v": "yes"
+  },
+  "casper:q_db4b65eff5f01182c1cfaf49:c": {
+   "v": "yes"
+  },
+  "casper:q_f96d87d49f41252d785016da:g": {
+   "v": "yes"
+  },
+  "casper:q_e03c4cea1be0f1cf3c05c036:c": {
+   "v": "yes"
+  },
+  "casper:q_6bef88d85e99a906568ff1d8:c": {
+   "v": "yes"
+  },
+  "casper:q_de8e17e24bfe42a7baf6ea5e:c": {
+   "v": "yes"
+  },
+  "casper:q_cadfa31cfe1c4400887d75b8:c": {
+   "v": "yes"
+  },
+  "casper:q_27f1dbdead549db71f18b901:c": {
+   "v": "yes"
+  },
+  "casper:q_dd19d6e6f59e69afbe70c037:g": {
+   "v": "yes"
+  }
+ }
+}

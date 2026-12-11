@@ -1,0 +1,499 @@
+{
+ "passages": {
+  "heat:q_2272f933e6402195063e642b:c": {
+   "v": "yes"
+  },
+  "heat:q_b1e2fa1712a27f568c3051cc:c": {
+   "v": "yes"
+  },
+  "heat:q_866099a48e0f61f917eabe94:c": {
+   "v": "yes"
+  },
+  "heat:q_48c469b848fea87d6e55e25d:g": {
+   "v": "no",
+   "why": "Body heat softening new foam; not heat retention or cooling."
+  },
+  "heat:q_46b6f40083c2399dd5ed1055:c": {
+   "v": "no",
+   "why": "Airflow under mattress about mold and moisture, not heat."
+  },
+  "heat:q_7659a39ac013a7a985665e28:c": {
+   "v": "yes"
+  },
+  "heat:q_542f02e581e898b94c18e814:c": {
+   "v": "yes"
+  },
+  "heat:q_5f088922d8c0ae3c53bfa8e5:c": {
+   "v": "yes"
+  },
+  "heat:q_efe67de8171d95e3a97b637c:g": {
+   "v": "yes"
+  },
+  "heat:q_bbdd31385fc03bdeb0c7879f:g": {
+   "v": "yes"
+  },
+  "heat:q_4171cb3696c0c7d310e02998:c": {
+   "v": "yes"
+  },
+  "heat:q_eaa9d597a94888122f9b5e3a:g": {
+   "v": "yes"
+  },
+  "heat:q_4d066be9f60699f18f854c44:c": {
+   "v": "no",
+   "why": "Cooling only in a product name in a price list."
+  },
+  "heat:q_e9f13ffd88ef5d1cd838eacd:g": {
+   "v": "yes"
+  },
+  "heat:q_edef85f2500bef65291b986f:g": {
+   "v": "no",
+   "why": "Sweat stains voiding warranty; not about sleeping hot."
+  },
+  "heat:q_4c698da831506dc3418984e2:c": {
+   "v": "yes"
+  },
+  "heat:q_2294c2d9fbd22548aee8fd2c:g": {
+   "v": "yes"
+  },
+  "heat:q_39f5bda1cd59fa2265323edf:g": {
+   "v": "yes"
+  },
+  "heat:q_2ff5ea8ead0d68f50fee1412:g": {
+   "v": "yes"
+  },
+  "heat:q_40cf9491435528df0e73c777:c": {
+   "v": "yes"
+  },
+  "partner:q_ced8d96189c3d18964d75c17:c": {
+   "v": "yes"
+  },
+  "partner:q_ff389d957e3ff25d0f38fd80:g": {
+   "v": "yes"
+  },
+  "partner:q_0f12195ce8326061f067942e:c": {
+   "v": "yes"
+  },
+  "partner:q_5b83849e83cddee198e9feb7:g": {
+   "v": "yes"
+  },
+  "partner:q_671d48c8333b2504cb5b2d57:c": {
+   "v": "yes"
+  },
+  "partner:q_eaa9d597a94888122f9b5e3a:c": {
+   "v": "no",
+   "why": "'A couple of years' means time, not bed partners."
+  },
+  "partner:q_547addd71bd864bd99d78de7:c": {
+   "v": "yes"
+  },
+  "partner:q_b1ab4cad688af4bbb5a96b48:g": {
+   "v": "yes"
+  },
+  "partner:q_37d206b40c397c27893d2a1f:g": {
+   "v": "yes"
+  },
+  "partner:q_9cb85ce1a5fe3f7e4e3f1494:g": {
+   "v": "yes"
+  },
+  "partner:q_48087630de386da7d99f7faa:g": {
+   "v": "yes"
+  },
+  "partner:q_e20d780fc0dbac38ef213b49:c": {
+   "v": "yes"
+  },
+  "partner:q_53d3ce140faa6259b07a7785:g": {
+   "v": "yes"
+  },
+  "partner:q_0959fa5d48a322b415d732ed:c": {
+   "v": "yes"
+  },
+  "partner:q_50bfaf13271328fa236772f7:c": {
+   "v": "yes"
+  },
+  "partner:q_8b61264213e0e26fc72210f5:c": {
+   "v": "no",
+   "why": "'A couple of questions'; not about bed partners."
+  },
+  "partner:q_0cd8ff26542baf36f50b1de6:c": {
+   "v": "yes"
+  },
+  "partner:q_4e034f39a4b2c54e5edde192:g": {
+   "v": "yes"
+  },
+  "partner:q_48a91ab9d10a343aec028b66:g": {
+   "v": "yes"
+  },
+  "partner:q_886284cd9430e379fecb6706:g": {
+   "v": "yes"
+  },
+  "edge:q_64046efc65655a0105a5ddfe:g": {
+   "v": "no",
+   "why": "Sitting on edge as a test pose; edge sturdiness not discussed."
+  },
+  "edge:q_b651fb01efc3557e2b217989:c": {
+   "v": "yes"
+  },
+  "edge:q_24e5a0438ff4f4005ead5696:c": {
+   "v": "no",
+   "why": "Sitting on edge to judge bed height, not edge sturdiness."
+  },
+  "edge:q_bf947ec59b90b44b95bb979d:g": {
+   "v": "yes"
+  },
+  "edge:q_1b408825ffb24cbb98447dd4:g": {
+   "v": "yes"
+  },
+  "edge:q_9913518e137f80d6baf4b938:c": {
+   "v": "yes"
+  },
+  "edge:q_d5dd9853ed666607e9fe37a8:c": {
+   "v": "yes"
+  },
+  "edge:q_f4fac6eb759774dfa4952ed2:c": {
+   "v": "yes"
+  },
+  "edge:q_10739f448503fee90f2b00aa:g": {
+   "v": "yes"
+  },
+  "edge:q_bab5fc6f198e13df590e3d3b:c": {
+   "v": "yes"
+  },
+  "edge:q_1e50ae8802163af6691225de:c": {
+   "v": "yes"
+  },
+  "edge:q_af38e60256cb6c774188c82b:g": {
+   "v": "no",
+   "why": "Sitting on edge refers to bed height, not edge sturdiness."
+  },
+  "edge:q_f4c9524dea927a325c428d94:c": {
+   "v": "no",
+   "why": "Sitting on edge refers to bed height, not edge sturdiness."
+  },
+  "edge:q_e0784ef319cecfb054d7a724:g": {
+   "v": "yes"
+  },
+  "edge:q_83d698c7d89d9448bde78fe0:c": {
+   "v": "yes"
+  },
+  "edge:q_ffda9e656e7ea36e9738c797:c": {
+   "v": "yes"
+  },
+  "edge:q_9b6a9de8bbd584cc451cbc9f:c": {
+   "v": "yes"
+  },
+  "edge:q_d37701dcfba6bb7cbf829249:g": {
+   "v": "yes"
+  },
+  "edge:q_1dd815a4c7ca528e4cb7ca08:c": {
+   "v": "yes"
+  },
+  "edge:q_abc246427a251553ffbfd872:g": {
+   "v": "yes"
+  },
+  "lifespan:q_1ec07b51bef39f386531c3f5:g": {
+   "v": "yes"
+  },
+  "lifespan:q_b0a0559ae7a26fb554914bae:g": {
+   "v": "yes"
+  },
+  "lifespan:q_9952eb837b701ab1cb1b8c17:g": {
+   "v": "yes"
+  },
+  "lifespan:q_a61cff549de03f2057848ebe:g": {
+   "v": "yes"
+  },
+  "lifespan:q_b09f509a4f9b2f47fc407131:g": {
+   "v": "yes"
+  },
+  "lifespan:q_ec76af8224509476847a31eb:g": {
+   "v": "yes"
+  },
+  "lifespan:q_1eb3bcb32553761b285d7f9b:g": {
+   "v": "yes"
+  },
+  "lifespan:q_8e28a8082e595f3edcf7c2c8:c": {
+   "v": "yes"
+  },
+  "lifespan:q_c62e63ca4faced3ff4ea10ff:g": {
+   "v": "yes"
+  },
+  "lifespan:q_4faa10a19bef6ec2130fd9ba:g": {
+   "v": "no",
+   "why": "'Last' refers to sleep trial length, not mattress lifespan."
+  },
+  "lifespan:q_225c4c654da36295ce349972:g": {
+   "v": "yes"
+  },
+  "lifespan:q_cd9a396b57b2af00dda808f6:g": {
+   "v": "yes"
+  },
+  "lifespan:q_369a4d2ac69fbc1ef03573e3:g": {
+   "v": "yes"
+  },
+  "lifespan:q_9b7f70208c229725a6de5f76:g": {
+   "v": "no",
+   "why": "Foam density used to match models, not longevity."
+  },
+  "lifespan:q_11dc9348c7fd1a394c936cb3:g": {
+   "v": "yes"
+  },
+  "lifespan:q_6789fab2b72eb061e0676e30:c": {
+   "v": "yes"
+  },
+  "lifespan:q_2d1f7773e1ef8d9cea441288:c": {
+   "v": "yes"
+  },
+  "lifespan:q_092f775e1889d48197060ed7:c": {
+   "v": "yes"
+  },
+  "lifespan:q_401b674d3966655a9666043b:c": {
+   "v": "no",
+   "why": "Asks the user's age, not mattress age."
+  },
+  "lifespan:q_d0beacc2630172fa1f7457e8:g": {
+   "v": "yes"
+  },
+  "trial:q_457c382dc018b97ada58a75c:g": {
+   "v": "yes"
+  },
+  "trial:q_47d8925d121fba80a5857c7b:c": {
+   "v": "yes"
+  },
+  "trial:q_193018342ccc4d83404436ef:c": {
+   "v": "yes"
+  },
+  "trial:q_866ea54061b1c5348cf997f9:c": {
+   "v": "yes"
+  },
+  "trial:q_74e79320ee4abc8393cbbb1a:c": {
+   "v": "yes"
+  },
+  "trial:q_5335469af74be6e76ab4d589:g": {
+   "v": "yes"
+  },
+  "trial:q_24b1a92c977c6f44f475c109:g": {
+   "v": "yes"
+  },
+  "trial:q_18be021a7821151c1c89e71e:g": {
+   "v": "yes"
+  },
+  "trial:q_1710b8a2860b30ab4d85a132:g": {
+   "v": "yes"
+  },
+  "trial:q_fa00bda02c3962b00e94caf7:c": {
+   "v": "yes"
+  },
+  "trial:q_7fa914d868ed05b60d0eac8c:g": {
+   "v": "yes"
+  },
+  "trial:q_bbba752647598fa3bd87e234:g": {
+   "v": "yes"
+  },
+  "trial:q_89fbf869f0088178940ae962:c": {
+   "v": "yes"
+  },
+  "trial:q_6e2cf922aae143ac71d27d17:g": {
+   "v": "yes"
+  },
+  "trial:q_a2f4c952fe73f8726a2f9a6a:c": {
+   "v": "yes"
+  },
+  "trial:q_cae6dbff359faf15ea5f2a0e:g": {
+   "v": "yes"
+  },
+  "trial:q_d40b62349d20a0acc3927153:c": {
+   "v": "yes"
+  },
+  "trial:q_61fefee94e30e85eeda69a97:c": {
+   "v": "yes"
+  },
+  "trial:q_cf433287a3174c5f840b7091:c": {
+   "v": "yes"
+  },
+  "trial:q_e03c4cea1be0f1cf3c05c036:c": {
+   "v": "yes"
+  },
+  "safety:q_3fed27b8d33e257f9d7dd29e:g": {
+   "v": "yes"
+  },
+  "safety:q_63446fc049b5d99e4e23bc98:g": {
+   "v": "yes"
+  },
+  "safety:q_6989dc55734e2f258f506d39:g": {
+   "v": "yes"
+  },
+  "safety:q_86c711e2d07ab6d632a856d1:g": {
+   "v": "yes"
+  },
+  "safety:q_a48a99913f9fcc9c94fe6323:c": {
+   "v": "yes"
+  },
+  "safety:q_33f3985ac0552bc0f6acd4f9:c": {
+   "v": "yes"
+  },
+  "safety:q_11dc9348c7fd1a394c936cb3:c": {
+   "v": "yes"
+  },
+  "safety:q_7aa530dd359ac5616c8c12e2:g": {
+   "v": "yes"
+  },
+  "safety:q_b7a211f55954702c68ed7222:g": {
+   "v": "yes"
+  },
+  "safety:q_184dbee9ff6c5e1628d1da1b:g": {
+   "v": "yes"
+  },
+  "safety:q_baf22ff24a16d5a388315e88:c": {
+   "v": "yes"
+  },
+  "safety:q_0f7351e26f0975abd8c21479:c": {
+   "v": "no",
+   "why": "'Organic' means organic search traffic, not materials."
+  },
+  "safety:q_03569a3c9332fd6b038565a4:g": {
+   "v": "yes"
+  },
+  "safety:q_ea897d206d268c94f26ec739:g": {
+   "v": "yes"
+  },
+  "safety:q_52fc17ad270a0982b59c2fff:g": {
+   "v": "yes"
+  },
+  "safety:q_611fac41d9e408b46a47160b:c": {
+   "v": "yes"
+  },
+  "safety:q_528d8b232c842d25030a8316:c": {
+   "v": "yes"
+  },
+  "safety:q_d82b7aaccb03ce79f3c3b82f:c": {
+   "v": "no",
+   "why": "Foam chemicals as raw-material cost driver, not safety."
+  },
+  "safety:q_d19bb020e7375c400bc0752c:g": {
+   "v": "yes"
+  },
+  "safety:q_e3f7e616223e11d1ce340fc3:c": {
+   "v": "yes"
+  },
+  "size:q_b9136f0e187ae5703fc75482:c": {
+   "v": "yes"
+  },
+  "size:q_4451582816f04664af6ea189:g": {
+   "v": "yes"
+  },
+  "size:q_1480e8e8a3dfba27e37be4c3:g": {
+   "v": "yes"
+  },
+  "size:q_cef3cb8effe874da936e8993:c": {
+   "v": "yes"
+  },
+  "size:q_26d5448716c3d48d0f99e145:g": {
+   "v": "yes"
+  },
+  "size:q_e40265b1672e5513949f9204:c": {
+   "v": "yes"
+  },
+  "size:q_ab3da12cfa70d27a24b6ec01:g": {
+   "v": "yes"
+  },
+  "size:q_f1adf23899b4ecb9fb8347e7:c": {
+   "v": "yes"
+  },
+  "size:q_761391d507ab381f69658939:c": {
+   "v": "yes"
+  },
+  "size:q_a3553429f152fa0d7caac176:c": {
+   "v": "yes"
+  },
+  "size:q_de1d11095db760f59ac400ad:c": {
+   "v": "yes"
+  },
+  "size:q_a39a0f30d53c622618fd3edd:c": {
+   "v": "yes"
+  },
+  "size:q_b09f509a4f9b2f47fc407131:g": {
+   "v": "yes"
+  },
+  "size:q_72ea59f18b819f89815fe274:g": {
+   "v": "yes"
+  },
+  "size:q_93eb470258b4737a62be6428:g": {
+   "v": "yes"
+  },
+  "size:q_7d1fe681778f5459de16ff92:g": {
+   "v": "yes"
+  },
+  "size:q_d7a6c12af6795ac9a6987cc1:g": {
+   "v": "yes"
+  },
+  "size:q_431a377f8f655b4aea01998a:g": {
+   "v": "yes"
+  },
+  "size:q_0b4a7e44e4d14977b5ad024f:c": {
+   "v": "yes"
+  },
+  "size:q_fcd0474f3d4460cc6e4033c7:c": {
+   "v": "yes"
+  },
+  "base:q_82e4e2034e29d0c0945e3d3c:c": {
+   "v": "yes"
+  },
+  "base:q_6aaa8d14878cdace015b4d54:g": {
+   "v": "yes"
+  },
+  "base:q_10ec311e88cdeb29f331d471:c": {
+   "v": "yes"
+  },
+  "base:q_04dd190bf3d8d1cc97812f17:c": {
+   "v": "yes"
+  },
+  "base:q_bd980f562b89029e701b927b:c": {
+   "v": "yes"
+  },
+  "base:q_81d6edfa1210a4eedf8c59fa:g": {
+   "v": "yes"
+  },
+  "base:q_5add02eb03d22783140e10bd:c": {
+   "v": "yes"
+  },
+  "base:q_68da10a35e9c612d51a6e94c:c": {
+   "v": "yes"
+  },
+  "base:q_d5329b4193fba434a412449f:c": {
+   "v": "yes"
+  },
+  "base:q_04dd190bf3d8d1cc97812f17:g": {
+   "v": "yes"
+  },
+  "base:q_44e8edbec4d17bdef4ccac05:g": {
+   "v": "yes"
+  },
+  "base:q_2b62a8d8b683d72a8f1f1971:c": {
+   "v": "yes"
+  },
+  "base:q_fa4253c6b621f9040229718a:g": {
+   "v": "yes"
+  },
+  "base:q_2d611b85fe4378160de3aac1:c": {
+   "v": "yes"
+  },
+  "base:q_10739f448503fee90f2b00aa:g": {
+   "v": "yes"
+  },
+  "base:q_52236d3b04aefe8b767347aa:g": {
+   "v": "yes"
+  },
+  "base:q_ee5b18038891244372e42900:g": {
+   "v": "yes"
+  },
+  "base:q_bfdf54348965d198f2e1c484:g": {
+   "v": "yes"
+  },
+  "base:q_a0ab7cb895ed3ad31935ce64:c": {
+   "v": "yes"
+  },
+  "base:q_5335469af74be6e76ab4d589:g": {
+   "v": "yes"
+  }
+ }
+}

@@ -1,0 +1,626 @@
+{
+ "passages": [
+  {
+   "id": "buying:q_221530f7dcb084bffd8704b5:g",
+   "theme": "Where and when to buy",
+   "definition": "Stores versus online brands, trying in person, sales and discounts.",
+   "question": "How can I fix motion transfer so I stop feeling my partner moving?",
+   "passage": "Add a Thick Memory Foam Topper: If buying a new mattress isn't in the budget, a dense 3-inch memory foam or latex topper can absorb a good deal of surface movement."
+  },
+  {
+   "id": "buying:q_2c551f78f044abd5b0d7117a:g",
+   "theme": "Where and when to buy",
+   "definition": "Stores versus online brands, trying in person, sales and discounts.",
+   "question": "How can I tell if two mattresses from different stores are basically the same one?",
+   "passage": "…early identical one) and give it different model names or cover fabrics at different stores (like Macy’s, Mattress Firm, or Costco) to prevent you from price-matching.To figure out if two mattresses from different stores are actually the same, use these steps:"
+  },
+  {
+   "id": "buying:q_82c14188fc5dac2c3041cad8:c",
+   "theme": "Where and when to buy",
+   "definition": "Stores versus online brands, trying in person, sales and discounts.",
+   "question": "What financial relationships besides affiliate links can create bias in mattress reviews?",
+   "passage": "The FTC recognizes free and discounted products as potential material financial connections that may warrant disclosure."
+  },
+  {
+   "id": "buying:q_6d874bb8018020ff6c3a049c:g",
+   "theme": "Where and when to buy",
+   "definition": "Stores versus online brands, trying in person, sales and discounts.",
+   "question": "Why do 'best mattress' top-10 lists favor certain brands?",
+   "passage": "Direct-to-consumer (DTC) mattress brands built their entire business models around digital advertising and affiliate marketing rather than brick-and-mortar retail space."
+  },
+  {
+   "id": "buying:q_1f5abbec9f26dfd69eab8f49:g",
+   "theme": "Where and when to buy",
+   "definition": "Stores versus online brands, trying in person, sales and discounts.",
+   "question": "Are Helix, Brooklyn Bedding, Bear, Nolah, Birch and Leesa independent competing brands?",
+   "passage": "…different customer segments (e.g., Birch focuses on organic/natural materials, Bear targets active recovery/athletes, Nolah emphasizes sleep technology and pressure relief, and Brooklyn Bedding handles much of its own direct-to-consumer factory manufacturing)."
+  },
+  {
+   "id": "buying:q_808d9c6859cc4ce3332deb6e:g",
+   "theme": "Where and when to buy",
+   "definition": "Stores versus online brands, trying in person, sales and discounts.",
+   "question": "What should I ask a salesperson to find out if a mattress is a store-exclusive model?",
+   "passage": "\"If I find the exact same internal build or national equivalent cheaper at another store, will you price match it?\""
+  },
+  {
+   "id": "buying:q_0b369111095815a2c76f93a9:c",
+   "theme": "Where and when to buy",
+   "definition": "Stores versus online brands, trying in person, sales and discounts.",
+   "question": "What red flags should make me walk away from a budget mattress?",
+   "passage": "Some are serious enough that I'd walk away, even if the mattress feels comfortable in the showroom."
+  },
+  {
+   "id": "buying:q_13f5837f7f588ca2a5459f08:c",
+   "theme": "Where and when to buy",
+   "definition": "Stores versus online brands, trying in person, sales and discounts.",
+   "question": "What purchase terms should I compare when deciding between two similar mattresses?",
+   "passage": "This is arguably the most important category because you can't fully evaluate a mattress in a showroom."
+  },
+  {
+   "id": "buying:q_6302de4ad706efa20a470a4b:g",
+   "theme": "Where and when to buy",
+   "definition": "Stores versus online brands, trying in person, sales and discounts.",
+   "question": "Do mattress companies charge a fee when you return a mattress during the trial?",
+   "passage": "Free Returns & Pickups: Many direct-to-consumer online brands (such as Casper, Purple, Tuft & Needle, and Brooklyn Bedding) offer free returns and pick up the mattress at no extra charge during the trial period."
+  },
+  {
+   "id": "buying:q_bab5fc6f198e13df590e3d3b:g",
+   "theme": "Where and when to buy",
+   "definition": "Stores versus online brands, trying in person, sales and discounts.",
+   "question": "Best affordable mattress in 2026, what's worth the money right now?",
+   "passage": "Price: Around $349–$700 depending on ongoing sales (often 50% off or discounted)."
+  },
+  {
+   "id": "buying:q_f4fac6eb759774dfa4952ed2:c",
+   "theme": "Where and when to buy",
+   "definition": "Stores versus online brands, trying in person, sales and discounts.",
+   "question": "What should I look for in a mattress so I don't feel my partner moving at night?",
+   "passage": "When visiting a mattress store, don't just lie down by yourself."
+  },
+  {
+   "id": "buying:q_e6e9e31fdb6d0cbc392d9b70:c",
+   "theme": "Where and when to buy",
+   "definition": "Stores versus online brands, trying in person, sales and discounts.",
+   "question": "Can you haggle prices at a mattress firm?",
+   "passage": "You can haggle at Mattress Firm, and it's actually worth doing."
+  },
+  {
+   "id": "buying:q_3f605fb2979f461e02771304:c",
+   "theme": "Where and when to buy",
+   "definition": "Stores versus online brands, trying in person, sales and discounts.",
+   "question": "Should I wait for a sale if my current mattress is hurting my sleep?",
+   "passage": "There's a middle ground: start shopping now, identify the right mattress, and look for a good deal before purchasing."
+  },
+  {
+   "id": "buying:q_a4ef0ee3cf4cf9c66ea3730a:g",
+   "theme": "Where and when to buy",
+   "definition": "Stores versus online brands, trying in person, sales and discounts.",
+   "question": "How can I avoid being misled by mattress discounts and promotions?",
+   "passage": "To avoid being misled by mattress discounts, you must understand that the \"sale price\" is almost always the actual retail price ."
+  },
+  {
+   "id": "buying:q_1e8b3a83e7426267137b0e72:c",
+   "theme": "Where and when to buy",
+   "definition": "Stores versus online brands, trying in person, sales and discounts.",
+   "question": "How do discount codes on mattress review sites reveal affiliate deals?",
+   "passage": "How discount codes on mattress review sites reveal affiliate deals"
+  },
+  {
+   "id": "buying:q_74955f1a5b14c2c8f6d2e029:c",
+   "theme": "Where and when to buy",
+   "definition": "Stores versus online brands, trying in person, sales and discounts.",
+   "question": "What should I avoid when shopping for a high-end mattress?",
+   "passage": "Claims that a mattress is worth $10,000 but is perpetually discounted to $4,000."
+  },
+  {
+   "id": "buying:q_bd17a014e57d5fbb47bd7119:c",
+   "theme": "Where and when to buy",
+   "definition": "Stores versus online brands, trying in person, sales and discounts.",
+   "question": "Why do some mattress review sites only recommend bed-in-a-box online brands?",
+   "passage": "These manufacturers don't necessarily have the same affiliate-marketing infrastructure or incentives as direct-to-consumer brands."
+  },
+  {
+   "id": "buying:q_e3f7e616223e11d1ce340fc3:c",
+   "theme": "Where and when to buy",
+   "definition": "Stores versus online brands, trying in person, sales and discounts.",
+   "question": "What kinds of negative points should a trustworthy mattress review cover?",
+   "passage": "Promotional discounts make the regular price misleading."
+  },
+  {
+   "id": "buying:q_dbfdbe904cff76270cfae2e2:c",
+   "theme": "Where and when to buy",
+   "definition": "Stores versus online brands, trying in person, sales and discounts.",
+   "question": "What disclosure phrases indicate a mattress review is sponsored or affiliate-based?",
+   "passage": "“We received a discounted mattress.”"
+  },
+  {
+   "id": "buying:q_1710b8a2860b30ab4d85a132:g",
+   "theme": "Where and when to buy",
+   "definition": "Stores versus online brands, trying in person, sales and discounts.",
+   "question": "Does it cost money to return a mattress during a risk-free online trial?",
+   "passage": "Free Return Policies: Many popular direct-to-consumer brands (like Nectar) provide completely free returns and arrange a local pickup or donation process at no extra charge."
+  },
+  {
+   "id": "delivery:q_b6107df757a2c32bbc9f272b:c",
+   "theme": "Delivery and setup",
+   "definition": "White-glove delivery, unboxing a compressed mattress, old mattress removal.",
+   "question": "Which mattress brands give you the best value for the money?",
+   "passage": "A good option if you're willing to spend more for construction and delivery service."
+  },
+  {
+   "id": "delivery:q_547addd71bd864bd99d78de7:g",
+   "theme": "Delivery and setup",
+   "definition": "White-glove delivery, unboxing a compressed mattress, old mattress removal.",
+   "question": "How can I tell if a mattress review website is truly independent or earning commissions?",
+   "passage": "The Fix: True testing leaves a paper trail of physical proof: unboxing photos/videos, actual edge-support measurements, motion-transfer drop tests, or cutting the mattress open to inspect internal foam and coil density (as done in lab-tested publications)."
+  },
+  {
+   "id": "delivery:q_d82ae89e42edac6c94b0b2f5:c",
+   "theme": "Delivery and setup",
+   "definition": "White-glove delivery, unboxing a compressed mattress, old mattress removal.",
+   "question": "How does Casper's mattress return policy work?",
+   "passage": "Return shipping fee? | Free"
+  },
+  {
+   "id": "delivery:q_e50ff0f9c2e3c756170d352e:g",
+   "theme": "Delivery and setup",
+   "definition": "White-glove delivery, unboxing a compressed mattress, old mattress removal.",
+   "question": "Who should not use a memory foam mattress?",
+   "passage": "People with Chemical Sensitivities or Allergies: Traditional memory foam can release volatile organic compounds (VOCs) and chemical odors through a process called off-gassing when first unboxed."
+  },
+  {
+   "id": "delivery:q_dc1a816cfa1b73d16942b502:c",
+   "theme": "Delivery and setup",
+   "definition": "White-glove delivery, unboxing a compressed mattress, old mattress removal.",
+   "question": "How long does it take a bed-in-a-box mattress to fully expand after unboxing?",
+   "passage": "A typical bed-in-a-box mattress takes 24–72 hours to fully expand after unboxing, although many mattresses reach nearly their full size within the first 4–8 hours."
+  },
+  {
+   "id": "delivery:q_e45c9f458604bea431036223:c",
+   "theme": "Delivery and setup",
+   "definition": "White-glove delivery, unboxing a compressed mattress, old mattress removal.",
+   "question": "Is there any high quality mattress that is easy to move?",
+   "passage": "Ships compressed in a box"
+  },
+  {
+   "id": "delivery:q_6302de4ad706efa20a470a4b:c",
+   "theme": "Delivery and setup",
+   "definition": "White-glove delivery, unboxing a compressed mattress, old mattress removal.",
+   "question": "Do mattress companies charge a fee when you return a mattress during the trial?",
+   "passage": "Delivery fees: Are original shipping or white-glove delivery charges refundable?"
+  },
+  {
+   "id": "delivery:q_951b4c97581e29e8411f59d6:g",
+   "theme": "Delivery and setup",
+   "definition": "White-glove delivery, unboxing a compressed mattress, old mattress removal.",
+   "question": "How big is an Alaskan King mattress?",
+   "passage": "Access: Most oversized mattresses are shipped compressed or modular so they can navigate standard doorways and staircases."
+  },
+  {
+   "id": "delivery:q_b8b8403dc3d9b78e949c7685:c",
+   "theme": "Delivery and setup",
+   "definition": "White-glove delivery, unboxing a compressed mattress, old mattress removal.",
+   "question": "What is the chemical smell from a new mattress and how long does it last?",
+   "passage": "It's particularly common with memory foam and mattresses that arrive compressed in vacuum-sealed packaging."
+  },
+  {
+   "id": "delivery:q_77bef6f19c22c798400da830:g",
+   "theme": "Delivery and setup",
+   "definition": "White-glove delivery, unboxing a compressed mattress, old mattress removal.",
+   "question": "What happens if you sleep on a hybrid mattress before 24 hours?",
+   "passage": "Off-Gassing Odors: Unboxed mattresses often release a temporary chemical or \"new mattress smell\" from the compressed foams."
+  },
+  {
+   "id": "delivery:q_26266a0e0df105419159901a:c",
+   "theme": "Delivery and setup",
+   "definition": "White-glove delivery, unboxing a compressed mattress, old mattress removal.",
+   "question": "What is the cheapest way to buy a mattress?",
+   "passage": "Memory foam mattresses shipped in a box are often cheaper."
+  },
+  {
+   "id": "delivery:q_457c382dc018b97ada58a75c:g",
+   "theme": "Delivery and setup",
+   "definition": "White-glove delivery, unboxing a compressed mattress, old mattress removal.",
+   "question": "What happens if you lay on a memory foam mattress too soon?",
+   "passage": "Sleeping on a memory foam mattress too soon after unboxing is generally safe , though manufacturers typically recommend waiting 24 to 72 hours for full expansion and off-gassing."
+  },
+  {
+   "id": "delivery:q_03569a3c9332fd6b038565a4:g",
+   "theme": "Delivery and setup",
+   "definition": "White-glove delivery, unboxing a compressed mattress, old mattress removal.",
+   "question": "How does a hybrid mattress compare to an innerspring or memory foam mattress?",
+   "passage": "*Cons:* Can sleep warm, creates a \"sinking/stuck\" sensation that makes changing positions harder, and can have temporary unboxing odors (*off-gassing*)."
+  },
+  {
+   "id": "delivery:q_25b52fcd0589846bc00760ac:c",
+   "theme": "Delivery and setup",
+   "definition": "White-glove delivery, unboxing a compressed mattress, old mattress removal.",
+   "question": "Where is the best place to buy a mattress online?",
+   "passage": "Free White Glove delivery"
+  },
+  {
+   "id": "delivery:q_4c32d40e1bbd78c688d701c8:g",
+   "theme": "Delivery and setup",
+   "definition": "White-glove delivery, unboxing a compressed mattress, old mattress removal.",
+   "question": "What is the difference between Dunlop and Talalay latex?",
+   "passage": "Manufacturing Process: The mold is partially filled, vacuum-sealed to expand the latex evenly, flash-frozen, and then baked."
+  },
+  {
+   "id": "delivery:q_4ee9ecf7459e76d32f0e6577:c",
+   "theme": "Delivery and setup",
+   "definition": "White-glove delivery, unboxing a compressed mattress, old mattress removal.",
+   "question": "Should I shop for a mattress online or at a local store?",
+   "passage": "I'd favor a local store if you need professional setup, removal of your old mattress, or want to compare specialty mattresses."
+  },
+  {
+   "id": "delivery:q_1710b8a2860b30ab4d85a132:g",
+   "theme": "Delivery and setup",
+   "definition": "White-glove delivery, unboxing a compressed mattress, old mattress removal.",
+   "question": "Does it cost money to return a mattress during a risk-free online trial?",
+   "passage": "Exceptions & Fees: Some traditional or specialized mattress brands charge return transportation fees, restocking fees, or do not refund original delivery charges."
+  },
+  {
+   "id": "delivery:q_14ac2f4bb2e83ed450562557:g",
+   "theme": "Delivery and setup",
+   "definition": "White-glove delivery, unboxing a compressed mattress, old mattress removal.",
+   "question": "Do mattress stores negotiate?",
+   "passage": "Salespeople typically cannot lower the base price of these models, but you can often negotiate for free accessories (like pillows, mattress protectors, or sheet sets) or free delivery."
+  },
+  {
+   "id": "delivery:q_27f1dbdead549db71f18b901:g",
+   "theme": "Delivery and setup",
+   "definition": "White-glove delivery, unboxing a compressed mattress, old mattress removal.",
+   "question": "What hidden fees might I face when returning a bed in a box?",
+   "passage": "Non-Refundable Delivery Add-ons: If you upgraded to \"White Glove Delivery\" or paid a premium shipping fee to get the bed delivered, that amount is almost universally non-refundable."
+  },
+  {
+   "id": "delivery:q_64dff1bba316e92c6c850a8a:c",
+   "theme": "Delivery and setup",
+   "definition": "White-glove delivery, unboxing a compressed mattress, old mattress removal.",
+   "question": "How do I avoid pushy sales tactics when shopping for a mattress?",
+   "passage": "Ask for the model number, mattress price, delivery fees, taxes, warranty, and return policy."
+  },
+  {
+   "id": "base:q_a64cd13ae9bd4b2232cb258f:g",
+   "theme": "Bed base and foundation",
+   "definition": "Box springs, slats, platform and adjustable bases under the mattress.",
+   "question": "How much sagging is normal in a mattress?",
+   "passage": "According to users discussing setup tips on Reddit , check whether your bed frame or foundation is the culprit."
+  },
+  {
+   "id": "base:q_16e9160e4ebdd34f25f47c2f:g",
+   "theme": "Bed base and foundation",
+   "definition": "Box springs, slats, platform and adjustable bases under the mattress.",
+   "question": "How do I build my own latex mattress with separate firmness levels for me and my partner?",
+   "passage": "The Foundation: Place your build on a solid, flat, or closely-slatted base (slats should be no more than 3 inches apart so the latex doesn’t sag)."
+  },
+  {
+   "id": "base:q_5415e24fb32613bb1c99d112:g",
+   "theme": "Bed base and foundation",
+   "definition": "Box springs, slats, platform and adjustable bases under the mattress.",
+   "question": "How thick does a budget mattress need to be for regular adult use?",
+   "passage": "Adults sleeping on a mattress under 8 inches thick risk bottoming out or feeling the bed base."
+  },
+  {
+   "id": "base:q_33dea73afb845dfafed1bc89:g",
+   "theme": "Bed base and foundation",
+   "definition": "Box springs, slats, platform and adjustable bases under the mattress.",
+   "question": "What does weak edge support in a mattress mean and what causes it?",
+   "passage": "Inadequate foundation or bed frame: A weak, sagging, or improper box spring, slatted base, or bed frame can fail to support the outer edges of the mattress properly."
+  },
+  {
+   "id": "base:q_4bbd69d82436662f9fbf6e89:g",
+   "theme": "Bed base and foundation",
+   "definition": "Box springs, slats, platform and adjustable bases under the mattress.",
+   "question": "How do different adjustable base positions like head or feet elevation affect how a mattress feels?",
+   "passage": "Adjustable base positions `change the angle of the mattress, altering how your body weight is distributed and how the mattress contours to your shape`."
+  },
+  {
+   "id": "base:q_6914e7fb8491ef189d765a21:c",
+   "theme": "Bed base and foundation",
+   "definition": "Box springs, slats, platform and adjustable bases under the mattress.",
+   "question": "What's the difference between a mattress sleep trial and a mattress warranty?",
+   "passage": "Warranty exclusions: Check foundation requirements, stain restrictions, and whether the warranty is prorated."
+  },
+  {
+   "id": "base:q_29c518ca1234eb4fdf0575d6:g",
+   "theme": "Bed base and foundation",
+   "definition": "Box springs, slats, platform and adjustable bases under the mattress.",
+   "question": "Can an old or worn-out mattress make my partner's movements more noticeable?",
+   "passage": "Foundation Issues: A worn-out bed frame, broken slats, or a flexible base can further amplify vibrations every time someone shifts positions."
+  },
+  {
+   "id": "base:q_33dea73afb845dfafed1bc89:c",
+   "theme": "Bed base and foundation",
+   "definition": "Box springs, slats, platform and adjustable bases under the mattress.",
+   "question": "What does weak edge support in a mattress mean and what causes it?",
+   "passage": "Check that the bed frame or foundation provides adequate support."
+  },
+  {
+   "id": "base:q_ef067a0710266fed0a88668a:c",
+   "theme": "Bed base and foundation",
+   "definition": "Box springs, slats, platform and adjustable bases under the mattress.",
+   "question": "How do I compare mattress prices between brands to find the best value?",
+   "passage": "Accessories | Is a foundation required?"
+  },
+  {
+   "id": "base:q_6d5db364ac89bea47050135f:c",
+   "theme": "Bed base and foundation",
+   "definition": "Box springs, slats, platform and adjustable bases under the mattress.",
+   "question": "How can I extend the number of years my bed stays comfortable?",
+   "passage": "Make sure your bed frame provides proper support"
+  },
+  {
+   "id": "base:q_b731f407bef8ccb3cfc6f61e:c",
+   "theme": "Bed base and foundation",
+   "definition": "Box springs, slats, platform and adjustable bases under the mattress.",
+   "question": "Do mattress covers, sheets, and the bed foundation affect how well a mattress stays cool?",
+   "passage": "Mattress covers, sheets, and even the foundation underneath your mattress can significantly affect how cool or hot your bed feels."
+  },
+  {
+   "id": "base:q_d07437035ee7c3bc0b626bd1:g",
+   "theme": "Bed base and foundation",
+   "definition": "Box springs, slats, platform and adjustable bases under the mattress.",
+   "question": "Is there one universal standard for mattress foundation support?",
+   "passage": "`No, there is no single universal standard for mattress foundation support` ."
+  },
+  {
+   "id": "base:q_2c4b87adb5ffc8eb632f6235:c",
+   "theme": "Bed base and foundation",
+   "definition": "Box springs, slats, platform and adjustable bases under the mattress.",
+   "question": "Do squeaky or creaky springs mean my mattress is worn out?",
+   "passage": "However, the noise could also be coming from your bed frame, foundation, or box spring."
+  },
+  {
+   "id": "base:q_55a113b14623a007572141ae:g",
+   "theme": "Bed base and foundation",
+   "definition": "Box springs, slats, platform and adjustable bases under the mattress.",
+   "question": "How do different mattress materials like memory foam, latex, and hybrids change how firm a mattress feels?",
+   "passage": "Impact on firmness: The steel coil base provides a responsive, bouncy, and structured foundation, while the top comfort layer dictates whether the immediate feel is plush, medium, or firm."
+  },
+  {
+   "id": "base:q_e03c4cea1be0f1cf3c05c036:c",
+   "theme": "Bed base and foundation",
+   "definition": "Box springs, slats, platform and adjustable bases under the mattress.",
+   "question": "What can I do if my memory foam mattress is too soft?",
+   "passage": "Check your bed foundation"
+  },
+  {
+   "id": "base:q_3e31f74394239eeb236e26a1:g",
+   "theme": "Bed base and foundation",
+   "definition": "Box springs, slats, platform and adjustable bases under the mattress.",
+   "question": "Can a split king be adjusted on each side, like for elevating head or feet?",
+   "passage": "Two Twin XL Mattresses: A split king is made of two separate Twin XL mattresses placed side-by-side on two independent Twin XL adjustable bed bases."
+  },
+  {
+   "id": "base:q_18be021a7821151c1c89e71e:c",
+   "theme": "Bed base and foundation",
+   "definition": "Box springs, slats, platform and adjustable bases under the mattress.",
+   "question": "Did you try without a bed frame",
+   "passage": "Yes—trying the mattress directly on the floor, without the bed frame, can help determine whether the frame or its support system is causing the discomfort."
+  },
+  {
+   "id": "base:q_4c7fc89cb045d7d3955ea9d9:c",
+   "theme": "Bed base and foundation",
+   "definition": "Box springs, slats, platform and adjustable bases under the mattress.",
+   "question": "Which mattress brands are running sales right now?",
+   "passage": "Beautyrest: Up to $1,000 off select mattresses and adjustable bases."
+  },
+  {
+   "id": "base:q_092f775e1889d48197060ed7:c",
+   "theme": "Bed base and foundation",
+   "definition": "Box springs, slats, platform and adjustable bases under the mattress.",
+   "question": "What warranty fine print should I read before buying a cheap mattress?",
+   "passage": "Foundation and bed-frame requirements"
+  },
+  {
+   "id": "base:q_8377b6bf82ac3e1ac6d956ba:g",
+   "theme": "Bed base and foundation",
+   "definition": "Box springs, slats, platform and adjustable bases under the mattress.",
+   "question": "How long will a mattress in the $1,000 to $2,000 range last?",
+   "passage": "…ing the mattress every 3 to 6 months, using a waterproof mattress protector , and pairing it with a supportive, non-sagging foundation (like a solid platform or slatted base with proper center support) will help you reach the upper end of that lifespan window."
+  }
+ ],
+ "asks": [
+  {
+   "id": "ask:q_038936e5191f1781082e941a:c",
+   "question": "Do I need a harder or softer mattress if my back hurts?",
+   "items": "Where does your back hurt most? / Upper back / shoulders / What's your usual sleeping position? / When is the pain worst?"
+  },
+  {
+   "id": "ask:q_00d8018e8a0d4c13e5d6c426:c",
+   "question": "How can I fix or cover the seam in the middle of a split king bed?",
+   "items": "Does your split king have two independently adjustable sides, or is it a regular flat bed with two Twin XL mattresses?"
+  },
+  {
+   "id": "ask:q_1a985d20977a4a255ce45534:c",
+   "question": "Can my bed frame or foundation make mattress movement feel worse?",
+   "items": "What is underneath your mattress? / What movement bothers you most?"
+  },
+  {
+   "id": "ask:q_d47a16413edd8cb490c9226c:c",
+   "question": "What are the trade-offs between how bouncy a mattress feels and how well it isolates movement?",
+   "items": "Which matters more to you?"
+  },
+  {
+   "id": "ask:q_c8d7962bcdab28836fe34e4e:c",
+   "question": "Is there anything in the pipeline that will help with memory foam being so damn hot?",
+   "items": "*One thing I'm curious about: Are you asking because you're looking for a solution to your own hot memory foam mattress, or are you interested in whether the mattress industry is developing an entirely new generation of genuinely cool memory foam?"
+  },
+  {
+   "id": "ask:q_dad7b461f1e3cbbca22b511e:c",
+   "question": "What questions should I ask a mattress manufacturer to verify their certifications?",
+   "items": "How do you ensure certifications remain valid? / How frequently are your products retested? / Do you notify customers when a certification expires? / Can you trace each mattress back to its raw material suppliers?"
+  },
+  {
+   "id": "ask:q_aff0e214fc1adb4554e3777a:c",
+   "question": "What if you lay on your side and feel pressure in both the shoulder and lower back?",
+   "items": "Does the pressure happen on both sides? / Left shoulder and left lower back, or right shoulder and right lower back? / Does it go away when you switch to your back or stand up? / How would you describe it?"
+  },
+  {
+   "id": "ask:q_4e824a1beb21c4f0502cec5f:g",
+   "question": "What mattress specs should I look at when comparing different models?",
+   "items": "To narrow this down, what is your primary sleep position, approximate body weight , and budget?"
+  },
+  {
+   "id": "ask:q_599a9a640717ee2ab71b1330:c",
+   "question": "Do you need a softer mattress as you get older?",
+   "items": "*What is your biggest problem with your current mattress? / What bothers you most? / How do you usually sleep? / What is your age range?"
+  },
+  {
+   "id": "ask:q_5a00d4dc5818c531eb39324d:g",
+   "question": "What type of mattress gives the best support?",
+   "items": "What is your preferred sleeping position (side, back, stomach, or combination)? / Do you or your partner have any back or joint pain?"
+  },
+  {
+   "id": "ask:q_25e75f29fddced7ca5bd2728:c",
+   "question": "What's a good budget hybrid mattress under $500?",
+   "items": "Three things will make a big difference in which mattress I recommend: / How do you usually sleep? / Mostly on my side / Mostly on my back"
+  },
+  {
+   "id": "ask:q_4abeee28a3ed2187738cdec0:c",
+   "question": "How can I tell if my mattress is no longer supporting my back?",
+   "items": "How old is your mattress? / Where do you experience discomfort? / When is your discomfort most noticeable? / How does your mattress feel?"
+  },
+  {
+   "id": "ask:q_7bed6d06094e6f121b547895:c",
+   "question": "Can you flip a hybrid mattress?",
+   "items": "*What brand is your hybrid mattress?"
+  },
+  {
+   "id": "ask:q_52236d3b04aefe8b767347aa:g",
+   "question": "Can I put a memory foam or hybrid mattress on a traditional box spring?",
+   "items": "What brand or model of mattress you have (or plan to buy) / What kind of frame or base is currently in your bedroom"
+  },
+  {
+   "id": "ask:q_305766a5652ba79c316fffc1:g",
+   "question": "What mattress works best for that?",
+   "items": "What is your primary sleeping position (side, back, stomach, or combination)? / Do you or your partner sleep hot or suffer from back pain?"
+  },
+  {
+   "id": "ask:q_01ef17469b3cd0da8ef44981:c",
+   "question": "Is it normal to feel sore or stiff when switching to a new mattress?",
+   "items": "I'm curious about your particular situation: / How long have you been sleeping on the new mattress? / Where are you feeling sore? / Lower back, upper back, shoulders, hips, neck, or all over?"
+  },
+  {
+   "id": "ask:q_6a4e727c87d931a69ebfc7e8:c",
+   "question": "Does rotating my mattress help fix edge sag?",
+   "items": "*When you say edge sag, which situation describes your mattress? / The edges collapse when you sit on them. / The edges sink when you lie near the side. / One side is noticeably softer or lower than the other."
+  },
+  {
+   "id": "ask:q_00486b2cd9807afcf9a8ac06:g",
+   "question": "How concentrated are mattress recommendations across the major buying guides?",
+   "items": "What is your sleeping position (side, back, stomach, combo)? / What is your budget range? / Do you prefer to test in-store or buy online?"
+  },
+  {
+   "id": "ask:q_02fcbebb8950b2020aacd42a:g",
+   "question": "How firm of a mattress do I need as a stomach sleeper?",
+   "items": "How much do you weigh? / Do you currently have any lower back or neck pain? / Do you prefer an all-foam or hybrid/innerspring feel?"
+  },
+  {
+   "id": "ask:q_bb8d6169c4e6424e7c1e479d:g",
+   "question": "How long can a person sleep on an air mattress?",
+   "items": "How long you plan to sleep on it / Whether you are dealing with any back or neck pain"
+  },
+  {
+   "id": "ask:q_dd963705be02b0052210e55f:c",
+   "question": "Does the warranty on an adjustable base differ from the mattress warranty?",
+   "items": "*One question: What brand of mattress and adjustable base are you looking at?"
+  },
+  {
+   "id": "ask:q_8f0eefa469535c7b1194daf1:g",
+   "question": "What material to avoid in a mattress?",
+   "items": "Who the mattress is for (adult, child, or crib) / Whether you prefer a firm, medium, or plush feel"
+  },
+  {
+   "id": "ask:q_57368d7450769bbb4b86cf85:g",
+   "question": "Do you recall if your rest mattress had that?",
+   "items": "Could you clarify what specific feature or issue (\"that\") you are asking about?"
+  },
+  {
+   "id": "ask:q_7d1c695e336681aba04344a1:g",
+   "question": "Are mattress firmness ratings like the 1-to-10 scale regulated or standardized in any way?",
+   "items": "Your preferred sleeping position (side, back, stomach, or combo) / Your approximate body weight"
+  },
+  {
+   "id": "ask:q_e317a90b648763df71173346:c",
+   "question": "Which mattress review sites do real objective testing instead of just giving opinions?",
+   "items": "One question that would help me narrow this down: Are you primarily interested in finding a mattress that provides the best spinal alignment and back support, or are you more interested in identifying which mattresses are objectively the highest quality and m… / Those are two different testing priorities."
+  },
+  {
+   "id": "ask:q_559de37d047bf415688dbdd8:g",
+   "question": "Is the Nolah Evolution good for relieving shoulder pressure for side sleepers?",
+   "items": "Your approximate body weight and height? / Which firmness level (Soft, Medium, or Firm) you are considering?"
+  },
+  {
+   "id": "ask:q_3a8ceef6b6eebb5cb4581a68:c",
+   "question": "Why does my back or pelvis hurt when I wake up but feel better after I move around for a while?",
+   "items": "*Can you tell me these four things? / Where exactly is the pain? / Lower back, just above the buttocks. / Deep in the pelvis or around the SI joints."
+  },
+  {
+   "id": "ask:q_4c32d40e1bbd78c688d701c8:g",
+   "question": "What is the difference between Dunlop and Talalay latex?",
+   "items": "Are you looking for a full mattress or a mattress topper? / What is your preferred sleeping position (side, back, stomach)? / Do you tend to sleep hot or have specific pressure-relief needs?"
+  },
+  {
+   "id": "ask:q_b136941069e95e55eb9a82a7:c",
+   "question": "What is the healthiest type of mattress to sleep on?",
+   "items": "What position do you primarily sleep in? / What is your biggest priority? / Avoiding chemicals and toxins / Spinal health and back support"
+  },
+  {
+   "id": "ask:q_8ebef1dd5777834dd81171e1:g",
+   "question": "How important is edge support for two adults sharing a full-size mattress?",
+   "items": "What material is your current or target mattress (memory foam, hybrid, innerspring)? / How heavy are you and your partner? / Do you or your partner tend to sleep right on the edge?"
+  },
+  {
+   "id": "ask:q_1480e8e8a3dfba27e37be4c3:g",
+   "question": "What should I look for to know if a mattress is worth the money?",
+   "items": "What is your sleeping position (side, back, stomach, or combination)? / Do you or your partner sleep hot? / What is your budget range?"
+  },
+  {
+   "id": "ask:q_b0eeaaf5da502390212efa3c:c",
+   "question": "What should I check before buying a mattress online?",
+   "items": "Will they deliver to your bedroom? / What size mattress are you planning to buy: Queen, King, or California King?"
+  },
+  {
+   "id": "ask:q_618c342731aa570f7782786c:g",
+   "question": "Is it normal for a new mattress to feel too firm or too soft at first?",
+   "items": "How many days have you been sleeping on the mattress? / What is your primary sleeping position (side, back, or stomach)? / What specific discomfort are you noticing (such as hip pressure or lower back pain)?"
+  },
+  {
+   "id": "ask:q_c2269dbef4d4a32feebfa306:g",
+   "question": "What do you think of Hastens?",
+   "items": "If you're considering a luxury mattress, would you like to know more about specific model comparisons or alternative high-end natural-material brands?"
+  },
+  {
+   "id": "ask:q_bdc83fe34abcd80d582f6670:g",
+   "question": "Which mattress layers affect the feel the most?",
+   "items": "You can learn more about how different sections interact on the Sleep Foundation Mattress Comfort Layers Guide.Are you trying to choose a specific mattress type (like memory foam, latex, or hybrid), or are you dealing with a bed that currently feels too firm…"
+  },
+  {
+   "id": "ask:q_c45cd957e908cae1cf6f0e91:g",
+   "question": "How to tell if your mattress is too firm?",
+   "items": "What is your primary sleep position (side, back, or stomach)? / How old is the mattress?"
+  },
+  {
+   "id": "ask:q_d702c7761aa264ba1946a687:c",
+   "question": "some people say latex is better for airflow?",
+   "items": "A cooler mattress because you sleep hot? / Better airflow in a mattress for your bed setup?"
+  },
+  {
+   "id": "ask:q_55a113b14623a007572141ae:g",
+   "question": "How do different mattress materials like memory foam, latex, and hybrids change how firm a mattress feels?",
+   "items": "What is your primary sleep position (side, back, or stomach)? / Do you prefer a deep hug or a bouncy, floating feel?"
+  },
+  {
+   "id": "ask:q_8215d299a6016e6d3f13a119:g",
+   "question": "How much personal sleeping space does each partner get on a king mattress?",
+   "items": "If you're comparing sizes, would you like to know how much space each person gets on a queen or California king mattress?"
+  },
+  {
+   "id": "ask:q_c906cab8af469096d4a14e0a:g",
+   "question": "Do mattress review sites actually test the mattresses they recommend?",
+   "items": "What is your preferred sleeping position (side, back, stomach, or combo)? / Do you or a partner sleep hot?"
+  }
+ ]
+}

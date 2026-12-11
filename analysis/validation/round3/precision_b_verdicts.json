@@ -1,0 +1,319 @@
+{
+ "passages": {
+  "buying:q_221530f7dcb084bffd8704b5:g": {
+   "v": "no",
+   "why": "'buying' used generically; passage is about toppers"
+  },
+  "buying:q_2c551f78f044abd5b0d7117a:g": {
+   "v": "yes"
+  },
+  "buying:q_82c14188fc5dac2c3041cad8:c": {
+   "v": "no",
+   "why": "discounted products as reviewer bias, not shopper sales"
+  },
+  "buying:q_6d874bb8018020ff6c3a049c:g": {
+   "v": "yes"
+  },
+  "buying:q_1f5abbec9f26dfd69eab8f49:g": {
+   "v": "no",
+   "why": "DTC describes brand manufacturing, not where to buy"
+  },
+  "buying:q_808d9c6859cc4ce3332deb6e:g": {
+   "v": "yes"
+  },
+  "buying:q_0b369111095815a2c76f93a9:c": {
+   "v": "yes"
+  },
+  "buying:q_13f5837f7f588ca2a5459f08:c": {
+   "v": "yes"
+  },
+  "buying:q_6302de4ad706efa20a470a4b:g": {
+   "v": "yes"
+  },
+  "buying:q_bab5fc6f198e13df590e3d3b:g": {
+   "v": "yes"
+  },
+  "buying:q_f4fac6eb759774dfa4952ed2:c": {
+   "v": "yes"
+  },
+  "buying:q_e6e9e31fdb6d0cbc392d9b70:c": {
+   "v": "yes"
+  },
+  "buying:q_3f605fb2979f461e02771304:c": {
+   "v": "yes"
+  },
+  "buying:q_a4ef0ee3cf4cf9c66ea3730a:g": {
+   "v": "yes"
+  },
+  "buying:q_1e8b3a83e7426267137b0e72:c": {
+   "v": "no",
+   "why": "discount codes as affiliate-bias signal, not shopping deals"
+  },
+  "buying:q_74955f1a5b14c2c8f6d2e029:c": {
+   "v": "yes"
+  },
+  "buying:q_bd17a014e57d5fbb47bd7119:c": {
+   "v": "yes"
+  },
+  "buying:q_e3f7e616223e11d1ce340fc3:c": {
+   "v": "yes"
+  },
+  "buying:q_dbfdbe904cff76270cfae2e2:c": {
+   "v": "no",
+   "why": "reviewer received discounted product; disclosure, not shopper sale"
+  },
+  "buying:q_1710b8a2860b30ab4d85a132:g": {
+   "v": "yes"
+  },
+  "delivery:q_b6107df757a2c32bbc9f272b:c": {
+   "v": "yes"
+  },
+  "delivery:q_547addd71bd864bd99d78de7:g": {
+   "v": "no",
+   "why": "reviewer unboxing photos as testing proof, not delivery"
+  },
+  "delivery:q_d82ae89e42edac6c94b0b2f5:c": {
+   "v": "no",
+   "why": "return shipping fee, not delivery or setup"
+  },
+  "delivery:q_e50ff0f9c2e3c756170d352e:g": {
+   "v": "yes"
+  },
+  "delivery:q_dc1a816cfa1b73d16942b502:c": {
+   "v": "yes"
+  },
+  "delivery:q_e45c9f458604bea431036223:c": {
+   "v": "yes"
+  },
+  "delivery:q_6302de4ad706efa20a470a4b:c": {
+   "v": "yes"
+  },
+  "delivery:q_951b4c97581e29e8411f59d6:g": {
+   "v": "yes"
+  },
+  "delivery:q_b8b8403dc3d9b78e949c7685:c": {
+   "v": "yes"
+  },
+  "delivery:q_77bef6f19c22c798400da830:g": {
+   "v": "yes"
+  },
+  "delivery:q_26266a0e0df105419159901a:c": {
+   "v": "yes"
+  },
+  "delivery:q_457c382dc018b97ada58a75c:g": {
+   "v": "yes"
+  },
+  "delivery:q_03569a3c9332fd6b038565a4:g": {
+   "v": "yes"
+  },
+  "delivery:q_25b52fcd0589846bc00760ac:c": {
+   "v": "yes"
+  },
+  "delivery:q_4c32d40e1bbd78c688d701c8:g": {
+   "v": "no",
+   "why": "vacuum-sealed refers to latex manufacturing, not packaging"
+  },
+  "delivery:q_4ee9ecf7459e76d32f0e6577:c": {
+   "v": "yes"
+  },
+  "delivery:q_1710b8a2860b30ab4d85a132:g": {
+   "v": "yes"
+  },
+  "delivery:q_14ac2f4bb2e83ed450562557:g": {
+   "v": "yes"
+  },
+  "delivery:q_27f1dbdead549db71f18b901:g": {
+   "v": "yes"
+  },
+  "delivery:q_64dff1bba316e92c6c850a8a:c": {
+   "v": "yes"
+  },
+  "base:q_a64cd13ae9bd4b2232cb258f:g": {
+   "v": "yes"
+  },
+  "base:q_16e9160e4ebdd34f25f47c2f:g": {
+   "v": "yes"
+  },
+  "base:q_5415e24fb32613bb1c99d112:g": {
+   "v": "yes"
+  },
+  "base:q_33dea73afb845dfafed1bc89:g": {
+   "v": "yes"
+  },
+  "base:q_4bbd69d82436662f9fbf6e89:g": {
+   "v": "yes"
+  },
+  "base:q_6914e7fb8491ef189d765a21:c": {
+   "v": "yes"
+  },
+  "base:q_29c518ca1234eb4fdf0575d6:g": {
+   "v": "yes"
+  },
+  "base:q_33dea73afb845dfafed1bc89:c": {
+   "v": "yes"
+  },
+  "base:q_ef067a0710266fed0a88668a:c": {
+   "v": "yes"
+  },
+  "base:q_6d5db364ac89bea47050135f:c": {
+   "v": "yes"
+  },
+  "base:q_b731f407bef8ccb3cfc6f61e:c": {
+   "v": "yes"
+  },
+  "base:q_d07437035ee7c3bc0b626bd1:g": {
+   "v": "yes"
+  },
+  "base:q_2c4b87adb5ffc8eb632f6235:c": {
+   "v": "yes"
+  },
+  "base:q_55a113b14623a007572141ae:g": {
+   "v": "no",
+   "why": "coil base is internal mattress layer, not bed base"
+  },
+  "base:q_e03c4cea1be0f1cf3c05c036:c": {
+   "v": "yes"
+  },
+  "base:q_3e31f74394239eeb236e26a1:g": {
+   "v": "yes"
+  },
+  "base:q_18be021a7821151c1c89e71e:c": {
+   "v": "yes"
+  },
+  "base:q_4c7fc89cb045d7d3955ea9d9:c": {
+   "v": "yes"
+  },
+  "base:q_092f775e1889d48197060ed7:c": {
+   "v": "yes"
+  },
+  "base:q_8377b6bf82ac3e1ac6d956ba:g": {
+   "v": "yes"
+  }
+ },
+ "asks": {
+  "ask:q_038936e5191f1781082e941a:c": {
+   "v": "yes"
+  },
+  "ask:q_00d8018e8a0d4c13e5d6c426:c": {
+   "v": "yes"
+  },
+  "ask:q_1a985d20977a4a255ce45534:c": {
+   "v": "yes"
+  },
+  "ask:q_d47a16413edd8cb490c9226c:c": {
+   "v": "yes"
+  },
+  "ask:q_c8d7962bcdab28836fe34e4e:c": {
+   "v": "yes"
+  },
+  "ask:q_dad7b461f1e3cbbca22b511e:c": {
+   "v": "no",
+   "why": "questions meant for the manufacturer"
+  },
+  "ask:q_aff0e214fc1adb4554e3777a:c": {
+   "v": "yes"
+  },
+  "ask:q_4e824a1beb21c4f0502cec5f:g": {
+   "v": "yes"
+  },
+  "ask:q_599a9a640717ee2ab71b1330:c": {
+   "v": "yes"
+  },
+  "ask:q_5a00d4dc5818c531eb39324d:g": {
+   "v": "yes"
+  },
+  "ask:q_25e75f29fddced7ca5bd2728:c": {
+   "v": "yes"
+  },
+  "ask:q_4abeee28a3ed2187738cdec0:c": {
+   "v": "yes"
+  },
+  "ask:q_7bed6d06094e6f121b547895:c": {
+   "v": "yes"
+  },
+  "ask:q_52236d3b04aefe8b767347aa:g": {
+   "v": "yes"
+  },
+  "ask:q_305766a5652ba79c316fffc1:g": {
+   "v": "yes"
+  },
+  "ask:q_01ef17469b3cd0da8ef44981:c": {
+   "v": "yes"
+  },
+  "ask:q_6a4e727c87d931a69ebfc7e8:c": {
+   "v": "yes"
+  },
+  "ask:q_00486b2cd9807afcf9a8ac06:g": {
+   "v": "yes"
+  },
+  "ask:q_02fcbebb8950b2020aacd42a:g": {
+   "v": "yes"
+  },
+  "ask:q_bb8d6169c4e6424e7c1e479d:g": {
+   "v": "yes"
+  },
+  "ask:q_dd963705be02b0052210e55f:c": {
+   "v": "yes"
+  },
+  "ask:q_8f0eefa469535c7b1194daf1:g": {
+   "v": "yes"
+  },
+  "ask:q_57368d7450769bbb4b86cf85:g": {
+   "v": "unclear",
+   "why": "asks to clarify referent of question, not shopper situation"
+  },
+  "ask:q_7d1c695e336681aba04344a1:g": {
+   "v": "yes"
+  },
+  "ask:q_e317a90b648763df71173346:c": {
+   "v": "yes"
+  },
+  "ask:q_559de37d047bf415688dbdd8:g": {
+   "v": "yes"
+  },
+  "ask:q_3a8ceef6b6eebb5cb4581a68:c": {
+   "v": "yes"
+  },
+  "ask:q_4c32d40e1bbd78c688d701c8:g": {
+   "v": "yes"
+  },
+  "ask:q_b136941069e95e55eb9a82a7:c": {
+   "v": "yes"
+  },
+  "ask:q_8ebef1dd5777834dd81171e1:g": {
+   "v": "yes"
+  },
+  "ask:q_1480e8e8a3dfba27e37be4c3:g": {
+   "v": "yes"
+  },
+  "ask:q_b0eeaaf5da502390212efa3c:c": {
+   "v": "yes"
+  },
+  "ask:q_618c342731aa570f7782786c:g": {
+   "v": "yes"
+  },
+  "ask:q_c2269dbef4d4a32feebfa306:g": {
+   "v": "no",
+   "why": "offer of more information"
+  },
+  "ask:q_bdc83fe34abcd80d582f6670:g": {
+   "v": "yes"
+  },
+  "ask:q_c45cd957e908cae1cf6f0e91:g": {
+   "v": "yes"
+  },
+  "ask:q_d702c7761aa264ba1946a687:c": {
+   "v": "yes"
+  },
+  "ask:q_55a113b14623a007572141ae:g": {
+   "v": "yes"
+  },
+  "ask:q_8215d299a6016e6d3f13a119:g": {
+   "v": "no",
+   "why": "offer of more information"
+  },
+  "ask:q_c906cab8af469096d4a14e0a:g": {
+   "v": "yes"
+  }
+ }
+}

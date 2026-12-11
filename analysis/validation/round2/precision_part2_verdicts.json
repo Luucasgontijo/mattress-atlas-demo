@@ -1,0 +1,476 @@
+{
+ "passages": {
+  "spine:q_bbbcff443d98eac692839037:g": {
+   "v": "yes"
+  },
+  "spine:q_75d887f5cae0171fb949361d:g": {
+   "v": "no",
+   "why": "Supportive frames means bed frames; not spinal alignment."
+  },
+  "spine:q_80d7b8c4a11bab78219eff31:g": {
+   "v": "yes"
+  },
+  "spine:q_977b1fffb77a106acc2f3e11:g": {
+   "v": "yes"
+  },
+  "spine:q_c8f8714fbfa9960e800412d5:g": {
+   "v": "yes"
+  },
+  "spine:q_c2513ae3ff44dc5fab9b26bc:g": {
+   "v": "yes"
+  },
+  "spine:q_95f0672ff796cc8560f19e00:c": {
+   "v": "yes"
+  },
+  "heat:q_c3ad9c721db00d36f2d376e2:c": {
+   "v": "yes"
+  },
+  "heat:q_ea897d206d268c94f26ec739:g": {
+   "v": "yes"
+  },
+  "heat:q_3919b76cf59e0ae8fddd3318:g": {
+   "v": "yes"
+  },
+  "heat:q_b7e7215768effb5bbe3b6d82:c": {
+   "v": "yes"
+  },
+  "heat:q_d102c0d0e01d191ee37d4382:g": {
+   "v": "yes"
+  },
+  "heat:q_a4e0d389d63df4025cb0226e:c": {
+   "v": "yes"
+  },
+  "heat:q_70d12cb4416823aec09822eb:c": {
+   "v": "yes"
+  },
+  "heat:q_84c3de6dc81ca2b422614296:g": {
+   "v": "yes"
+  },
+  "heat:q_a48a99913f9fcc9c94fe6323:c": {
+   "v": "yes"
+  },
+  "heat:q_ae0192924b32969cac778d9c:g": {
+   "v": "yes"
+  },
+  "heat:q_1afeab0d4ca4f88c552b3371:c": {
+   "v": "yes"
+  },
+  "heat:q_801133bb7f0761529fd30ad5:c": {
+   "v": "yes"
+  },
+  "heat:q_7aa530dd359ac5616c8c12e2:g": {
+   "v": "yes"
+  },
+  "heat:q_c140569a89a9e87c808ad21b:c": {
+   "v": "yes"
+  },
+  "heat:q_7bb7c9ffe7570a6584c01de4:g": {
+   "v": "yes"
+  },
+  "heat:q_1afeab0d4ca4f88c552b3371:g": {
+   "v": "yes"
+  },
+  "heat:q_ab1f21f10bc92e2a45aa30e7:c": {
+   "v": "yes"
+  },
+  "heat:q_8b3d8c7e15ec6562d17c19b6:g": {
+   "v": "yes"
+  },
+  "heat:q_428f3f9c995162bf85db59c9:c": {
+   "v": "yes"
+  },
+  "heat:q_ced8d96189c3d18964d75c17:g": {
+   "v": "yes"
+  },
+  "partner:q_3e31f74394239eeb236e26a1:g": {
+   "v": "yes"
+  },
+  "partner:q_9913518e137f80d6baf4b938:g": {
+   "v": "yes"
+  },
+  "partner:q_fcaba18e6f19ece483cde49f:g": {
+   "v": "yes"
+  },
+  "partner:q_40f67cab1d27284eb2d261f4:c": {
+   "v": "yes"
+  },
+  "partner:q_c6eeb0c2d0f67c693c72c4a0:g": {
+   "v": "yes"
+  },
+  "partner:q_3b68e436c0eff2b8aeb3f828:g": {
+   "v": "yes"
+  },
+  "partner:q_cadfa31cfe1c4400887d75b8:g": {
+   "v": "yes"
+  },
+  "partner:q_305cd6c2a2b793aebdfc87e3:g": {
+   "v": "yes"
+  },
+  "partner:q_0f1e4fc5e834df166e1eb09a:c": {
+   "v": "yes"
+  },
+  "partner:q_37d206b40c397c27893d2a1f:c": {
+   "v": "yes"
+  },
+  "partner:q_2dfcb7471f8ffeeb7dac6746:g": {
+   "v": "yes"
+  },
+  "partner:q_e3f7e616223e11d1ce340fc3:c": {
+   "v": "yes"
+  },
+  "partner:q_c156fb6226ad2f50b9ac0249:g": {
+   "v": "yes"
+  },
+  "partner:q_761391d507ab381f69658939:g": {
+   "v": "yes"
+  },
+  "partner:q_0d9111b324cb035a2283ffc9:c": {
+   "v": "yes"
+  },
+  "partner:q_4451582816f04664af6ea189:c": {
+   "v": "no",
+   "why": "Only a cited report title; not about sharing the bed."
+  },
+  "partner:q_75350b5bf1e75da13c42f456:c": {
+   "v": "yes"
+  },
+  "partner:q_461e4f4c9565c16b48ee5aa4:g": {
+   "v": "yes"
+  },
+  "partner:q_89fbf869f0088178940ae962:g": {
+   "v": "yes"
+  },
+  "partner:q_05368670b6a627f6cc30aded:g": {
+   "v": "yes"
+  },
+  "edge:q_4171cb3696c0c7d310e02998:g": {
+   "v": "yes"
+  },
+  "edge:q_2c4b87adb5ffc8eb632f6235:g": {
+   "v": "yes"
+  },
+  "edge:q_599a9a640717ee2ab71b1330:c": {
+   "v": "yes"
+  },
+  "edge:q_e865c4ea4323dde782e43884:g": {
+   "v": "yes"
+  },
+  "edge:q_a9eab6b493373e603a3193f6:c": {
+   "v": "yes"
+  },
+  "edge:q_5c3fe0f9271e5cd864e44e1e:g": {
+   "v": "yes"
+  },
+  "edge:q_bf947ec59b90b44b95bb979d:c": {
+   "v": "yes"
+  },
+  "edge:q_98e6deb65c31ea152c54ba4e:g": {
+   "v": "yes"
+  },
+  "edge:q_48087630de386da7d99f7faa:g": {
+   "v": "yes"
+  },
+  "edge:q_85640c3dde9174cdc70df87b:g": {
+   "v": "yes"
+  },
+  "edge:q_0bb93ce2835890dbcd4b2484:c": {
+   "v": "yes"
+  },
+  "edge:q_df01ba1f127258ee1d0e99f4:g": {
+   "v": "yes"
+  },
+  "edge:q_a4e0d389d63df4025cb0226e:g": {
+   "v": "yes"
+  },
+  "edge:q_e02044f3b67a251fb0fa8b1b:g": {
+   "v": "yes"
+  },
+  "edge:q_2cc10f0b34cbfdae88904699:c": {
+   "v": "yes"
+  },
+  "edge:q_ffde202e5e29635aee0f749a:g": {
+   "v": "yes"
+  },
+  "edge:q_af8284a95b97e5380cbf8975:c": {
+   "v": "yes"
+  },
+  "edge:q_c03052f5c2d6d5f7484d66a1:c": {
+   "v": "yes"
+  },
+  "edge:q_9f792b2c6ff37a4ccd5a0ddb:g": {
+   "v": "yes"
+  },
+  "edge:q_6932c475d401828fe8c21a39:g": {
+   "v": "yes"
+  },
+  "lifespan:q_16307028497d17ea49121a51:g": {
+   "v": "yes"
+  },
+  "lifespan:q_ef067a0710266fed0a88668a:g": {
+   "v": "yes"
+  },
+  "lifespan:q_1585128378787b54fc53a3fe:g": {
+   "v": "no",
+   "why": "Sagging refers to the sleeper's spine, not mattress wear."
+  },
+  "lifespan:q_6aed98b69aa6caed6f1eab94:c": {
+   "v": "yes"
+  },
+  "lifespan:q_e88ff75d82825920cebbd434:c": {
+   "v": "yes"
+  },
+  "lifespan:q_902ae72321d025d2f2056ae2:g": {
+   "v": "no",
+   "why": "Sagging refers to the sleeper's spine, not mattress wear."
+  },
+  "lifespan:q_7f6cb30b861feaad36ee183d:c": {
+   "v": "yes"
+  },
+  "lifespan:q_9088646ec03602c3938ad8f7:g": {
+   "v": "yes"
+  },
+  "lifespan:q_6c151dc743ddb37a9cf7dacf:g": {
+   "v": "yes"
+  },
+  "lifespan:q_5bcf74455862d6714858e9d6:g": {
+   "v": "yes"
+  },
+  "lifespan:q_872fe0c3fa9cefd5dd11447a:c": {
+   "v": "yes"
+  },
+  "lifespan:q_eaa9d597a94888122f9b5e3a:g": {
+   "v": "yes"
+  },
+  "lifespan:q_be174d94cb26ca698a87fd58:g": {
+   "v": "yes"
+  },
+  "lifespan:q_19f7cdbfc12dd850701fdd68:g": {
+   "v": "yes"
+  },
+  "lifespan:q_07b1834d7e7e427a45ff7ae6:c": {
+   "v": "yes"
+  },
+  "lifespan:q_d50aef25f8be7e80bf59ae46:g": {
+   "v": "yes"
+  },
+  "lifespan:q_9219f12833b032878eb3f5fc:c": {
+   "v": "yes"
+  },
+  "lifespan:q_497bdb7b900a066e2383e722:c": {
+   "v": "yes"
+  },
+  "lifespan:q_f500f84ca2fc9ae112f8749a:c": {
+   "v": "yes"
+  },
+  "lifespan:q_0d9111b324cb035a2283ffc9:c": {
+   "v": "yes"
+  },
+  "trial:q_f7f5e296c1d238cdff7a458f:c": {
+   "v": "yes"
+  },
+  "trial:q_c321d126359d395952be88bd:c": {
+   "v": "yes"
+  },
+  "trial:q_d2921f18b0007b10727e38f7:g": {
+   "v": "yes"
+  },
+  "trial:q_db7ed7d75eea7783495acd30:c": {
+   "v": "yes"
+  },
+  "trial:q_7889605d95fe0ba06a38f056:c": {
+   "v": "yes"
+  },
+  "trial:q_fcd0474f3d4460cc6e4033c7:c": {
+   "v": "yes"
+  },
+  "trial:q_b4b04c7514aa5ae390ef9487:c": {
+   "v": "yes"
+  },
+  "trial:q_f500f84ca2fc9ae112f8749a:c": {
+   "v": "yes"
+  },
+  "trial:q_af4a5b9566c8db8ebe7f5f17:c": {
+   "v": "yes"
+  },
+  "trial:q_d07437035ee7c3bc0b626bd1:g": {
+   "v": "yes"
+  },
+  "trial:q_b76c3a4c8368c03da1e33a20:c": {
+   "v": "yes"
+  },
+  "trial:q_f0da8159931bcef464c15e26:g": {
+   "v": "yes"
+  },
+  "trial:q_24b1a92c977c6f44f475c109:g": {
+   "v": "yes"
+  },
+  "trial:q_40d88deaed6ac671fb027f71:c": {
+   "v": "yes"
+  },
+  "trial:q_dd963705be02b0052210e55f:c": {
+   "v": "yes"
+  },
+  "trial:q_af8284a95b97e5380cbf8975:c": {
+   "v": "yes"
+  },
+  "trial:q_0e40057b8d42626c08987b2c:c": {
+   "v": "yes"
+  },
+  "trial:q_fe147cf32454a12d650ace34:g": {
+   "v": "yes"
+  },
+  "trial:q_ae180397f13705e62b977612:c": {
+   "v": "yes"
+  },
+  "trial:q_3ae5fa983b6b7bbb1438916d:c": {
+   "v": "yes"
+  },
+  "safety:q_2c161caf27eaedbae72039d7:g": {
+   "v": "yes"
+  },
+  "safety:q_21fc81ac4ca376a21fe0001e:g": {
+   "v": "yes"
+  },
+  "safety:q_d6684df1e913a2afe96a6fcb:c": {
+   "v": "yes"
+  },
+  "safety:q_16e9160e4ebdd34f25f47c2f:g": {
+   "v": "yes"
+  },
+  "safety:q_33f3985ac0552bc0f6acd4f9:g": {
+   "v": "yes"
+  },
+  "safety:q_88f404159e8d82c88aeab017:c": {
+   "v": "yes"
+  },
+  "safety:q_e2f6103849409bf192e43ae1:c": {
+   "v": "yes"
+  },
+  "safety:q_80b4b58db8c356a467b6e9ae:c": {
+   "v": "yes"
+  },
+  "safety:q_225c4c654da36295ce349972:c": {
+   "v": "yes"
+  },
+  "safety:q_02cbca624bab47deea35ffb7:c": {
+   "v": "yes"
+  },
+  "safety:q_5612da0561519151444856f6:g": {
+   "v": "yes"
+  },
+  "safety:q_ff922e94155e837046e8e515:c": {
+   "v": "yes"
+  },
+  "safety:q_8b3d8c7e15ec6562d17c19b6:c": {
+   "v": "yes"
+  },
+  "safety:q_18dd876ab65ecf1fcd90f36a:g": {
+   "v": "yes"
+  },
+  "safety:q_b136941069e95e55eb9a82a7:g": {
+   "v": "yes"
+  },
+  "safety:q_6bdcc9109a83de5f20dd96bf:g": {
+   "v": "yes"
+  },
+  "safety:q_a086a80deffdc06b80958c55:g": {
+   "v": "yes"
+  },
+  "safety:q_0a36734db03ff4fbe1fa068e:g": {
+   "v": "yes"
+  },
+  "safety:q_168d80a94e6a72f71bb0a071:g": {
+   "v": "yes"
+  },
+  "safety:q_1e3c0853879aefe4d6f474dc:g": {
+   "v": "yes"
+  },
+  "size:q_c305e66d0f24bc1d3c645b4e:c": {
+   "v": "yes"
+  },
+  "size:q_2ff5ea8ead0d68f50fee1412:g": {
+   "v": "no",
+   "why": "Queen only a reference unit for coil count; size not discussed."
+  },
+  "size:q_b62b1cff4e954090c9480618:c": {
+   "v": "yes"
+  },
+  "size:q_579096df9e1c3629546017f0:c": {
+   "v": "yes"
+  },
+  "size:q_751ffdea32adaa95a8a9987d:c": {
+   "v": "yes"
+  },
+  "size:q_973a97cc6b4aab26942fe004:c": {
+   "v": "no",
+   "why": "Full means the whole surface, not a full-size mattress."
+  },
+  "size:q_85b520eb2dbf9a1f8a825972:g": {
+   "v": "no",
+   "why": "Queen only frames the budget question; size not discussed."
+  },
+  "size:q_e20d780fc0dbac38ef213b49:g": {
+   "v": "yes"
+  },
+  "size:q_b6107df757a2c32bbc9f272b:c": {
+   "v": "no",
+   "why": "Queen only a price reference; size not discussed."
+  },
+  "size:q_33456396fa4dabf1ef7fe2ad:c": {
+   "v": "no",
+   "why": "Queen only a price reference; size not discussed."
+  },
+  "size:q_a8ccb621c162f86d99341d38:g": {
+   "v": "yes"
+  },
+  "size:q_a308f3cd0f4cbf093fe6abdc:c": {
+   "v": "yes"
+  },
+  "size:q_61fefee94e30e85eeda69a97:c": {
+   "v": "no",
+   "why": "Queen only a reference unit for coil count; size not discussed."
+  },
+  "size:q_379d9d0d3bf98c108d748caa:g": {
+   "v": "yes"
+  },
+  "size:q_9046ebeec266794c6d3e225a:g": {
+   "v": "no",
+   "why": "Size mentioned only as an out-of-stock variant; about delivery delays."
+  },
+  "size:q_26a227d0e91417ec6adf7f03:c": {
+   "v": "yes"
+  },
+  "size:q_eccfda60d8e457cf101acb3f:g": {
+   "v": "yes"
+  },
+  "size:q_a3553429f152fa0d7caac176:g": {
+   "v": "yes"
+  },
+  "size:q_83d698c7d89d9448bde78fe0:g": {
+   "v": "no",
+   "why": "Queen only a price reference; size not discussed."
+  },
+  "size:q_10e61fb8731804c111429597:c": {
+   "v": "no",
+   "why": "Queen only a reference for product weight; size not discussed."
+  },
+  "base:q_46068e8bcc703c0941c61b7b:g": {
+   "v": "yes"
+  },
+  "base:q_efb6f60f27d869beca1c1feb:g": {
+   "v": "yes"
+  },
+  "base:q_d666374d9c81aef95c972a1c:c": {
+   "v": "yes"
+  },
+  "base:q_e9f3d41aa27e57a77bdcf50c:c": {
+   "v": "yes"
+  },
+  "base:q_dcb29edb86d9265a44f941f3:g": {
+   "v": "yes"
+  },
+  "base:q_8e0f4fd86e1c7b5e9662f14f:c": {
+   "v": "yes"
+  }
+ }
+}

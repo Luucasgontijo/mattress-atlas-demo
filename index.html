@@ -4,100 +4,172 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Mattress Atlas · AI answer research</title>
+<title>Mattress Atlas · What AI tells mattress buyers</title>
 <script>if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('js-rise');setTimeout(function(){if(!window.atlasRise)document.documentElement.classList.remove('js-rise')},2500)}</script>
-<link rel="stylesheet" href="style.css?v=2026-12-11">
-<script defer src="app.js?v=2026-12-11"></script>
+<link rel="stylesheet" href="style.css?v=2026-12-11c">
+<script defer src="app.js?v=2026-12-11c"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site">
   <a href="#top" class="mark">Mattress Atlas<span>.</span></a>
   <nav aria-label="Sections">
-    <a href="#trace">Trace</a><a href="#explore">Themes</a><a href="#evidence">Quotes</a><a href="#method">Method</a><a href="workflow.html">Workflow</a>
+    <a href="#themes">Themes</a><a href="#asks">Asks</a><a href="#casper">Casper</a><a href="#reddit">Reddit</a><a href="#trace">Trace</a><a href="#method">Method</a>
   </nav>
 </header>
 
 <main id="main">
-<section class="hero dark" id="top">
-  <canvas class="pointer-grid" aria-hidden="true"></canvas>
+<section class="hero dark dotted" id="top">
   <div class="finding">
-    <p class="eyebrow" data-rise>US mattress research · Nov 2026</p>
-    <h1 data-rise style="--d:1"><em id="heroCount">79 of 99</em> AI answers to firmness questions brought up sleeping position.</h1>
-    <p class="dek" data-rise style="--d:2">Real buyers asked how firm a mattress should be and never said how they sleep. ChatGPT and Google AI Overview raised it anyway, in <b id="heroShare">80%</b> of answers. For other buyer questions it came up in <b id="heroBaseline">29%</b>.</p>
+    <p class="eyebrow" data-rise><span data-v="kept">2,806</span> AI answers · ChatGPT and Google AI Overviews · US, November 2026</p>
+    <h1 data-rise style="--d:1">AI knows Casper for the <em>box</em>, not the <em>bed</em>.</h1>
+    <p class="dek" data-rise style="--d:2">On mattress questions that name no brand, Casper is the <b data-v="deliveryRank">No. 2</b> brand AI names when it talks about delivery and unboxing, but <b data-v="positionRank">No. 11</b> when it talks about sleeping position, the thing AI most often asks shoppers about.</p>
     <nav class="jumps" aria-label="Follow the finding" data-rise style="--d:3">
-      <a class="cta" href="#trace">Trace one answer</a>
-      <a href="#explore" id="allThemes">See all <span id="themeCount">16</span> themes</a>
-      <a href="#evidence" id="readQuotes">Read the <span id="quoteCount">79</span> quotes</a>
-      <a href="#method">How it’s counted</a>
+      <a class="cta" href="#casper">See where Casper is named</a>
+      <a href="#themes">The <span data-v="themeCount">23</span> themes</a>
+      <a href="#trace">Trace one answer</a>
+      <a href="#method">How it was checked</a>
     </nav>
   </div>
-  <aside class="hotel" aria-labelledby="hotelQ">
-    <p class="eyebrow" data-rise style="--d:2">One of those answers</p>
-    <h2 id="hotelQ" data-rise style="--d:3">What firmness level are most hotel mattresses?</h2>
-    <p class="attribution" data-rise style="--d:4">Asked by a real person · <span>ChatGPT answered</span></p>
-    <blockquote data-rise style="--d:4">“Hotels choose this level because it offers a balance of cushioning and support that works for a wide variety of guests and <mark>sleeping positions</mark>.”</blockquote>
-    <a href="#evidence" class="trace-link" data-hotel data-rise style="--d:5">Open this answer in the evidence desk <span aria-hidden="true">→</span></a>
-  </aside>
-  <p class="snapshot" id="snapshot" data-rise style="--d:5"></p>
+  <figure class="ladder" aria-labelledby="ladderCap" data-rise style="--d:3">
+    <figcaption id="ladderCap"><span class="eyebrow">Casper's rank among brands AI names, by theme</span></figcaption>
+    <ol id="ladder"></ol>
+    <p class="ladder-note">Rank by number of answers naming the brand, on questions that name no brand. No. 1 is the brand named most.</p>
+  </figure>
+  <dl class="tiles" data-rise style="--d:4">
+    <div><dt>Answers read in full</dt><dd data-v="kept">2,806</dd></div>
+    <div><dt>Themes found, checked by hand</dt><dd data-v="themeCount">23</dd></div>
+    <div><dt>Unbranded answers naming Casper</dt><dd data-v="casperShare">6%</dd></div>
+    <div><dt>Google answers citing Reddit</dt><dd data-v="googleReddit">25%</dd></div>
+  </dl>
+</section>
+
+<section id="themes" class="paper">
+  <div class="sectionhead split">
+    <div>
+      <p class="eyebrow" data-rise>01 · The theme list</p>
+      <h2 class="big" data-rise style="--d:1">What AI tells mattress buyers.</h2>
+    </div>
+    <div class="controls" data-rise style="--d:2">
+      <label>Engine<select id="fEngine"><option value="all">Both engines</option><option value="c">ChatGPT</option><option value="g">Google AI Overview</option></select></label>
+      <label>Questions<select id="fSource"><option value="all">All questions</option><option value="human">Asked by a real person</option><option value="model">Written by a model</option></select></label>
+    </div>
+  </div>
+  <p class="lede" data-rise style="--d:2">Every answer was read in full and tagged with each buying subject it brings up. The list came from the answers themselves: their own headings and bold labels, grouped into <span data-v="themeCount">23</span> themes. Choose a theme to read the quotes behind it.</p>
+  <p class="scope" id="themeScope"></p>
+  <div class="theme-layout">
+    <div id="themeChart" role="list"></div>
+    <aside id="themeDetail" aria-live="polite"></aside>
+  </div>
+</section>
+
+<section id="asks" class="dark dotted">
+  <div class="sectionhead">
+    <p class="eyebrow" data-rise>02 · The unexpected</p>
+    <h2 class="big" data-rise style="--d:1">AI ends the answer by interviewing the shopper.</h2>
+    <p class="statement" data-rise style="--d:2"><b data-v="askCount">2,104</b> of <span data-v="kept">2,806</span> answers close by asking the buyer about themselves before it will narrow the choice. The first thing it wants to know is how they sleep.</p>
+  </div>
+  <div class="ask-grid">
+    <div>
+      <h3 data-rise>What the questions ask about</h3>
+      <div id="askChart"></div>
+      <p class="note" id="askEngines"></p>
+    </div>
+    <div id="askQuotes"></div>
+  </div>
+</section>
+
+<section id="casper" class="paper">
+  <div class="sectionhead">
+    <p class="eyebrow" data-rise>03 · Casper in the answers</p>
+    <h2 class="big" data-rise style="--d:1">Named for logistics, missing on comfort.</h2>
+    <p class="statement" data-rise style="--d:2">Casper is named in <b data-v="casperAnswers">158</b> of <span data-v="unbranded">2,637</span> answers to questions that name no brand. That puts it <b data-v="casperOverall">No. 6</b>. The gap is not even across themes.</p>
+  </div>
+  <div class="casper-grid">
+    <div>
+      <h3 data-rise>Brands AI names most</h3>
+      <p class="note">Answers naming each brand, questions without a brand only. Engine split on the right.</p>
+      <div id="brandChart"></div>
+    </div>
+    <div>
+      <h3 data-rise>Casper versus the leader, theme by theme</h3>
+      <p class="note">Share of the theme's answers that name Casper, against the brand named most. Sorted by Casper's rank.</p>
+      <div id="rankChart"></div>
+    </div>
+  </div>
+  <div class="ownsite">
+    <div class="ownsite-head">
+      <p class="eyebrow" data-rise>Casper's own website</p>
+      <p class="bigstat" data-rise style="--d:1"><span data-v="casperCited">168</span><small>answers cite casper.com</small></p>
+      <p class="bigstat coral" data-rise style="--d:2"><span data-v="casperNamed">58</span><small>of them name Casper</small></p>
+      <p class="statement small" data-rise style="--d:3">AI uses Casper's guides for the facts (trial length, mattress sizes, how long a boxed bed takes to expand), then often recommends someone else.</p>
+    </div>
+    <div>
+      <h3>casper.com pages AI cites most</h3>
+      <ol id="casperPages" class="pages"></ol>
+    </div>
+    <div>
+      <h3>Cited versus named, other brand sites</h3>
+      <table id="ownTable" class="table"></table>
+    </div>
+  </div>
+</section>
+
+<section id="reddit" class="dark dotted">
+  <div class="sectionhead">
+    <p class="eyebrow" data-rise>04 · Where to show up on Reddit</p>
+    <h2 class="big" data-rise style="--d:1">Reddit feeds Google's answers, not ChatGPT's.</h2>
+    <div class="duo" data-rise style="--d:2">
+      <p class="bigstat"><span data-v="googleReddit">25%</span><small>of Google AI Overviews cite a Reddit thread (<span data-v="googleRedditN">340</span> of <span data-v="googleN">1,363</span>)</small></p>
+      <p class="bigstat"><span data-v="chatgptReddit">2%</span><small>of ChatGPT answers do (<span data-v="chatgptRedditN">28</span> of <span data-v="chatgptN">1,443</span>)</small></p>
+    </div>
+    <p class="statement" data-rise style="--d:3">The threads Google cites rarely mention Casper: <b data-v="threadCasper">31</b> of the <span data-v="threadText">273</span> cited threads in the dataset do, against <span data-v="threadTempur">91</span> for Tempur-Pedic.</p>
+  </div>
+  <h3 data-rise>Reddit threads AI cites most</h3>
+  <ol id="threadList" class="threads"></ol>
 </section>
 
 <section id="trace" class="paper">
   <div class="sectionhead">
-    <p class="eyebrow" data-rise>One theme, start to finish</p>
-    <h2 class="big" data-rise style="--d:1">From one answer to the headline.</h2>
-    <p class="statement" data-rise style="--d:2">Follow the hotel question through the four steps that put it inside the 79. Every value below is read from the published data, not typed in.</p>
+    <p class="eyebrow" data-rise>05 · One answer, start to finish</p>
+    <h2 class="big" data-rise style="--d:1">From raw answer to the chart.</h2>
+    <p class="statement" data-rise style="--d:2">Follow one real question through the four steps that put it inside the Sleeping position bar. Every value here is read from the published data.</p>
+  </div>
+  <div class="trace-tabs" role="tablist" aria-label="Engine">
+    <button role="tab" id="tabC" aria-selected="true" data-e="c">ChatGPT answer</button>
+    <button role="tab" id="tabG" aria-selected="false" data-e="g">Google AI Overview answer</button>
   </div>
   <ol class="steps" id="steps">
     <li data-rise><span class="step-n">01</span><h3>The question</h3><div id="stepQuestion"></div></li>
-    <li data-rise style="--d:1"><span class="step-n">02</span><h3>The answers</h3><div id="stepAnswer"></div></li>
+    <li data-rise style="--d:1"><span class="step-n">02</span><h3>The raw answer</h3><div id="stepAnswer"></div></li>
     <li data-rise style="--d:2"><span class="step-n">03</span><h3>The rule</h3><div id="stepRule"></div></li>
     <li data-rise style="--d:3"><span class="step-n">04</span><h3>The count</h3><div id="stepCount"></div></li>
   </ol>
 </section>
 
-<section id="explore" class="paper">
-  <div class="sectionhead split">
-    <div>
-      <p class="eyebrow" data-rise>Theme explorer</p>
-      <h2 class="big" data-rise style="--d:1">What else enters the answer?</h2>
-    </div>
-    <div class="controls" data-rise style="--d:2">
-      <label>Question origin<select id="origin"><option value="human">Human-sourced</option><option value="all">All questions</option><option value="generated">Model-written</option></select></label>
-      <label>Engine<select id="engine"><option>Both engines</option><option>ChatGPT</option><option>Google AI Overview</option></select></label>
-    </div>
-  </div>
-  <p class="lede" data-rise style="--d:2">Share of eligible answers that bring up a buying subject the question never mentioned. Each bar has its own base: answers whose question left that subject out. Choose a bar to read the rows behind it.</p>
-  <div id="chart" aria-live="polite"></div>
-  <button id="more" type="button" aria-controls="chart" aria-expanded="true"><span class="chevron" aria-hidden="true"></span><span class="more-label">Show fewer</span></button>
-</section>
-
-<section id="evidence" class="paper">
-  <p class="eyebrow" data-rise>Evidence desk</p>
-  <h2 class="big" id="detail" data-rise style="--d:1">From theme to source</h2>
-  <p id="scope" class="scope"></p>
-  <div id="metrics"></div>
-  <label>Inspect rows<select id="kind"><option value="introduced">Introduced by the answer</option><option value="base">All eligible answers</option><option value="asked">Questions asking about the theme</option><option value="casper">Introduced, with Casper named</option></select></label>
-  <div id="sources"></div>
-  <div id="rows"></div>
-  <button id="next" type="button">Show more rows</button>
-</section>
-
 <section id="method" class="dark dotted">
-  <p class="eyebrow" data-rise>Method</p>
-  <h2 class="big" data-rise style="--d:1">How to read the counts.</h2>
+  <p class="eyebrow" data-rise>06 · Method and limits</p>
+  <h2 class="big" data-rise style="--d:1">How every number was made.</h2>
+  <ol class="pipeline" id="pipeline"></ol>
   <div class="method-grid">
     <div>
-      <h3 data-rise>Where 79 of 99 comes from</h3>
-      <table class="funnel" id="funnel" data-rise style="--d:1"></table>
+      <h3 data-rise>Checked by hand</h3>
+      <p class="note" id="valSummary"></p>
+      <table class="table val" id="valTable"></table>
     </div>
-    <div id="notes" data-rise style="--d:1"></div>
+    <div>
+      <h3 data-rise>Did the list miss anything?</h3>
+      <div id="crossCheck"></div>
+      <h3 data-rise>Limits</h3>
+      <ul class="limits" id="limits"></ul>
+    </div>
   </div>
-  <div id="candidates"></div>
-  <details><summary>Discovery and counting rules</summary><div id="rules"></div></details>
-  <details><summary>Download the evidence</summary><p>The JSON contains the question IDs, engine, exclusion status, normalized evidence excerpts, question origin, domains, cited Reddit threads and tracked brand mentions. Join the original answer and link files on question ID plus engine.</p><p><a href="capture.json" download>Download the indexed capture</a> · <a href="evaluation.json">Evaluation passages</a> · <a href="https://ai-exercise.goralewicz.app/">Original exercise and CSVs</a></p></details>
+  <details><summary>Downloads and code</summary>
+    <p><a href="atlas.json" download>atlas.json</a>: every kept answer with its themes, brands, cited sites and Reddit threads. <a href="evidence.json" download>evidence.json</a>: the quoted passage behind every tag. <a href="validation.json" download>validation.json</a>: the hand-check results. Code: <a href="https://github.com/Luucasgontijo/mattress-atlas-demo/tree/main/analysis">analysis/</a> on GitHub. Source data: <a href="https://ai-exercise.goralewicz.app/">the exercise page</a>.</p>
+    <p><a href="workflow.html">How the pipeline runs</a> · <a href="capture.json" download>capture.json</a> (the earlier 16-rule capture, kept for the publisher)</p>
+  </details>
 </section>
 </main>
-<footer class="dark dotted"><span class="mark">Mattress Atlas<span>.</span></span><span>Interview research demo · One US capture, November 2026. AI output only: not buyer preference, ranking or sales.</span></footer>
+<footer class="dark dotted"><span class="mark">Mattress Atlas<span>.</span></span><span>Interview research demo · One US capture, 8–9 November 2026. This shows what AI answers say, not what buyers prefer or what sells.</span></footer>
 </body>
 </html>

@@ -1,0 +1,131 @@
+{
+ "passages": {
+  "size:q_a693737f2879892fd894a210:c": {
+   "v": "yes"
+  },
+  "size:q_e1263449123a6f5842e57914:g": {
+   "v": "yes"
+  },
+  "size:q_53d3ce140faa6259b07a7785:g": {
+   "v": "yes"
+  },
+  "size:q_afde9e24afe886fe3500b0f0:g": {
+   "v": "yes"
+  },
+  "size:q_0b4a7e44e4d14977b5ad024f:c": {
+   "v": "yes"
+  },
+  "size:q_0b4a7e44e4d14977b5ad024f:g": {
+   "v": "yes"
+  },
+  "size:q_bbf3b43c69060eeeb260a86c:c": {
+   "v": "yes"
+  },
+  "size:q_4443dd1fe57eb7cc45766ba1:g": {
+   "v": "yes"
+  },
+  "size:q_cd07acd016a885b7ecf1b5f1:c": {
+   "v": "yes"
+  },
+  "size:q_d26a6811f653b7b218825819:c": {
+   "v": "yes"
+  },
+  "size:q_d523f75c7dfd85a59ae694ae:g": {
+   "v": "no",
+   "why": "Pillow size, not mattress size."
+  },
+  "size:q_6deb617e5ff36154ebf37035:c": {
+   "v": "yes"
+  },
+  "size:q_bf947ec59b90b44b95bb979d:g": {
+   "v": "yes"
+  },
+  "size:q_b7548204490bc9496e6b31d2:g": {
+   "v": "yes"
+  },
+  "size:q_221530f7dcb084bffd8704b5:g": {
+   "v": "yes"
+  },
+  "size:q_357c515c6737f4ec4734f559:g": {
+   "v": "no",
+   "why": "Twin XL only describes internal layer split, a construction spec."
+  },
+  "size:q_308f6916338d07303ec03230:c": {
+   "v": "yes"
+  },
+  "size:q_4e824a1beb21c4f0502cec5f:g": {
+   "v": "yes"
+  },
+  "size:q_10e61fb8731804c111429597:c": {
+   "v": "no",
+   "why": "'Full' means full refund; no mattress size discussed."
+  },
+  "size:q_00d8018e8a0d4c13e5d6c426:c": {
+   "v": "yes"
+  },
+  "weight:q_52870b7a1ecaba557d0112ea:c": {
+   "v": "yes"
+  },
+  "weight:q_ee8f5d03ec0b0a86d5b3c3ce:g": {
+   "v": "yes"
+  },
+  "weight:q_9957612d87be81087763b600:g": {
+   "v": "yes"
+  },
+  "weight:q_3d6e4790806da935980b832c:c": {
+   "v": "yes"
+  },
+  "weight:q_53b9f10e2d42d6b5d2a84509:g": {
+   "v": "yes"
+  },
+  "weight:q_f08a58f1d0d1e17f78af8168:c": {
+   "v": "unclear",
+   "why": "Tester body types in review method; weight not explicit."
+  },
+  "weight:q_bf947ec59b90b44b95bb979d:g": {
+   "v": "yes"
+  },
+  "weight:q_4ff95513dedc69add76bb419:c": {
+   "v": "yes"
+  },
+  "weight:q_766d7faffdf1f778c6be80e0:g": {
+   "v": "yes"
+  },
+  "weight:q_6780fa11e085d923e520d6c8:g": {
+   "v": "no",
+   "why": "'Weigh' means lean toward a feel, not body weight."
+  },
+  "weight:q_6246673fb6a7210ab4c6b21c:g": {
+   "v": "yes"
+  },
+  "weight:q_b11592f2b8113ceda8e153f1:c": {
+   "v": "yes"
+  },
+  "weight:q_d5d43ac759eda60c97c27c49:c": {
+   "v": "yes"
+  },
+  "weight:q_350977de1a2401aafe95a938:g": {
+   "v": "yes"
+  },
+  "weight:q_d7a6c12af6795ac9a6987cc1:g": {
+   "v": "unclear",
+   "why": "Tester body types in review method; weight not explicit."
+  },
+  "weight:q_a9465e12c685d6dcf9e1c4e4:c": {
+   "v": "unclear",
+   "why": "Tester body types/sizes in test method; weight not explicit."
+  },
+  "weight:q_09a59bf94e9cfa6cd1a49dd9:g": {
+   "v": "yes"
+  },
+  "weight:q_6fffdd3961bfa37a81bd21ba:c": {
+   "v": "yes"
+  },
+  "weight:q_101ddb7109f58c4c5812a4ee:g": {
+   "v": "yes"
+  },
+  "weight:q_440f16ce49e14f03f9cb1de6:c": {
+   "v": "yes"
+  }
+ }
+}

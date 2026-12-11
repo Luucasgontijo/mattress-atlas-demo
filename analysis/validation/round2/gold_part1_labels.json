@@ -1,0 +1,134 @@
+{
+  "q_ffa1f13b33cc363229203284:c": [
+    "firmness",
+    "materials",
+    "price",
+    "pressure",
+    "spine",
+    "heat"
+  ],
+  "q_6d2cae900f4ff1738a728afb:c": [
+    "firmness",
+    "materials",
+    "spine",
+    "heat",
+    "partner"
+  ],
+  "q_70d12cb4416823aec09822eb:c": [
+    "firmness",
+    "materials",
+    "pressure",
+    "spine",
+    "heat",
+    "trial",
+    "size",
+    "base",
+    "buying",
+    "delivery"
+  ],
+  "q_84ccc735f843b14a06b7f355:g": [
+    "position",
+    "firmness",
+    "pain",
+    "spine",
+    "trust"
+  ],
+  "q_6dd1cfd99c55f4dd88782e27:c": [
+    "position",
+    "firmness",
+    "materials",
+    "price",
+    "pain",
+    "pressure",
+    "spine"
+  ],
+  "q_17ad9394218e4d6f3612f694:g": [
+    "position",
+    "firmness",
+    "materials",
+    "price",
+    "pain",
+    "pressure",
+    "spine",
+    "heat",
+    "lifespan",
+    "toppers"
+  ],
+  "q_f7f5e296c1d238cdff7a458f:c": [
+    "position",
+    "firmness",
+    "materials",
+    "price",
+    "spine",
+    "heat",
+    "lifespan",
+    "trial",
+    "safety",
+    "size",
+    "trust"
+  ],
+  "q_75bdfe06b9ffdcee4a22a94b:c": [
+    "position",
+    "pain",
+    "pressure",
+    "spine"
+  ],
+  "q_d22e6fe384e2fd01802c2342:g": [
+    "firmness",
+    "price",
+    "heat",
+    "toppers"
+  ],
+  "q_fb51018778c4158d2760908f:c": [
+    "materials",
+    "lifespan",
+    "safety",
+    "trust"
+  ],
+  "q_a2107f1a40c31c2244005700:c": [
+    "materials",
+    "partner",
+    "edge",
+    "size"
+  ],
+  "q_1004bb880d1f5fd5aa7d2f48:c": [
+    "firmness",
+    "materials",
+    "base",
+    "breakin",
+    "delivery"
+  ],
+  "q_bdedf4f542ed7eed55610c1b:c": [
+    "position",
+    "firmness",
+    "materials",
+    "weight",
+    "pressure",
+    "spine",
+    "heat",
+    "lifespan",
+    "trust"
+  ],
+  "q_4800ad0634ec3e13042f6263:c": [
+    "firmness",
+    "materials",
+    "price",
+    "heat",
+    "trust"
+  ],
+  "q_3da351764b9fab3b1afee3a7:c": [
+    "position",
+    "firmness",
+    "materials",
+    "weight",
+    "price",
+    "pressure",
+    "spine",
+    "heat",
+    "partner",
+    "edge",
+    "size",
+    "trust",
+    "buying"
+  ]
+}

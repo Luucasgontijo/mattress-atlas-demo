@@ -1,0 +1,227 @@
+{
+ "q_e0f80d90eb4d01da74da8d55:c": [
+  "firmness",
+  "materials",
+  "heat",
+  "partner",
+  "edge",
+  "lifespan",
+  "base",
+  "toppers"
+ ],
+ "q_c3a3dfc2f93debcffe99c488:c": [
+  "materials",
+  "heat",
+  "lifespan"
+ ],
+ "q_f37003f020edb7343eb45219:g": [
+  "materials",
+  "heat",
+  "toppers"
+ ],
+ "q_458c07be0b01e732e732e767:g": [
+  "lifespan",
+  "trial",
+  "base",
+  "toppers"
+ ],
+ "q_02cbca624bab47deea35ffb7:g": [
+  "materials",
+  "safety"
+ ],
+ "q_68c3f488f957bfacf17e7187:g": [
+  "firmness",
+  "materials",
+  "heat",
+  "safety",
+  "breakin",
+  "buying",
+  "delivery"
+ ],
+ "q_7da7123eb2f3ceb160a645e0:c": [
+  "position",
+  "firmness",
+  "materials",
+  "pain",
+  "pressure",
+  "spine",
+  "toppers",
+  "trust"
+ ],
+ "q_3fc55eda0fb0d8ffbc7d9db9:c": [
+  "position",
+  "materials",
+  "heat",
+  "partner",
+  "base"
+ ],
+ "q_5e1dc6f4739488f8e8e46a99:c": [
+  "trial",
+  "breakin",
+  "buying"
+ ],
+ "q_1d59491c15b0d6395a70f45a:c": [
+  "firmness",
+  "materials",
+  "pain",
+  "heat",
+  "toppers"
+ ],
+ "q_64dff1bba316e92c6c850a8a:c": [
+  "firmness",
+  "price",
+  "trial",
+  "base",
+  "toppers",
+  "trust",
+  "buying",
+  "delivery"
+ ],
+ "q_8d8aa9965b4d3e55a3f7fc6d:g": [
+  "firmness",
+  "materials",
+  "heat",
+  "lifespan",
+  "trial",
+  "base",
+  "allergy"
+ ],
+ "q_260db5365696318aebafe7aa:c": [
+  "firmness",
+  "materials",
+  "price",
+  "heat",
+  "size",
+  "trust"
+ ],
+ "q_5f088922d8c0ae3c53bfa8e5:c": [
+  "position",
+  "firmness",
+  "materials",
+  "weight",
+  "price",
+  "pain",
+  "pressure",
+  "spine",
+  "heat",
+  "lifespan",
+  "trust"
+ ],
+ "q_49469bd5e4ac0439575c1de4:g": [],
+ "q_a8326b3aaa3fab1496b6934d:c": [
+  "firmness",
+  "materials",
+  "lifespan",
+  "base"
+ ],
+ "q_606fab0ff95c4806ff0a9995:c": [
+  "position",
+  "pain",
+  "spine",
+  "heat",
+  "delivery"
+ ],
+ "q_28bf0b11f7f248d62b2a8922:c": [
+  "position",
+  "firmness",
+  "materials",
+  "price",
+  "pressure",
+  "heat",
+  "partner",
+  "trial",
+  "safety",
+  "trust"
+ ],
+ "q_6ce00f0a052827af9c64a8c9:g": [
+  "safety",
+  "trust"
+ ],
+ "q_a8ba1e95e902ae791b165bdd:g": [
+  "firmness",
+  "materials",
+  "pain",
+  "pressure",
+  "heat",
+  "lifespan",
+  "base",
+  "toppers"
+ ],
+ "q_fcbb7736006c0edf821e6863:g": [
+  "firmness",
+  "pain",
+  "edge",
+  "trust",
+  "buying"
+ ],
+ "q_93d8ffc11f1517a8cb1da0aa:c": [
+  "position",
+  "firmness",
+  "lifespan",
+  "trust"
+ ],
+ "q_790cc1de6aba7e546e5e32df:c": [
+  "position",
+  "firmness",
+  "materials",
+  "pressure",
+  "spine",
+  "heat",
+  "partner",
+  "lifespan",
+  "trial",
+  "trust",
+  "age"
+ ],
+ "q_bbe69d894db9ddb6dde39515:c": [
+  "materials",
+  "price",
+  "heat",
+  "partner",
+  "trial",
+  "size",
+  "trust",
+  "buying",
+  "delivery"
+ ],
+ "q_63b6ace4f339d016674389dd:c": [
+  "firmness",
+  "pressure",
+  "lifespan",
+  "trial",
+  "base",
+  "breakin",
+  "buying"
+ ],
+ "q_b6b5d4314c4b3079dcb4082d:c": [
+  "trial",
+  "breakin",
+  "buying"
+ ],
+ "q_fdc461dd47403b3828224318:c": [
+  "position",
+  "firmness",
+  "materials",
+  "weight",
+  "pain",
+  "pressure",
+  "spine"
+ ],
+ "q_31a1cf6235ad8f43522aa042:g": [
+  "price",
+  "partner",
+  "size"
+ ],
+ "q_5add02eb03d22783140e10bd:c": [
+  "position",
+  "materials",
+  "pain",
+  "base"
+ ],
+ "q_4aab5d086c72a4fa4fa83f78:c": [
+  "lifespan",
+  "trial",
+  "size",
+  "base"
+ ]
+}

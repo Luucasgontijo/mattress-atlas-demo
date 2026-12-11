@@ -1,0 +1,284 @@
+{
+ "passages": [
+  {
+   "id": "size:q_a693737f2879892fd894a210:c",
+   "theme": "Mattress size",
+   "definition": "Choosing a size from twin to California king, dimensions, and room for the sleepers. A size named only as a price or spec reference does not count.",
+   "question": "Is a twin mattress good for adults?",
+   "passage": "Limited room to stretch out or roll over."
+  },
+  {
+   "id": "size:q_e1263449123a6f5842e57914:g",
+   "theme": "Mattress size",
+   "definition": "Choosing a size from twin to California king, dimensions, and room for the sleepers. A size named only as a price or spec reference does not count.",
+   "question": "What are the top five mattresses on the market?",
+   "passage": "What size and budget are you working with?"
+  },
+  {
+   "id": "size:q_53d3ce140faa6259b07a7785:g",
+   "theme": "Mattress size",
+   "definition": "Choosing a size from twin to California king, dimensions, and room for the sleepers. A size named only as a price or spec reference does not count.",
+   "question": "What kind of beds don't move when my partner moves?",
+   "passage": "Upgrade to a Split Bed or Dual Mattress: If you and your partner have drastically different sleep styles, a split king adjustable frame or two independent twin XL mattresses pushed together completely cuts off motion transfer."
+  },
+  {
+   "id": "size:q_afde9e24afe886fe3500b0f0:g",
+   "theme": "Mattress size",
+   "definition": "Choosing a size from twin to California king, dimensions, and room for the sleepers. A size named only as a price or spec reference does not count.",
+   "question": "What are the foundation requirements for a Tempur-Pedic mattress?",
+   "passage": "What size mattress you are setting up"
+  },
+  {
+   "id": "size:q_0b4a7e44e4d14977b5ad024f:c",
+   "theme": "Mattress size",
+   "definition": "Choosing a size from twin to California king, dimensions, and room for the sleepers. A size named only as a price or spec reference does not count.",
+   "question": "Is a split king mattress a good alternative to sleeping in separate rooms?",
+   "passage": "A split king mattress can be an excellent alternative to sleeping in separate bedrooms."
+  },
+  {
+   "id": "size:q_0b4a7e44e4d14977b5ad024f:g",
+   "theme": "Mattress size",
+   "definition": "Choosing a size from twin to California king, dimensions, and room for the sleepers. A size named only as a price or spec reference does not count.",
+   "question": "Is a split king mattress a good alternative to sleeping in separate rooms?",
+   "passage": "`A split king mattress is a practical and effective alternative to a \"sleep divorce\" or sleeping in separate rooms for many couples` ."
+  },
+  {
+   "id": "size:q_bbf3b43c69060eeeb260a86c:c",
+   "theme": "Mattress size",
+   "definition": "Choosing a size from twin to California king, dimensions, and room for the sleepers. A size named only as a price or spec reference does not count.",
+   "question": "How do you feel about the beds made by the Original Mattress Factory??",
+   "passage": "What size mattress are you considering?"
+  },
+  {
+   "id": "size:q_4443dd1fe57eb7cc45766ba1:g",
+   "theme": "Mattress size",
+   "definition": "Choosing a size from twin to California king, dimensions, and room for the sleepers. A size named only as a price or spec reference does not count.",
+   "question": "What mattress size should I get if I'm buying just for myself on a budget?",
+   "passage": "A Full (Double) or Twin XL mattress is the best choice if you are buying just for yourself on a budget."
+  },
+  {
+   "id": "size:q_cd07acd016a885b7ecf1b5f1:c",
+   "theme": "Mattress size",
+   "definition": "Choosing a size from twin to California king, dimensions, and room for the sleepers. A size named only as a price or spec reference does not count.",
+   "question": "Does a split king bed stop you from feeling your partner tossing and turning?",
+   "passage": "A split king bed can dramatically reduce, and in most cases nearly eliminate, the feeling of your partner tossing and turning."
+  },
+  {
+   "id": "size:q_d26a6811f653b7b218825819:c",
+   "theme": "Mattress size",
+   "definition": "Choosing a size from twin to California king, dimensions, and room for the sleepers. A size named only as a price or spec reference does not count.",
+   "question": "Okay so essentially, the only thing that worked was two entirely separate twin XL beds, one inch apart?",
+   "passage": "Two completely separate Twin XL mattresses"
+  },
+  {
+   "id": "size:q_d523f75c7dfd85a59ae694ae:g",
+   "theme": "Mattress size",
+   "definition": "Choosing a size from twin to California king, dimensions, and room for the sleepers. A size named only as a price or spec reference does not count.",
+   "question": "Do you also cover pillows?",
+   "passage": "What size or material do you prefer?"
+  },
+  {
+   "id": "size:q_6deb617e5ff36154ebf37035:c",
+   "theme": "Mattress size",
+   "definition": "Choosing a size from twin to California king, dimensions, and room for the sleepers. A size named only as a price or spec reference does not count.",
+   "question": "Is $2000 a lot for a mattress?",
+   "passage": "*What size mattress are you considering for $2,000?"
+  },
+  {
+   "id": "size:q_bf947ec59b90b44b95bb979d:g",
+   "theme": "Mattress size",
+   "definition": "Choosing a size from twin to California king, dimensions, and room for the sleepers. A size named only as a price or spec reference does not count.",
+   "question": "What features matter most when choosing a mattress for two sleepers?",
+   "passage": "*Split/Custom Options* (such as split king or dual-firmness builds) allow each partner to choose their own side-specific firmness or motion independence if preferences clash too much."
+  },
+  {
+   "id": "size:q_b7548204490bc9496e6b31d2:g",
+   "theme": "Mattress size",
+   "definition": "Choosing a size from twin to California king, dimensions, and room for the sleepers. A size named only as a price or spec reference does not count.",
+   "question": "How much sleeping space does each person get on a full mattress?",
+   "passage": "For one person: The entire 54-inch width is available, providing plenty of room to stretch out."
+  },
+  {
+   "id": "size:q_221530f7dcb084bffd8704b5:g",
+   "theme": "Mattress size",
+   "definition": "Choosing a size from twin to California king, dimensions, and room for the sleepers. A size named only as a price or spec reference does not count.",
+   "question": "How can I fix motion transfer so I stop feeling my partner moving?",
+   "passage": "Upgrade to a Split King: If the movement is severe, a Split King setup uses two independent Twin XL mattresses (often paired with a bridge strap or separate adjustable bases) so motion cannot cross between sides."
+  },
+  {
+   "id": "size:q_357c515c6737f4ec4734f559:g",
+   "theme": "Mattress size",
+   "definition": "Choosing a size from twin to California king, dimensions, and room for the sleepers. A size named only as a price or spec reference does not count.",
+   "question": "How does a DIY split-layer mattress let each partner customize their side's firmness?",
+   "passage": "…Side-by-Side Slabs: Instead of using one wide, continuous piece of foam or coils for the entire bed, the internal layers (such as comfort, transition, and support layers) are split right down the middle (often matching Twin XL dimensions inside a King frame)."
+  },
+  {
+   "id": "size:q_308f6916338d07303ec03230:c",
+   "theme": "Mattress size",
+   "definition": "Choosing a size from twin to California king, dimensions, and room for the sleepers. A size named only as a price or spec reference does not count.",
+   "question": "Do two twins make a cal king?",
+   "passage": "2 Twin mattresses | 76\" × 75\""
+  },
+  {
+   "id": "size:q_4e824a1beb21c4f0502cec5f:g",
+   "theme": "Mattress size",
+   "definition": "Choosing a size from twin to California king, dimensions, and room for the sleepers. A size named only as a price or spec reference does not count.",
+   "question": "What mattress specs should I look at when comparing different models?",
+   "passage": "Twin / Twin XL: 38\" × 75\" (Twin XL adds 5 inches of length for taller teens/adults)."
+  },
+  {
+   "id": "size:q_10e61fb8731804c111429597:c",
+   "theme": "Mattress size",
+   "definition": "Choosing a size from twin to California king, dimensions, and room for the sleepers. A size named only as a price or spec reference does not count.",
+   "question": "Is the Sleep On Latex Pure Green mattress worth buying?",
+   "passage": "Free pickup and full refund under the stated return policy."
+  },
+  {
+   "id": "size:q_00d8018e8a0d4c13e5d6c426:c",
+   "theme": "Mattress size",
+   "definition": "Choosing a size from twin to California king, dimensions, and room for the sleepers. A size named only as a price or spec reference does not count.",
+   "question": "How can I fix or cover the seam in the middle of a split king bed?",
+   "passage": "The seam in the middle of a split king bed is a common problem, especially when the two Twin XL mattresses shift apart or leave a noticeable dip between them."
+  },
+  {
+   "id": "weight:q_52870b7a1ecaba557d0112ea:c",
+   "theme": "Body weight",
+   "definition": "How much the sleeper weighs, and why heavier or lighter people need different support. General talk of a mattress spreading body weight does not count.",
+   "question": "What do independent testers like RTINGS or Sleep Foundation recommend as a cheap twin mattress?",
+   "passage": "Good pressure relief, particularly for side sleepers under 230 lbs."
+  },
+  {
+   "id": "weight:q_ee8f5d03ec0b0a86d5b3c3ce:g",
+   "theme": "Body weight",
+   "definition": "How much the sleeper weighs, and why heavier or lighter people need different support. General talk of a mattress spreading body weight does not count.",
+   "question": "Is a 14 inch hybrid mattress better than a 12 inch?",
+   "passage": "Best for: Side sleepers, plus-size or heavier sleepers (over 230 lbs), and anyone wanting a softer, cloud-like sink or extra pressure relief around the hips and shoulders."
+  },
+  {
+   "id": "weight:q_9957612d87be81087763b600:g",
+   "theme": "Body weight",
+   "definition": "How much the sleeper weighs, and why heavier or lighter people need different support. General talk of a mattress spreading body weight does not count.",
+   "question": "What is the most reputable mattress company?",
+   "passage": "Is anyone sleeping on the bed over 230 lbs?"
+  },
+  {
+   "id": "weight:q_3d6e4790806da935980b832c:c",
+   "theme": "Body weight",
+   "definition": "How much the sleeper weighs, and why heavier or lighter people need different support. General talk of a mattress spreading body weight does not count.",
+   "question": "Is RTINGS.com a trustworthy source for mattress reviews?",
+   "passage": "Individual body types matter."
+  },
+  {
+   "id": "weight:q_53b9f10e2d42d6b5d2a84509:g",
+   "theme": "Body weight",
+   "definition": "How much the sleeper weighs, and why heavier or lighter people need different support. General talk of a mattress spreading body weight does not count.",
+   "question": "Are mattresses in a box worth buying?",
+   "passage": "If you weigh over 250+ pounds, demand heavy-duty edge support, or want a traditional innerspring feel that lasts 15+ years, a brick-and-mortar traditional mattress may be a safer bet.To help narrow down whether a boxed mattress fits your needs, tell me:"
+  },
+  {
+   "id": "weight:q_f08a58f1d0d1e17f78af8168:c",
+   "theme": "Body weight",
+   "definition": "How much the sleeper weighs, and why heavier or lighter people need different support. General talk of a mattress spreading body weight does not count.",
+   "question": "How long do lead testers sleep on a mattress when reviewing a top pick?",
+   "passage": "Feedback from additional testers with different body types and sleep preferences."
+  },
+  {
+   "id": "weight:q_bf947ec59b90b44b95bb979d:g",
+   "theme": "Body weight",
+   "definition": "How much the sleeper weighs, and why heavier or lighter people need different support. General talk of a mattress spreading body weight does not count.",
+   "question": "What features matter most when choosing a mattress for two sleepers?",
+   "passage": "When choosing a mattress for two sleepers, several key features matter most to balance different body types, sleep positions, and habits:"
+  },
+  {
+   "id": "weight:q_4ff95513dedc69add76bb419:c",
+   "theme": "Body weight",
+   "definition": "How much the sleeper weighs, and why heavier or lighter people need different support. General talk of a mattress spreading body weight does not count.",
+   "question": "How firm should my mattress be based on whether I'm a side, back, or stomach sleeper?",
+   "passage": "Your body weight matters, too"
+  },
+  {
+   "id": "weight:q_766d7faffdf1f778c6be80e0:g",
+   "theme": "Body weight",
+   "definition": "How much the sleeper weighs, and why heavier or lighter people need different support. General talk of a mattress spreading body weight does not count.",
+   "question": "What is the firmness of this mattress?",
+   "passage": "Soft / Plush (3–4): Yielding top layers with moderate cushioning, ideal for side sleepers and lighter individuals."
+  },
+  {
+   "id": "weight:q_6780fa11e085d923e520d6c8:g",
+   "theme": "Body weight",
+   "definition": "How much the sleeper weighs, and why heavier or lighter people need different support. General talk of a mattress spreading body weight does not count.",
+   "question": "Why is a latex hybrid mattress good for both responsiveness and motion isolation?",
+   "passage": "Whether you weigh more toward a plush or firm feel"
+  },
+  {
+   "id": "weight:q_6246673fb6a7210ab4c6b21c:g",
+   "theme": "Body weight",
+   "definition": "How much the sleeper weighs, and why heavier or lighter people need different support. General talk of a mattress spreading body weight does not count.",
+   "question": "How many inches should a hybrid mattress be?",
+   "passage": "A standard hybrid mattress should be 10 to 12 inches thick , though options generally range from 10 to 14+ inches depending on your body type and sleep style."
+  },
+  {
+   "id": "weight:q_b11592f2b8113ceda8e153f1:c",
+   "theme": "Body weight",
+   "definition": "How much the sleeper weighs, and why heavier or lighter people need different support. General talk of a mattress spreading body weight does not count.",
+   "question": "Which mattresses are best for people with a bad back and hip pain?",
+   "passage": "Approximately how much do you weigh?"
+  },
+  {
+   "id": "weight:q_d5d43ac759eda60c97c27c49:c",
+   "theme": "Body weight",
+   "definition": "How much the sleeper weighs, and why heavier or lighter people need different support. General talk of a mattress spreading body weight does not count.",
+   "question": "What qualities should I look for in a high-end mattress for good support?",
+   "passage": "Look for medium-firm to firm options, depending on your body type and sleeping position."
+  },
+  {
+   "id": "weight:q_350977de1a2401aafe95a938:g",
+   "theme": "Body weight",
+   "definition": "How much the sleeper weighs, and why heavier or lighter people need different support. General talk of a mattress spreading body weight does not count.",
+   "question": "How many years does a mattress actually stay comfortable at different price points?",
+   "passage": "Sleeper Weight: Heavier individuals compress comfort layers faster, reducing the comfortable lifespan by 2 to 3 years compared to lighter sleepers."
+  },
+  {
+   "id": "weight:q_d7a6c12af6795ac9a6987cc1:g",
+   "theme": "Body weight",
+   "definition": "How much the sleeper weighs, and why heavier or lighter people need different support. General talk of a mattress spreading body weight does not count.",
+   "question": "Which mattress reviews are the most reliable to read?",
+   "passage": "News 360 Reviews: Combines lab testing with a large volume of verified long-term owner surveys and tester feedback across multiple body types and sleeping positions."
+  },
+  {
+   "id": "weight:q_a9465e12c685d6dcf9e1c4e4:c",
+   "theme": "Body weight",
+   "definition": "How much the sleeper weighs, and why heavier or lighter people need different support. General talk of a mattress spreading body weight does not count.",
+   "question": "How does the Good Housekeeping Institute test mattresses and follow up on them long-term?",
+   "passage": "Body types and sizes."
+  },
+  {
+   "id": "weight:q_09a59bf94e9cfa6cd1a49dd9:g",
+   "theme": "Body weight",
+   "definition": "How much the sleeper weighs, and why heavier or lighter people need different support. General talk of a mattress spreading body weight does not count.",
+   "question": "When does it make sense to buy a cheap mattress?",
+   "passage": "Lightweight sleepers: Lighter individuals or children put far less wear, tear, and weight-induced sagging on budget materials than heavy adults."
+  },
+  {
+   "id": "weight:q_6fffdd3961bfa37a81bd21ba:c",
+   "theme": "Body weight",
+   "definition": "How much the sleeper weighs, and why heavier or lighter people need different support. General talk of a mattress spreading body weight does not count.",
+   "question": "Is the Siena 12-inch Signature hybrid mattress worth buying for the trial and warranty?",
+   "passage": "I would be more hesitant if you're a heavier sleeper or want a mattress specifically designed to last 10–15 years."
+  },
+  {
+   "id": "weight:q_101ddb7109f58c4c5812a4ee:g",
+   "theme": "Body weight",
+   "definition": "How much the sleeper weighs, and why heavier or lighter people need different support. General talk of a mattress spreading body weight does not count.",
+   "question": "What does Consumer Reports actually test mattresses for?",
+   "passage": "Sleeper Support (Spinal Alignment): They use different-sized test dummies to evaluate how well a mattress maintains proper spinal alignment and support for back and side sleepers of petite, average, and large body types."
+  },
+  {
+   "id": "weight:q_440f16ce49e14f03f9cb1de6:c",
+   "theme": "Body weight",
+   "definition": "How much the sleeper weighs, and why heavier or lighter people need different support. General talk of a mattress spreading body weight does not count.",
+   "question": "Should I prioritize pressure relief or spinal support in a mattress for back and hip pain?",
+   "passage": "*Optional: What's your approximate weight range?"
+  }
+ ]
+}
