@@ -19,7 +19,7 @@ python3 analysis/qwen_summary.py
 | `themes.py` | The 23 themes (name, plain definition, phrases), the brand list, brand websites. |
 | `build.py` | Tags every kept answer once per theme, brand, cited site and Reddit thread; saves the passage behind each tag; writes `atlas.json` and `evidence.json`. |
 | `sample.py` | Draws a fixed-seed validation sample for reviewers. |
-| `score.py` | Turns reviewer verdicts in `validation/` into `validation.json`. |
+| `score.py` | Turns reviewer verdicts in `validation/` into `validation.json`. The reviewers for this capture were Claude agents given written instructions and no counts; a person can audit or replace any verdict file. |
 | `qwen_subjects.py`, `qwen_summary.py` | Independent cross-check: a local model names each answer's subjects without the theme list; subjects no theme covers are listed. |
 
 Counting rules: one answer counts once per theme, however often the theme appears. Brand charts use only questions that name no brand. An answer is "off topic" and set aside when its cleaned text has fewer than 5 mattress or sleep words.

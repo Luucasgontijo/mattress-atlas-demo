@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <title>How the pipeline runs · Mattress Atlas</title>
-<link rel="stylesheet" href="style.css?v=2026-12-11c">
+<link rel="stylesheet" href="style.css?v=2026-12-11d">
 <style>
   .wf{max-width:60rem}
   .wf ol.run{list-style:none;margin:0 0 56px;padding:0;counter-reset:s}
@@ -30,8 +30,8 @@
   <ol class="run">
     <li><h2>Get the data</h2><p>Download the dataset from the exercise page and unzip it. The folder holds <code>questions.csv</code>, <code>answers.csv</code>, <code>answer_links.csv</code> and <code>reddit_threads.csv</code>.</p></li>
     <li><h2>Build</h2><pre>python3 analysis/build.py path/to/casper-ai-answers-dataset .</pre><p>Cleans each answer (drops images, citation chips, link addresses and ChatGPT shopping cards), sets aside answers that are not about mattresses or sleep, tags every theme, brand, cited site and Reddit thread, and saves the exact passage behind each tag. Writes <code>atlas.json</code> and <code>evidence.json</code>.</p></li>
-    <li><h2>Check by hand</h2><pre>python3 analysis/sample.py path/to/dataset 7 analysis/validation/round2 analysis/validation/round1/gold_ids.json
-python3 analysis/score.py</pre><p>Draws a fixed random sample of tagged passages (20 per theme), asks, Casper mentions, and 30 whole answers. A reviewer marks each passage yes or no and labels the 30 answers from scratch. <code>score.py</code> turns the verdicts into <code>validation.json</code>. Round 1 was used to fix weak rules; the numbers on the site come from fresh samples drawn after the fixes.</p></li>
+    <li><h2>Check on samples</h2><pre>python3 analysis/sample.py path/to/dataset 7 analysis/validation/round2 analysis/validation/round1/gold_ids.json
+python3 analysis/score.py</pre><p>Draws a fixed random sample of tagged passages (20 per theme), asks, Casper mentions, and 30 whole answers. A separate reviewer (here, Claude agents that never saw the counts) marks each passage yes or no and labels the 30 answers from scratch. A person can audit or redo any verdict. <code>score.py</code> turns the verdicts into <code>validation.json</code>. Round 1 was used to fix weak rules; the numbers on the site come from fresh samples drawn after the fixes.</p></li>
     <li><h2>Cross-check with a local model (optional)</h2><pre>python3 analysis/qwen_subjects.py path/to/dataset analysis/qwen_subjects.jsonl
 python3 analysis/qwen_summary.py</pre><p>Qwen 2.5 7B, running in Ollama on the Mac mini, lists each answer's buying subjects without seeing the theme list. Subjects no theme covers are shown on the dashboard as a check on what the list might miss. It saves after every answer and resumes where it stopped.</p></li>
     <li><h2>Publish</h2><p>Commit the JSON files and push to <code>main</code>. The “Publish Mattress Atlas” action copies the page and data into the site and deploys it to GitHub Pages.</p></li>
@@ -43,7 +43,7 @@ python3 analysis/qwen_summary.py</pre><p>Qwen 2.5 7B, running in Ollama on the M
     <tbody>
       <tr><td>atlas.json</td><td>One row per kept answer: question, engine, themes, brands, cited sites, Reddit threads, whether it asks the shopper back. Plus totals and the worked example.</td></tr>
       <tr><td>evidence.json</td><td>For every answer, the quoted passage behind each theme and brand tag.</td></tr>
-      <tr><td>validation.json</td><td>Hand-check results per theme, for asks and for Casper mentions.</td></tr>
+      <tr><td>validation.json</td><td>Sample-check results per theme, for asks and for Casper mentions.</td></tr>
       <tr><td>analysis/themes.py</td><td>The 23 themes: name, plain definition and the phrases that match them. The brand list.</td></tr>
       <tr><td>capture.json</td><td>The earlier 16-rule capture. Kept because the MacBook publisher writes to it.</td></tr>
     </tbody>

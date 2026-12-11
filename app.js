@@ -1,10 +1,10 @@
 'use strict';
 /* Mattress Atlas dashboard.
    Every number on the page is computed here from atlas.json (one row per kept AI answer),
-   validation.json (hand checks) and, on demand, evidence.json (the quoted passage behind each tag).
+   validation.json (sample checks) and, on demand, evidence.json (the quoted passage behind each tag).
    Nothing is typed in: the HTML only holds fallbacks for readers without JavaScript. */
 (async function () {
-  const VER = '?v=2026-12-11c';
+  const VER = '?v=2026-12-11d';
   const $ = s => document.querySelector(s);
   const $$ = s => [...document.querySelectorAll(s)];
   const fmt = n => Number(n).toLocaleString('en-US');
@@ -93,7 +93,7 @@
   /* ---------- hero ladder ---------- */
   (function ladder() {
     const ranked = themeBrand.filter(x => x.n >= MIN_THEME && x.rank).sort((a, b) => a.rank - b.rank || b.casper / b.n - a.casper / a.n);
-    const top = ranked.slice(0, 5), low = ranked.slice(-5);
+    const top = ranked.slice(0, 5), low = ranked.filter(x => x.rank > 10);   // the themes where Casper falls outside the top ten
     const li = (x, cls) => `<li class="${cls}"><span>${esc(x.name)}</span><b>No.&nbsp;${x.rank}</b></li>`;
     $('#ladder').innerHTML = top.map(x => li(x, 'top')).join('') + '<li class="gap" aria-hidden="true"></li>' + low.map(x => li(x, 'low')).join('');
     $('.ladder-note').textContent = `Rank by number of answers naming the brand, on questions that name no brand (${fmt(unbranded.length)} answers). Themes with at least ${MIN_THEME} such answers. No. 1 is the brand named most.`;
@@ -148,7 +148,7 @@
         <div><b>${pct(raised, notAsked.length)}%</b>of answers to questions that never mention it bring it up anyway</div>
         <div><b>${fmt(askedBack)}</b>answers ask the shopper about it</div>
       </div>
-      <p class="check">${v && v.judged ? `Hand check: <b>${v.yes} of ${v.judged}</b> sampled matches confirmed.` : ''} ${casperLine}</p>
+      <p class="check">${v && v.judged ? `Sample check: <b>${v.yes} of ${v.judged}</b> random matches confirmed by a reviewer.` : ''} ${casperLine}</p>
       <ol class="quotes" id="quoteList"><li class="who">Loading quotes…</li></ol>
       <button type="button" id="moreQuotes" hidden>Show more quotes</button>
       <details><summary>How this theme is matched</summary>
@@ -186,7 +186,7 @@
     const max = top[0][1];
     $('#askChart').innerHTML = top.map(([id, n], i) => `<div class="hbar${i === 0 ? ' lead' : ''}"><span>${esc(TI[id].name)}</span><span class="track"><i style="width:${(100 * n) / max}%"></i></span><b>${fmt(n)}</b></div>`).join('');
     const ac = asking.filter(r => r.e === 'c').length, ag = asking.filter(r => r.e === 'g').length;
-    const ask = VAL && VAL.asks ? ` Hand check: ${VAL.asks.yes} of ${VAL.asks.judged} sampled asks confirmed.` : '';
+    const ask = VAL && VAL.asks ? ` Sample check: ${VAL.asks.yes} of ${VAL.asks.judged} random asks confirmed.` : '';
     $('#askEngines').textContent = `Answers that ask the shopper something, by theme of the question asked. ChatGPT asks in ${pct(ac, cRows.length)}% of its answers (${fmt(ac)}), Google in ${pct(ag, gRows.length)}% (${fmt(ag)}).${ask}`;
     const ex = A.asks.examples;
     $('#askQuotes').innerHTML = top.slice(0, 5).filter(([id]) => ex[id]).map(([id]) => {
@@ -253,10 +253,10 @@
       <p>All themes this answer was tagged with:</p><ul class="tags">${row.t.map(id => `<li class="${id === 'position' ? 'on' : ''}">${esc(TI[id].name)}</li>`).join('')}</ul>
       <p>${row.ask ? 'It ends by asking the shopper a question, so it also counts in the asks chart.' : 'It does not end with a question to the shopper.'}</p>`;
     const pos = rows.filter(r => r.t.includes('position')).length;
-    const firmQ = rows.filter(r => Q[r.q][2].includes('firmness'));
+    const firmQ = rows.filter(r => Q[r.q][2].includes('firmness') && !Q[r.q][2].includes('position'));
     const firmPos = firmQ.filter(r => r.t.includes('position')).length;
     $('#stepCount').innerHTML = `<p class="bignum">${fmt(pos)}</p><p>answers out of ${fmt(rows.length)} bring up sleeping position, counted once per answer. This one is among them.</p>
-      <p>The question asked about firmness only. Of the ${fmt(firmQ.length)} answers to firmness questions, <b>${fmt(firmPos)} (${pct(firmPos, firmQ.length)}%)</b> bring up sleeping position.</p>
+      <p>The question asked about firmness and said nothing about how anyone sleeps. Of the ${fmt(firmQ.length)} answers to firmness questions like that, <b>${fmt(firmPos)} (${pct(firmPos, firmQ.length)}%)</b> bring up sleeping position anyway.</p>
       <button type="button" class="textbtn" id="openPosition">Open Sleeping position in the theme list</button>`;
     $('#openPosition').onclick = () => { current = 'position'; fEngine.value = 'all'; fSource.value = 'all'; renderThemes(); $('#themes').scrollIntoView(); };
   }
@@ -268,12 +268,12 @@
   $('#pipeline').innerHTML = [
     ['Load the four files', `${fmt(m.questions)} questions, ${fmt(m.answer_records)} answer records, ${fmt(m.links)} cited links, ${fmt(m.threads)} Reddit threads, all from the exercise CSVs.`],
     ['Keep real answers', `${fmt(m.status['no answer'])} records have no answer. ${fmt(m.status['off topic'])} answers barely mention mattresses or sleep (fewer than ${m.min_context_words} such words) and are set aside. ${fmt(m.status.kept)} are kept.`],
-    ['Find the themes', `The answers' own headings and bold labels (${fmt(m.labels)} distinct) were read and grouped by hand into ${T.length} themes, each written as a list of phrases.`],
+    ['Find the themes', `The answers' own headings and bold labels (${fmt(m.labels)} distinct) were read and grouped into ${T.length} themes, each written as a list of phrases.`],
     ['Tag every answer', 'Each kept answer is read in full and tagged once per theme it mentions, with the exact passage saved as evidence. Brands, cited sites and Reddit threads are tagged the same way.'],
-    ['Check by hand', 'Random samples of tagged passages were judged by a reviewer, weak rules were fixed, and fresh samples were judged again. A separate set of 30 answers was labelled from scratch to measure what the rules miss.'],
+    ['Check on samples', 'Random tagged passages were judged yes or no by separate AI reviewers (Claude agents) that never saw the counts. Weak rules were fixed, then fresh samples were judged. 30 more answers were labelled from scratch to measure what the rules miss. Every verdict is saved for a person to audit.'],
   ].map(([h, p]) => `<li data-rise><b>${h}</b>${p}</li>`).join('');
   if (VAL) {
-    $('#valSummary').innerHTML = `Reviewers confirmed <b>${VAL.passages.yes} of ${VAL.passages.judged}</b> randomly sampled tagged passages (${pct(VAL.passages.yes, VAL.passages.judged)}%). On ${VAL.gold.answers} answers labelled from scratch, the rules found <b>${pct(VAL.gold.both, VAL.gold.reviewer_themes)}%</b> of the themes the reviewer marked, and ${pct(VAL.gold.both, VAL.gold.rule_themes)}% of the rules' tags agreed with the reviewer. Brand check: ${VAL.casper.yes} of ${VAL.casper.judged} Casper mentions confirmed.`;
+    $('#valSummary').innerHTML = `Separate AI reviewers, reading each passage blind to the counts, confirmed <b>${VAL.passages.yes} of ${VAL.passages.judged}</b> randomly sampled tagged passages (${pct(VAL.passages.yes, VAL.passages.judged)}%). On ${VAL.gold.answers} answers labelled from scratch, the rules found <b>${pct(VAL.gold.both, VAL.gold.reviewer_themes)}%</b> of the themes the reviewer marked, and ${pct(VAL.gold.both, VAL.gold.rule_themes)}% of the rules' tags agreed with the reviewer. Brand check: ${VAL.casper.yes} of ${VAL.casper.judged} Casper mentions confirmed.`;
     const vt = [...VAL.themes].sort((a, b) => (TI[b.id].answers - TI[a.id].answers));
     $('#valTable').innerHTML = '<thead><tr><th>Theme</th><th>Confirmed</th><th>Missed in 30 answers</th></tr></thead><tbody>' +
       vt.map(v => `<tr><td>${esc(TI[v.id].name)}</td><td>${v.yes}/${v.judged}<span class="meterc"><i style="width:${(100 * v.yes) / Math.max(1, v.judged)}%"></i></span></td><td>${v.gold_tp + v.gold_fn ? `${v.gold_fn} of ${v.gold_tp + v.gold_fn}` : '–'}</td></tr>`).join('') + '</tbody>';
@@ -286,7 +286,8 @@
   $('#limits').innerHTML = [
     'One capture: 8–9 November 2026, US, logged out. AI answers change from day to day.',
     `${pct(Q && Object.values(Q).filter(q => !q[1]).length, m.questions)}% of the questions were written by a model that had read AI answers, not asked by people. Use the “Asked by a real person” filter to check any finding; the Casper gap holds there.`,
-    'Phrase rules miss paraphrases. On the hand-labelled set they found about 85% of themes; Spinal alignment and Delivery miss the most.',
+    'Phrase rules miss paraphrases. On 30 answers labelled from scratch they found about 85% of themes; Spinal alignment and Delivery miss the most.',
+    'The sample checks were made by AI reviewers, not people. Their verdicts are published in analysis/validation/ so a person can audit them.',
     'A brand counts when it is named anywhere in the answer, including product cards, not only when it is recommended.',
     'Counts show what AI says, not what buyers want, what they buy, or how often a question is searched.',
   ].map(s => `<li>${esc(s)}</li>`).join('');

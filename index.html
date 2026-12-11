@@ -6,8 +6,8 @@
 <meta name="robots" content="noindex">
 <title>Mattress Atlas · What AI tells mattress buyers</title>
 <script>if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('js-rise');setTimeout(function(){if(!window.atlasRise)document.documentElement.classList.remove('js-rise')},2500)}</script>
-<link rel="stylesheet" href="style.css?v=2026-12-11c">
-<script defer src="app.js?v=2026-12-11c"></script>
+<link rel="stylesheet" href="style.css?v=2026-12-11d">
+<script defer src="app.js?v=2026-12-11d"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -38,7 +38,7 @@
   </figure>
   <dl class="tiles" data-rise style="--d:4">
     <div><dt>Answers read in full</dt><dd data-v="kept">2,806</dd></div>
-    <div><dt>Themes found, checked by hand</dt><dd data-v="themeCount">23</dd></div>
+    <div><dt>Themes found, each spot-checked</dt><dd data-v="themeCount">23</dd></div>
     <div><dt>Unbranded answers naming Casper</dt><dd data-v="casperShare">6%</dd></div>
     <div><dt>Google answers citing Reddit</dt><dd data-v="googleReddit">25%</dd></div>
   </dl>
@@ -153,7 +153,7 @@
   <ol class="pipeline" id="pipeline"></ol>
   <div class="method-grid">
     <div>
-      <h3 data-rise>Checked by hand</h3>
+      <h3 data-rise>Checked on samples</h3>
       <p class="note" id="valSummary"></p>
       <table class="table val" id="valTable"></table>
     </div>
@@ -165,7 +165,7 @@
     </div>
   </div>
   <details><summary>Downloads and code</summary>
-    <p><a href="atlas.json" download>atlas.json</a>: every kept answer with its themes, brands, cited sites and Reddit threads. <a href="evidence.json" download>evidence.json</a>: the quoted passage behind every tag. <a href="validation.json" download>validation.json</a>: the hand-check results. Code: <a href="https://github.com/Luucasgontijo/mattress-atlas-demo/tree/main/analysis">analysis/</a> on GitHub. Source data: <a href="https://ai-exercise.goralewicz.app/">the exercise page</a>.</p>
+    <p><a href="atlas.json" download>atlas.json</a>: every kept answer with its themes, brands, cited sites and Reddit threads. <a href="evidence.json" download>evidence.json</a>: the quoted passage behind every tag. <a href="validation.json" download>validation.json</a>: the sample-check results (verdicts in analysis/validation/). Code: <a href="https://github.com/Luucasgontijo/mattress-atlas-demo/tree/main/analysis">analysis/</a> on GitHub. Source data: <a href="https://ai-exercise.goralewicz.app/">the exercise page</a>.</p>
     <p><a href="workflow.html">How the pipeline runs</a> · <a href="capture.json" download>capture.json</a> (the earlier 16-rule capture, kept for the publisher)</p>
   </details>
 </section>
