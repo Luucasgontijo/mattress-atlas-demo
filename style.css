@@ -27,7 +27,9 @@ code{font:13px/1.5 var(--mono);overflow-wrap:anywhere}
 .num{font-variant-numeric:tabular-nums}
 
 /* Header */
-header{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px var(--m);background:var(--ink);color:var(--paper);border-top:2px solid var(--citron);border-bottom:1px solid var(--line-dark)}
+header{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px var(--m);background:var(--ink);color:var(--paper);border-top:2px solid transparent;border-bottom:1px solid var(--line-dark)}
+/* Scroll progress: fills as you scroll down, empties as you scroll back (scroll.js sets --scroll). */
+header::before{content:"";position:absolute;top:-2px;left:0;right:0;height:2px;background:var(--citron);transform:scaleX(var(--scroll,0));transform-origin:0 50%;pointer-events:none}
 header a{text-decoration:none}
 header nav{display:flex;gap:clamp(12px,2vw,26px);font:var(--s1)/1.5 var(--mono);text-transform:uppercase;letter-spacing:.06em}
 header nav a{padding-block:4px;border-bottom:1.5px solid transparent;transition:border-color .2s,color .2s}
