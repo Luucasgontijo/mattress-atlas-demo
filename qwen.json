@@ -1,0 +1,168 @@
+{
+ "answers": 2806,
+ "mentions": 16099,
+ "covered": 12249,
+ "uncovered": [
+  [
+   "comfort",
+   108
+  ],
+  [
+   "thickness",
+   63
+  ],
+  [
+   "airflow",
+   56
+  ],
+  [
+   "sleep quality",
+   39
+  ],
+  [
+   "density",
+   28
+  ],
+  [
+   "type",
+   27
+  ],
+  [
+   "tossing and turning",
+   21
+  ],
+  [
+   "brand",
+   20
+  ],
+  [
+   "moisture management",
+   15
+  ],
+  [
+   "comfort level",
+   14
+  ],
+  [
+   "customization",
+   13
+  ],
+  [
+   "quality",
+   13
+  ],
+  [
+   "cushioning",
+   13
+  ],
+  [
+   "signs",
+   13
+  ],
+  [
+   "law tag",
+   12
+  ],
+  [
+   "height",
+   12
+  ],
+  [
+   "sheets",
+   12
+  ],
+  [
+   "ventilation",
+   12
+  ],
+  [
+   "mattress",
+   11
+  ],
+  [
+   "noise",
+   11
+  ],
+  [
+   "personal space",
+   11
+  ],
+  [
+   "manufacturer",
+   10
+  ],
+  [
+   "compatibility",
+   10
+  ],
+  [
+   "mattress compatibility",
+   10
+  ],
+  [
+   "accessories",
+   10
+  ],
+  [
+   "adhesives",
+   10
+  ],
+  [
+   "cyber monday",
+   10
+  ],
+  [
+   "length",
+   9
+  ],
+  [
+   "width",
+   9
+  ],
+  [
+   "sleeping space",
+   9
+  ],
+  [
+   "compression",
+   9
+  ],
+  [
+   "sinkage",
+   9
+  ],
+  [
+   "condition requirements",
+   9
+  ],
+  [
+   "customer service",
+   8
+  ],
+  [
+   "craftsmanship",
+   8
+  ],
+  [
+   "model number",
+   8
+  ],
+  [
+   "resilience",
+   8
+  ],
+  [
+   "ease of movement",
+   8
+  ],
+  [
+   "wool",
+   8
+  ],
+  [
+   "mattress thickness",
+   8
+  ]
+ ],
+ "summary": "Qwen 2.5 7B, run locally, named the buying subjects of 2,806 answers without seeing the theme list. 76% of the 16,099 subjects it named fall under one of the 23 themes. The most frequent subjects outside the list, with the number of answers:"
+}
