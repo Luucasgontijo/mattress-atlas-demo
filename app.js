@@ -4,7 +4,7 @@
    validation.json (sample checks) and, on demand, evidence.json (the quoted passage behind each tag).
    Nothing is typed in: the HTML only holds fallbacks for readers without JavaScript. */
 (async function () {
-  const VER = '?v=2026-12-11d';
+  const VER = '?v=2026-12-11e';
   const $ = s => document.querySelector(s);
   const $$ = s => [...document.querySelectorAll(s)];
   const fmt = n => Number(n).toLocaleString('en-US');
@@ -295,7 +295,10 @@
   /* ---------- reveal and nav ---------- */
   window.atlasRise = true;
   const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } }), { rootMargin: '0px 0px -8% 0px' }) : null;
-  for (const el of $$('[data-rise]')) io ? io.observe(el) : el.classList.add('in');
+  // Anything already on screen shows at once, so the first screen never waits on the observer.
+  for (const el of $$('[data-rise]')) (!io || el.getBoundingClientRect().top < innerHeight) ? el.classList.add('in') : io.observe(el);
+  // Safety net: if the observer never fires (some embedded or background views), show everything.
+  setTimeout(() => { if ($$('[data-rise].in').length < 3) document.documentElement.classList.toggle('js-rise', false); }, 3000);
   const links = $$('header nav a[href^="#"]');
   const nav = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(en => {
     if (en.isIntersecting) links.forEach(a => a.setAttribute('aria-current', a.getAttribute('href') === '#' + en.target.id));
