@@ -4,7 +4,7 @@
    validation.json (sample checks) and, on demand, evidence.json (the quoted passage behind each tag).
    Nothing is typed in: the HTML only holds fallbacks for readers without JavaScript. */
 (async function () {
-  const VER = '?v=2026-12-11g';
+  const VER = '?v=2026-12-11h';
   const $ = s => document.querySelector(s);
   const $$ = s => [...document.querySelectorAll(s)];
   const fmt = n => Number(n).toLocaleString('en-US');

@@ -68,7 +68,10 @@ main>section{padding:var(--gap) var(--m)}
 .jumps a:not(.cta):hover{color:var(--citron)}
 .cta,button{font:500 var(--s2)/1.2 var(--body);cursor:pointer}
 .cta{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;background:var(--citron);color:var(--ink);text-decoration:none;border:0;transition:transform .16s var(--ease),background-color .2s}
-.cta:hover{background:var(--paper)}.cta:active{transform:translateY(2px)}
+/* Button hovers set both colours, so no section-wide link rule can hide the text. */
+.cta:hover,.cta:focus-visible,.dark a.cta:hover,.dark a.cta:focus-visible{background:var(--paper);color:var(--ink)}
+.paper .cta:hover,.paper .cta:focus-visible{background:var(--ink);color:var(--citron)}
+.cta:active{transform:translateY(2px)}
 
 .ladder{margin:0;border-left:1px solid var(--line-dark);padding-left:clamp(20px,3vw,44px)}
 .ladder ol{list-style:none;margin:8px 0 12px;padding:0}
@@ -117,6 +120,7 @@ select{display:block;font:16px var(--body);padding:9px 12px;margin-top:4px;backg
 mark{background:var(--citron);color:var(--ink);padding:0 2px}
 .dark mark{background:transparent;color:var(--citron);text-decoration:underline 2px;text-underline-offset:4px;padding:0}
 .textbtn,#moreQuotes{display:inline-flex;align-items:center;gap:10px;margin-top:14px;padding:10px 16px;background:transparent;color:inherit;border:1px solid currentColor;font-size:16px}
+.textbtn:hover,#moreQuotes:hover,.textbtn:focus-visible,#moreQuotes:focus-visible{background:var(--paper-ink);color:var(--paper);border-color:var(--paper-ink)}
 details{border-top:1px solid var(--line);padding:14px 0;margin-top:10px}
 .dark details{border-color:var(--line-dark)}
 summary{cursor:pointer;font-weight:600;font-size:16px}
