@@ -26,7 +26,10 @@ function chart(){
     b.title=n+' of '+d+' eligible answers';
     b.onclick=()=>{chosen=name;story=false;reset();el('evidence').scrollIntoView();};el('chart').append(b);
   });
-  el('more').textContent=expanded?'Show fewer themes':'Show all '+ranked.length+' themes';
+  const toggle=el('more');
+  toggle.title=expanded?'Show fewer themes':'Show all '+ranked.length+' themes';
+  toggle.setAttribute('aria-label',toggle.title);
+  toggle.setAttribute('aria-expanded',String(expanded));
 }
 function topValues(rows,index){
   const map=new Map();
@@ -61,7 +64,7 @@ function evidence(){
   }).join('')||'<p>No rows in this selection.</p>';
   el('next').hidden=rows.length<=limit;
 }
-function reset(){limit=5;el('kind').value='introduced';chart();evidence();}
+function reset(){limit=5;el('kind').value='introduced';syncMenus();chart();evidence();}
 async function load(){
   const response=await fetch('capture.json');if(!response.ok)throw Error(response.status);
   D=await response.json();Q=D.questions;A=D.answers.filter(r=>r[2]==='kept');
@@ -123,3 +126,80 @@ function attachPointerGrid(canvas) {
   schedule();
 }
 document.querySelectorAll('.pointer-grid').forEach(attachPointerGrid);
+
+const menuViews = [];
+function syncMenus() {
+  for (const update of menuViews) update();
+}
+function installMenu(select) {
+  const oldLabel = select.parentElement;
+  const field = document.createElement('div');
+  field.className = 'menu-field';
+  const label = document.createElement('span');
+  label.textContent = oldLabel.firstChild.textContent.trim();
+  label.id = select.id + '-label';
+  const trigger = document.createElement('button');
+  trigger.className = 'menu-trigger';
+  trigger.type = 'button';
+  const value = document.createElement('span');
+  value.id = select.id + '-value';
+  const icon = document.createElement('span');
+  icon.className = 'chevron';
+  icon.setAttribute('aria-hidden','true');
+  trigger.append(value,icon);
+  trigger.setAttribute('aria-haspopup','listbox');
+  trigger.setAttribute('aria-labelledby',label.id+' '+value.id);
+  const menu = document.createElement('div');
+  menu.className = 'menu-options';
+  menu.id = select.id + '-options';
+  menu.setAttribute('role','listbox');
+  menu.setAttribute('aria-labelledby',label.id);
+  trigger.setAttribute('aria-controls',menu.id);
+  function close() {
+    menu.hidden = true;
+    trigger.setAttribute('aria-expanded','false');
+  }
+  function open() {
+    menu.hidden = false;
+    trigger.setAttribute('aria-expanded','true');
+    menu.children[select.selectedIndex].focus({preventScroll:true});
+  }
+  for (const option of select.options) {
+    const item = document.createElement('button');
+    item.type = 'button';
+    item.tabIndex = -1;
+    item.setAttribute('role','option');
+    item.textContent = option.text;
+    item.onclick = () => {
+      select.value = option.value;
+      close();
+      select.dispatchEvent(new Event('change',{bubbles:true}));
+      syncMenus();
+      trigger.focus({preventScroll:true});
+    };
+    menu.append(item);
+  }
+  trigger.onclick = () => menu.hidden ? open() : close();
+  trigger.onkeydown = event => {
+    if (['ArrowDown','ArrowUp'].includes(event.key)) {event.preventDefault();open();}
+  };
+  menu.onkeydown = event => {
+    const options = Array.from(menu.children);
+    const index = options.indexOf(document.activeElement);
+    const target = {ArrowDown:(index+1)%options.length,ArrowUp:(index+options.length-1)%options.length,Home:0,End:options.length-1}[event.key];
+    if (target !== undefined) {event.preventDefault();options[target].focus();}
+    if (event.key==='Escape') {event.preventDefault();close();trigger.focus();}
+  };
+  field.onfocusout = event => {if(!field.contains(event.relatedTarget))close();};
+  document.addEventListener('pointerdown', event=>{if(!field.contains(event.target))close();});
+  close();
+  oldLabel.replaceWith(field);
+  select.hidden = true;
+  field.append(label,select,trigger,menu);
+  menuViews.push(()=>{
+    value.textContent=select.selectedOptions[0].text;
+    Array.from(menu.children).forEach((item,i)=>item.setAttribute('aria-selected',String(i===select.selectedIndex)));
+  });
+}
+document.querySelectorAll('label > select').forEach(installMenu);
+syncMenus();
