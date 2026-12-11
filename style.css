@@ -18,15 +18,15 @@ footer:before{content:"";position:absolute;inset:0;z-index:-1;background-image:r
 @media(max-width:700px){.hero{padding-block:56px}header{flex-wrap:wrap;gap:12px}header nav{gap:14px}.flow{flex-direction:column}}
 
 .hero{grid-template-columns:1.08fr 1fr;column-gap:6%;row-gap:20px;padding-block:clamp(32px,6vw,88px)}
-.finding h1{font-size:clamp(38px,4.5vw,74px);margin:16px 0;max-width:15ch}
+.finding h1{font-size:clamp(42px,5.25vw,88px);margin:16px 0;max-width:15ch}
 .finding h1 em{display:block;font-size:1.26em}
 .finding .dek{max-width:39ch;margin:12px 0 0}
-.hotel h2{font-size:clamp(25px,2.6vw,42px);margin:12px 0 20px;letter-spacing:-.035em}
+.hotel h2{font-size:clamp(28px,3.1vw,48px);margin:12px 0 20px;letter-spacing:-.035em}
 .hotel .attribution{font:14px Space,monospace;color:var(--paper);margin:0}
 .hotel blockquote{margin:8px 0 12px;padding:0 0 0 16px;font-size:clamp(16px,1.5vw,21px)}
 .hotel mark{color:var(--citron);background:transparent;text-decoration:underline;text-underline-offset:3px}
 .hotel a{font-size:16px}.hero-action .cta{margin:0}
-@media(max-width:700px){.hero{grid-template-columns:1fr;gap:16px;padding-block:24px}.hero .eyebrow{margin:0}.finding h1{font-size:38px;max-width:19ch;margin:8px 0}.finding .dek{font-size:17px}.hero aside.hotel{border-top:1px solid #f4efe833;padding-top:12px}.hotel h2{margin:6px 0 10px}}
+@media(max-width:700px){.hero{grid-template-columns:1fr;gap:16px;padding-block:24px}.hero .eyebrow{margin:0}.finding h1{font-size:clamp(38px,8.5vw,56px);max-width:19ch;margin:8px 0}.finding .dek{font-size:17px}.hero aside.hotel{border-top:1px solid #f4efe833;padding-top:12px}.hotel h2{margin:6px 0 10px}}
 
 .chevron{display:inline-block;width:9px;height:9px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg);flex:none}
 [aria-expanded=true]>.chevron{transform:translateY(2px) rotate(225deg)}
@@ -41,3 +41,14 @@ footer:before{content:"";position:absolute;inset:0;z-index:-1;background-image:r
 .menu-options button[aria-selected=true]{background:var(--citron)}
 .menu-options button:hover,.menu-options button:focus-visible{outline:1px solid var(--ink);outline-offset:-2px}
 @media(max-width:700px){.controls .menu-field:first-child .menu-options{left:0;right:auto}}
+
+#explore h2,#evidence h2,#method h2{font-size:clamp(40px,5.7vw,80px);line-height:1.02;text-wrap:balance}
+.section-rise{animation:section-rise 850ms cubic-bezier(.2,.7,.2,1) both}
+@keyframes section-rise{
+  from{opacity:.68;transform:translateY(22px)}
+  to{opacity:1;transform:translateY(0)}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .section-rise{animation:none}
+}

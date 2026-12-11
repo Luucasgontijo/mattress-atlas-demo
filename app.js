@@ -211,3 +211,20 @@ function installMenu(select) {
 }
 document.querySelectorAll('label > select').forEach(installMenu);
 syncMenus();
+
+function revealSectionText(){
+  if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  const headings=document.querySelectorAll(
+    '.hero h1,.hero .dek,.hotel h2,.hotel blockquote,'+
+    '#explore h2,#explore > p,#evidence h2,#method h2'
+  );
+  const observer=new IntersectionObserver(entries=>{
+    for(const entry of entries){
+      if(!entry.isIntersecting)continue;
+      entry.target.classList.add('section-rise');
+      observer.unobserve(entry.target);
+    }
+  },{threshold:.15});
+  headings.forEach(heading=>observer.observe(heading));
+}
+revealSectionText();
