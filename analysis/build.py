@@ -11,7 +11,7 @@ from datetime import datetime, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from textkit import load, clean, strip_cards, images, labels, passages, compile_any, strip_md
-from themes import THEMES, BRANDS, RETAILERS, CONTEXT, BRAND_SITES, CASE_SENSITIVE
+from themes import THEMES, BRANDS, RETAILERS, CONTEXT, BRAND_SITES, CASE_SENSITIVE, SUBJECT_ALIASES
 
 ENGINES = {"ChatGPT": "c", "Google AI Overview": "g"}
 CONTEXT_RX = re.compile(r"\b(?:" + CONTEXT + r")\b", re.I)
@@ -192,7 +192,7 @@ def main(folder, out_dir):
         labs = [(lab, len(keys)) for lab, keys in label_answers.items() if THEME_RX[tid].search(lab) and len(keys) >= 5]
         labs.sort(key=lambda x: -x[1])
         theme_out.append({
-            "id": tid, "name": t["name"], "plain": t["plain"], "patterns": t["patterns"],
+            "id": tid, "name": t["name"], "plain": t["plain"], "patterns": t["patterns"], "aliases": SUBJECT_ALIASES[tid],
             "answers": len(have), "share": share(len(have), len(kept)),
             "featured": sum(1 for r in kept if tid in r["f"]),
             "c": [len([r for r in by_e["c"] if tid in r["t"]]), len(by_e["c"])],

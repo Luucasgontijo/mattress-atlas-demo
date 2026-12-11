@@ -4,7 +4,7 @@
    validation.json (sample checks) and, on demand, evidence.json (the quoted passage behind each tag).
    Nothing is typed in: the HTML only holds fallbacks for readers without JavaScript. */
 (async function () {
-  const VER = '?v=2026-12-11e';
+  const VER = '?v=2026-12-11g';
   const $ = s => document.querySelector(s);
   const $$ = s => [...document.querySelectorAll(s)];
   const fmt = n => Number(n).toLocaleString('en-US');
@@ -45,20 +45,11 @@
     for (const r of sub) for (const b of r.b) c[b] = (c[b] || 0) + 1;
     return c;
   }
-  function rankOf(c, name) {
-    const n = c[name] || 0;
-    if (!n) return null;
-    return 1 + Object.values(c).filter(v => v > n).length;   // ties share a rank
-  }
-  function leader(c) {
-    let best = null;
-    for (const [k, v] of Object.entries(c)) if (!best || v > best[1]) best = [k, v];
-    return best || ['none', 0];
-  }
+  const ranked = c => Object.entries(c).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
   const themeBrand = T.map(t => {
     const sub = unbranded.filter(r => r.t.includes(t.id));
-    const c = brandCounts(sub);
-    return { id: t.id, name: t.name, n: sub.length, casper: c.Casper || 0, rank: rankOf(c, 'Casper'), lead: leader(c) };
+    const top = ranked(brandCounts(sub));
+    return { id: t.id, name: t.name, n: sub.length, top, lead: top[0] || ['none', 0], second: top[1] || ['none', 0] };
   });
   const TB = Object.fromEntries(themeBrand.map(x => [x.id, x]));
   const allBrands = brandCounts(unbranded);
@@ -68,35 +59,41 @@
   const gRed = gRows.filter(r => r.sites.includes('reddit.com')).length;
   const cRed = cRows.filter(r => r.sites.includes('reddit.com')).length;
   const threadsText = A.threads.filter(t => t.brands);
-  const casperSite = A.own_sites.find(o => o.brand === 'Casper');
   const asking = rows.filter(r => r.ask);
+  // how often each theme is raised when the question never mentioned it
+  const unprompted = T.map(t => {
+    const hit = rows.filter(r => r.t.includes(t.id));
+    return { id: t.id, name: t.name, n: hit.length, asked: t.asked_q, u: hit.filter(r => !Q[r.q][2].includes(t.id)).length };
+  });
+  const UP = Object.fromEntries(unprompted.map(x => [x.id, x]));
+  const brandList = ranked(allBrands);
+  const siteCited = A.own_sites.reduce((n, o) => n + o.cited, 0), siteNamed = A.own_sites.reduce((n, o) => n + o.named, 0);
+  const subCount = ranked(threadsText.reduce((c, t) => (c[t.sub] = (c[t.sub] || 0) + 1, c), {}));
+  const threadBrandCount = ranked(threadsText.reduce((c, t) => { for (const b of t.brands) c[b] = (c[b] || 0) + 1; return c; }, {}));
   const values = {
     kept: fmt(rows.length),
     themeCount: T.length,
     unbranded: fmt(unbranded.length),
-    casperAnswers: fmt(allBrands.Casper || 0),
-    casperShare: pct(allBrands.Casper || 0, unbranded.length) + '%',
-    casperOverall: 'No.\u00a0' + rankOf(allBrands, 'Casper'),
-    deliveryRank: 'No.\u00a0' + TB.delivery.rank,
-    positionRank: 'No.\u00a0' + TB.position.rank,
-    askCount: fmt(asking.length),
+    pressureQ: fmt(UP.pressure.asked), pressureA: fmt(UP.pressure.n),
+    positionQ: fmt(UP.position.asked), positionA: fmt(UP.position.n),
+    askCount: fmt(asking.length), askShare: pct(asking.length, rows.length) + '%',
+    noBrandShare: pct(unbranded.filter(r => !r.b.length).length, unbranded.length) + '%',
+    topBrand: brandList[0][0], topBrandShare: pct(brandList[0][1], unbranded.length) + '%',
+    siteCited: fmt(siteCited), siteNamedShare: pct(siteNamed, siteCited) + '%',
     googleReddit: pct(gRed, gRows.length) + '%', googleRedditN: fmt(gRed), googleN: fmt(gRows.length),
     chatgptReddit: pct(cRed, cRows.length) + '%', chatgptRedditN: fmt(cRed), chatgptN: fmt(cRows.length),
-    threadCasper: threadsText.filter(t => t.brands.includes('Casper')).length,
     threadText: threadsText.length,
-    threadTempur: threadsText.filter(t => t.brands.includes('Tempur-Pedic')).length,
-    casperCited: casperSite ? fmt(casperSite.cited) : '0',
-    casperNamed: casperSite ? fmt(casperSite.named) : '0',
+    threadTopSub: subCount[0][0], threadTopSubN: fmt(subCount[0][1]),
+    threadBrands: threadBrandCount.slice(0, 3).map(([b, n]) => `${b} (${n})`).join(', '),
   };
   for (const el of $$('[data-v]')) if (values[el.dataset.v] !== undefined) el.textContent = values[el.dataset.v];
 
   /* ---------- hero ladder ---------- */
   (function ladder() {
-    const ranked = themeBrand.filter(x => x.n >= MIN_THEME && x.rank).sort((a, b) => a.rank - b.rank || b.casper / b.n - a.casper / a.n);
-    const top = ranked.slice(0, 5), low = ranked.filter(x => x.rank > 10);   // the themes where Casper falls outside the top ten
-    const li = (x, cls) => `<li class="${cls}"><span>${esc(x.name)}</span><b>No.&nbsp;${x.rank}</b></li>`;
-    $('#ladder').innerHTML = top.map(x => li(x, 'top')).join('') + '<li class="gap" aria-hidden="true"></li>' + low.map(x => li(x, 'low')).join('');
-    $('.ladder-note').textContent = `Rank by number of answers naming the brand, on questions that name no brand (${fmt(unbranded.length)} answers). Themes with at least ${MIN_THEME} such answers. No. 1 is the brand named most.`;
+    const MIN = 400;   // big themes only, so a share is not built on a handful of answers
+    const list = unprompted.filter(x => x.n >= MIN).sort((a, b) => b.u / b.n - a.u / a.n).slice(0, 6);
+    $('#ladder').innerHTML = list.map(x => `<li class="top"><span>${esc(x.name)}<small>${fmt(x.n)} answers · ${fmt(x.asked)} questions ask</small></span><b>${pct(x.u, x.n)}%</b></li>`).join('');
+    $('.ladder-note').textContent = `Share of the answers raising each theme where the question never mentioned it. Themes in at least ${MIN} answers.`;
   })();
 
   /* ---------- 01 theme list ---------- */
@@ -135,9 +132,9 @@
     const sc = sub.filter(r => r.e === 'c'), sg = sub.filter(r => r.e === 'g');
     const v = valOf(t.id);
     const tb = TB[t.id];
-    const casperLine = tb.n >= 40
-      ? `On questions naming no brand, Casper is named in ${fmt(tb.casper)} of ${fmt(tb.n)} answers here (${tb.rank ? 'No. ' + tb.rank : 'not ranked'}; ${esc(tb.lead[0])} leads with ${fmt(tb.lead[1])}).`
-      : 'Too few answers to rank brands for this theme.';
+    const brandLine = tb.n >= 40 && tb.top.length
+      ? `Brands named most here, on questions naming no brand (${fmt(tb.n)} answers): ${tb.top.slice(0, 3).map(([b, n]) => `${esc(b)} ${fmt(n)}`).join(', ')}.`
+      : 'Too few answers to compare brands for this theme.';
     $('#themeDetail').innerHTML = `
       <p class="eyebrow">Theme ${rank} of ${T.length}</p>
       <h3>${esc(t.name)}</h3>
@@ -148,7 +145,7 @@
         <div><b>${pct(raised, notAsked.length)}%</b>of answers to questions that never mention it bring it up anyway</div>
         <div><b>${fmt(askedBack)}</b>answers ask the shopper about it</div>
       </div>
-      <p class="check">${v && v.judged ? `Sample check: <b>${v.yes} of ${v.judged}</b> random matches confirmed by a reviewer.` : ''} ${casperLine}</p>
+      <p class="check">${v && v.judged ? `Sample check: <b>${v.yes} of ${v.judged}</b> random matches confirmed by a reviewer.` : ''} ${brandLine}</p>
       <ol class="quotes" id="quoteList"><li class="who">Loading quotes…</li></ol>
       <button type="button" id="moreQuotes" hidden>Show more quotes</button>
       <details><summary>How this theme is matched</summary>
@@ -195,36 +192,34 @@
     }).join('');
   })();
 
-  /* ---------- 03 Casper ---------- */
-  (function casper() {
-    const top = Object.entries(allBrands).sort((a, b) => b[1] - a[1]).slice(0, 12);
+  /* ---------- 03 brands ---------- */
+  (function brands() {
+    const top = brandList.slice(0, 12);
     const max = top[0][1];
     $('#brandChart').innerHTML = top.map(([name, n]) => {
       const cN = unbranded.filter(r => r.e === 'c' && r.b.includes(name)).length;
-      return `<div class="brandrow${name === 'Casper' ? ' casper' : ''}"><span>${esc(name)}</span><span class="track"><i style="width:${(100 * n) / max}%"></i></span><b>${fmt(n)}</b><small>C ${cN} · G ${n - cN}</small></div>`;
+      return `<div class="brandrow"><span>${esc(name)}</span><span class="track"><i style="width:${(100 * n) / max}%"></i></span><b>${fmt(n)}</b><small>C ${cN} · G ${n - cN}</small></div>`;
     }).join('');
-    const list = themeBrand.filter(x => x.n >= MIN_THEME && x.rank).sort((a, b) => a.rank - b.rank || b.casper / b.n - a.casper / a.n);
+    const list = themeBrand.filter(x => x.n >= MIN_THEME && x.lead[1]).sort((a, b) => b.n - a.n);
     const maxShare = Math.max(...list.map(x => x.lead[1] / x.n));
-    $('#rankChart').innerHTML = list.map(x => `<div class="rankrow ${x.rank <= 4 ? 'top' : x.rank >= 10 ? 'low' : ''}">
-        <span class="rk">${x.rank}</span><span>${esc(x.name)}</span>
-        <span class="pair"><span class="track cas"><i style="width:${(100 * x.casper / x.n) / maxShare}%"></i></span><span>Casper ${pct1(x.casper, x.n)}% (${fmt(x.casper)} of ${fmt(x.n)})</span>
-        ${x.lead[0] === 'Casper' ? '' : `<span class="track lead"><i style="width:${(100 * x.lead[1] / x.n) / maxShare}%"></i></span><span>${esc(x.lead[0])} ${pct1(x.lead[1], x.n)}%</span>`}</span></div>`).join('') +
-      `<p class="note">${themeBrand.filter(x => x.n < MIN_THEME).map(x => x.name).join(', ')} have fewer than ${MIN_THEME} unbranded answers and are left out.</p>`;
-    if (casperSite) {
-      $('#casperPages').innerHTML = casperSite.pages.slice(0, 8).map(([title, n]) => `<li><span>${esc(title)}</span><b>${n}</b></li>`).join('');
-    }
+    $('#leaderChart').innerHTML = list.map(x => `<div class="leadrow">
+        <span>${esc(x.name)}<small>${fmt(x.n)} answers</small></span>
+        <span class="pair"><span class="track lead1"><i style="width:${(100 * x.lead[1] / x.n) / maxShare}%"></i></span><span><b>${esc(x.lead[0])}</b> ${pct1(x.lead[1], x.n)}%</span>
+        <span class="track lead2"><i style="width:${(100 * x.second[1] / x.n) / maxShare}%"></i></span><span>${esc(x.second[0])} ${pct1(x.second[1], x.n)}%</span></span></div>`).join('') +
+      `<p class="note">${themeBrand.filter(x => x.n < MIN_THEME).map(x => x.name).join(', ')} have fewer than ${MIN_THEME} answers to questions without a brand and are left out.</p>`;
+    const pages = A.own_sites.flatMap(o => o.pages.map(([title, n]) => [title, n, o.site])).sort((a, b) => b[1] - a[1]).slice(0, 8);
+    $('#sitePages').innerHTML = pages.map(([title, n, site]) => `<li><span>${esc(title)}<small>${esc(site)}</small></span><b>${n}</b></li>`).join('');
     $('#ownTable').innerHTML = '<thead><tr><th>Brand site</th><th>Cited in</th><th>Brand named</th></tr></thead><tbody>' +
-      A.own_sites.map(o => `<tr class="${o.brand === 'Casper' ? 'casper' : ''}"><td>${esc(o.site)}</td><td>${fmt(o.cited)}</td><td>${pct(o.named, o.cited)}%</td></tr>`).join('') + '</tbody>';
+      A.own_sites.map(o => `<tr><td>${esc(o.site)}</td><td>${fmt(o.cited)}</td><td>${pct(o.named, o.cited)}%</td></tr>`).join('') + '</tbody>';
   })();
 
   /* ---------- 04 Reddit ---------- */
   (function reddit() {
     const top = A.threads.filter(t => t.title).slice(0, 12);
     $('#threadList').innerHTML = top.map(t => {
-      const cas = t.brands.includes('Casper');
-      const others = t.brands.filter(b => b !== 'Casper').slice(0, 3);
+      const bs = (t.brands || []).slice(0, 4);
       return `<li><p class="t"><a href="${esc(t.url)}" rel="noopener">${esc(t.title)}</a></p>
-        <p class="m">r/${esc(t.sub)} · cited in ${t.cited} answer${t.cited > 1 ? 's' : ''} · ${fmt(t.comments)} comments · <span class="${cas ? 'yes' : 'no'}">${cas ? 'mentions Casper' : 'no Casper'}</span>${others.length ? ' · ' + others.map(esc).join(', ') : ''}</p></li>`;
+        <p class="m">r/${esc(t.sub)} · cited in ${t.cited} answer${t.cited > 1 ? 's' : ''} · ${fmt(t.comments)} comments · ${bs.length ? 'brands discussed: ' + bs.map(esc).join(', ') : 'no brand named'}</p></li>`;
     }).join('');
   })();
 
@@ -267,25 +262,46 @@
   const m = A.meta;
   $('#pipeline').innerHTML = [
     ['Load the four files', `${fmt(m.questions)} questions, ${fmt(m.answer_records)} answer records, ${fmt(m.links)} cited links, ${fmt(m.threads)} Reddit threads, all from the exercise CSVs.`],
+    ['First pass in n8n', 'On the MacBook, an n8n workflow indexes every answer in PostgreSQL, cuts the text into chunks and sends each chunk to a local model (Qwen 2.5 7B, through LiteLLM), which names the buying subjects in it. A checkpoint is saved after every chunk. It reads every word with a model, so a full run takes many hours. Its findings are compared with the themes below.'],
     ['Keep real answers', `${fmt(m.status['no answer'])} records have no answer. ${fmt(m.status['off topic'])} answers barely mention mattresses or sleep (fewer than ${m.min_context_words} such words) and are set aside. ${fmt(m.status.kept)} are kept.`],
     ['Find the themes', `The answers' own headings and bold labels (${fmt(m.labels)} distinct) were read and grouped into ${T.length} themes, each written as a list of phrases.`],
     ['Tag every answer', 'Each kept answer is read in full and tagged once per theme it mentions, with the exact passage saved as evidence. Brands, cited sites and Reddit threads are tagged the same way.'],
     ['Check on samples', 'Random tagged passages were judged yes or no by separate AI reviewers (Claude agents) that never saw the counts. Weak rules were fixed, then fresh samples were judged. 30 more answers were labelled from scratch to measure what the rules miss. Every verdict is saved for a person to audit.'],
   ].map(([h, p]) => `<li data-rise><b>${h}</b>${p}</li>`).join('');
   if (VAL) {
-    $('#valSummary').innerHTML = `Separate AI reviewers, reading each passage blind to the counts, confirmed <b>${VAL.passages.yes} of ${VAL.passages.judged}</b> randomly sampled tagged passages (${pct(VAL.passages.yes, VAL.passages.judged)}%). On ${VAL.gold.answers} answers labelled from scratch, the rules found <b>${pct(VAL.gold.both, VAL.gold.reviewer_themes)}%</b> of the themes the reviewer marked, and ${pct(VAL.gold.both, VAL.gold.rule_themes)}% of the rules' tags agreed with the reviewer. Brand check: ${VAL.casper.yes} of ${VAL.casper.judged} Casper mentions confirmed.`;
+    $('#valSummary').innerHTML = `Separate AI reviewers, reading each passage blind to the counts, confirmed <b>${VAL.passages.yes} of ${VAL.passages.judged}</b> randomly sampled tagged passages (${pct(VAL.passages.yes, VAL.passages.judged)}%). On ${VAL.gold.answers} answers labelled from scratch, the rules found <b>${pct(VAL.gold.both, VAL.gold.reviewer_themes)}%</b> of the themes the reviewer marked, and ${pct(VAL.gold.both, VAL.gold.rule_themes)}% of the rules' tags agreed with the reviewer. ${VAL.brands ? `Brand check: ${VAL.brands.yes} of ${VAL.brands.judged} sampled brand mentions confirmed, 2 for each of the ${VAL.brands.count} brands named most.` : ''}`;
     const vt = [...VAL.themes].sort((a, b) => (TI[b.id].answers - TI[a.id].answers));
     $('#valTable').innerHTML = '<thead><tr><th>Theme</th><th>Confirmed</th><th>Missed in 30 answers</th></tr></thead><tbody>' +
       vt.map(v => `<tr><td>${esc(TI[v.id].name)}</td><td>${v.yes}/${v.judged}<span class="meterc"><i style="width:${(100 * v.yes) / Math.max(1, v.judged)}%"></i></span></td><td>${v.gold_tp + v.gold_fn ? `${v.gold_fn} of ${v.gold_tp + v.gold_fn}` : '–'}</td></tr>`).join('') + '</tbody>';
   }
+  /* n8n discovery run: capture.json gains Qwen's findings when the MacBook publisher pushes a finished run */
+  function n8nBlock(cap) {
+    const d = cap && cap.analysis_run && cap.discovery && Array.isArray(cap.discovery.findings) ? cap.discovery : null;
+    if (!d) {
+      $('#n8nCheck').innerHTML = '<h4>1 · n8n discovery run (MacBook)</h4><p class="note">Still running. n8n sends each answer chunk to Qwen 2.5 7B through LiteLLM and keeps every buying phrase it names. When the run finishes, its publisher pushes the results to capture.json and this box fills in on its own: how many of Qwen’s phrases fall under the 23 themes, and which ones do not.</p>';
+      return;
+    }
+    const tests = T.flatMap(t => [rx[t.id] && new RegExp(rx[t.id].source, 'i'), t.aliases && new RegExp(t.aliases, 'i')]).filter(Boolean);   // rule or short alias, as in qwen_summary.py
+    const phrases = d.findings.map(f => String(f.quote || '').trim()).filter(Boolean);
+    const miss = {};
+    let covered = 0;
+    for (const ph of phrases) {
+      if (tests.some(r => r.test(ph))) covered++;
+      else { const k = ph.toLowerCase().replace(/\s+/g, ' ').slice(0, 60); miss[k] = (miss[k] || 0) + 1; }
+    }
+    $('#n8nCheck').innerHTML = `<h4>1 · n8n discovery run (MacBook)</h4><p class="note">Qwen 2.5 7B, called by n8n through LiteLLM, read ${fmt(d.chunks)} chunks of ${fmt(d.answers)} answers and named ${fmt(phrases.length)} buying phrases. <b>${pct(covered, phrases.length)}%</b> of them fall under one of the ${T.length} themes. The most frequent phrases outside the list, with how often Qwen named them:</p>
+      <ul class="cross">${ranked(miss).slice(0, 12).map(([k, n]) => `<li><span>${esc(k)}</span><span>${fmt(n)}</span></li>`).join('')}</ul>`;
+  }
+  n8nBlock(null);
+  const loadCapture = () => fetch('capture.json' + VER).then(r => r.json()).then(n8nBlock).catch(() => {});
   if (QW) {
-    $('#crossCheck').innerHTML = `<p class="note">${esc(QW.summary)}</p><ul class="cross">${QW.uncovered.slice(0, 16).map(([s, n]) => `<li><span>${esc(s)}</span><span>${n}</span></li>`).join('')}</ul>`;
+    $('#crossCheck').innerHTML = `<h4>2 · Second local-model pass (Mac mini)</h4><p class="note">${esc(QW.summary)}</p><ul class="cross">${QW.uncovered.slice(0, 16).map(([s, n]) => `<li><span>${esc(s)}</span><span>${n}</span></li>`).join('')}</ul>`;
   } else {
-    $('#crossCheck').innerHTML = '<p class="note">A second, independent pass by a local language model lists each answer’s subjects without seeing the theme list; its result is added here when it finishes.</p>';
+    $('#crossCheck').innerHTML = '<h4>2 · Second local-model pass (Mac mini)</h4><p class="note">The same model, run on the Mac mini, lists each whole answer’s subjects without seeing the theme list. Its result is added here when it finishes.</p>';
   }
   $('#limits').innerHTML = [
     'One capture: 8–9 November 2026, US, logged out. AI answers change from day to day.',
-    `${pct(Q && Object.values(Q).filter(q => !q[1]).length, m.questions)}% of the questions were written by a model that had read AI answers, not asked by people. Use the “Asked by a real person” filter to check any finding; the Casper gap holds there.`,
+    `${pct(Q && Object.values(Q).filter(q => !q[1]).length, m.questions)}% of the questions were written by a model that had read AI answers, not asked by people. Use the “Asked by a real person” filter to check any finding; the main findings hold there.`,
     'Phrase rules miss paraphrases. On 30 answers labelled from scratch they found about 85% of themes; Spinal alignment and Delivery miss the most.',
     'The sample checks were made by AI reviewers, not people. Their verdicts are published in analysis/validation/ so a person can audit them.',
     'A brand counts when it is named anywhere in the answer, including product cards, not only when it is recommended.',
@@ -304,5 +320,6 @@
     if (en.isIntersecting) links.forEach(a => a.setAttribute('aria-current', a.getAttribute('href') === '#' + en.target.id));
   }), { rootMargin: '-45% 0px -50% 0px' }) : null;
   if (nav) for (const s of $$('main>section[id]')) nav.observe(s);
-  if ('requestIdleCallback' in window) requestIdleCallback(() => loadEvidence().catch(() => {}));
+  if ('requestIdleCallback' in window) requestIdleCallback(() => { loadEvidence().catch(() => {}); loadCapture(); });
+  else setTimeout(loadCapture, 1500);
 })();

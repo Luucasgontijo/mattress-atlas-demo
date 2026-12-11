@@ -193,6 +193,18 @@ THEMES = [
 ]
 
 # Brands and products named in answers. Retailers are kept apart from mattress brands.
+# Short words a model uses to name a theme, which the passage rules would only catch inside a sentence.
+# Used to sort model-named subjects (the n8n run and the Mac mini pass) into themes.
+SUBJECT_ALIASES = {
+    "position": r"position", "firmness": r"firm|soft|feel|bounce|responsive", "materials": r"material|foam|latex|coil|hybrid|spring|construction|layer|mattress type",
+    "weight": r"weight|heavy|heavier|body type", "price": r"price|cost|budget|value|afford", "pain": r"pain|ache|health|medical", "pressure": r"pressure", "spine": r"spine|spinal|alignment|support",
+    "heat": r"heat|cool|temperature|hot|breath", "partner": r"partner|couple|motion", "edge": r"edge", "lifespan": r"durab|lifespan|sag|replace|longevity|wear",
+    "trial": r"trial|return|warrant|refund", "safety": r"certif|chemical|toxic|off-?gas|organic|fiberglass|flame", "size": r"size|dimension",
+    "base": r"base|frame|foundation|box spring|slat", "breakin": r"break-?in|adjust", "toppers": r"topper|protector|cleaning|rotat|flip|care|maintenance",
+    "trust": r"review|rating|test|trust|conflicts? of interest|financial|independen|disclos|editorial|bias|affiliate|sponsor|survey|feedback|satisfaction|ranking", "buying": r"store|online|shop|sale|deal|discount|buy|retail|purchas", "delivery": r"deliver|unbox|setup|set-up|shipping|expan",
+    "age": r"\bage\b|senior|elder|older", "allergy": r"allerg|dust|mold|hygien|bed ?bug",
+}
+
 BRANDS = [
     ("Casper", r"casper"), ("Saatva", r"saatva"), ("Helix", r"helix"), ("Tempur-Pedic", r"tempur[- ]?pedic|tempurpedic|tempur"),
     ("Purple", r"Purple(?! (?:Heart|color|colour|hue|light|flowers?))"),

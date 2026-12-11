@@ -6,22 +6,12 @@ Each subject Qwen named is checked against the 23 theme rules. Subjects no theme
 are counted (once per answer) and listed, so a reader can see what the list might miss."""
 import json, os, re, sys, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from themes import THEMES
+from themes import THEMES, SUBJECT_ALIASES
 from textkit import compile_any
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 RX = {t["id"]: compile_any(tuple(t["patterns"])) for t in THEMES}
-# Short words Qwen uses for a theme that the passage rules would only catch in a sentence.
-ALIASES = {
-    "position": r"position", "firmness": r"firm|soft|feel|bounce|responsive", "materials": r"material|foam|latex|coil|hybrid|spring|construction|layer|mattress type",
-    "weight": r"weight|heavy|heavier|body type", "price": r"price|cost|budget|value|afford", "pain": r"pain|ache|health|medical", "pressure": r"pressure", "spine": r"spine|spinal|alignment|support",
-    "heat": r"heat|cool|temperature|hot|breath", "partner": r"partner|couple|motion", "edge": r"edge", "lifespan": r"durab|lifespan|sag|replace|longevity|wear",
-    "trial": r"trial|return|warrant|refund", "safety": r"certif|chemical|toxic|off-?gas|organic|fiberglass|flame", "size": r"size|dimension",
-    "base": r"base|frame|foundation|box spring|slat", "breakin": r"break-?in|adjust", "toppers": r"topper|protector|cleaning|rotat|flip|care|maintenance",
-    "trust": r"review|rating|test|trust|conflicts? of interest|financial|independen|disclos|editorial|bias|affiliate|sponsor|survey|feedback|satisfaction|ranking", "buying": r"store|online|shop|sale|deal|discount|buy|retail|purchas", "delivery": r"deliver|unbox|setup|set-up|shipping|expan",
-    "age": r"age|senior|elder|older", "allergy": r"allerg|dust|mold|hygien|bed ?bug",
-}
-ARX = {k: re.compile(v, re.I) for k, v in ALIASES.items()}
+ARX = {k: re.compile(v, re.I) for k, v in SUBJECT_ALIASES.items()}
 
 def theme_of(subject):
     for t in THEMES:

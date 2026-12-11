@@ -440,9 +440,10 @@
   "judged": 40,
   "yes": 36
  },
- "casper": {
-  "judged": 20,
-  "yes": 20
+ "brands": {
+  "judged": 40,
+  "yes": 38,
+  "count": 20
  },
  "tuning": {
   "round1_passages": 460,

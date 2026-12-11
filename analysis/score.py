@@ -62,7 +62,8 @@ out = {
     "gold": {"answers": len(gold), "reviewer_themes": T + N, "rule_themes": T + F, "both": T,
              "precision": round(T / (T + F), 3), "recall": round(T / (T + N), 3)},
     "asks": block("round3/precision_b", "asks"),
-    "casper": block("round2/precision_part3", "casper"),
+    "brands": {**block("round4/brands", "passages"),
+               "count": len({p["brand"] for p in j("round4/brands.json")["passages"]})},
     "tuning": {"round1_passages": 460, "round1_gold_answers": 30},
 }
 json.dump(out, open(os.path.join(ROOT, "validation.json"), "w"), indent=1, ensure_ascii=False)
