@@ -3,7 +3,7 @@ const el = id => document.getElementById(id);
 const esc = value => String(value).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
 const pct = (n,d) => d ? Math.round(100*n/d)+'%' : '—';
 const number = n => n.toLocaleString('en-US');
-let D,Q,A,hero,chosen='Sleeping position',story=true,expanded=false,limit=5;
+let D,Q,A,hero,chosen='Sleeping position',story=true,expanded=true,limit=5;
 const engineName='Google AI Overview';
 function inOrigin(q){
   const v=el('origin').value;
@@ -68,8 +68,8 @@ async function load(){
   hero=A.filter(r=>Q[r[0]][1]&&Q[r[0]][2].includes('Firmness'));
   const eligible=hero.filter(r=>!Q[r[0]][2].includes('Sleeping position'));
   const n=eligible.filter(r=>r[3]['Sleeping position']).length;
-  el('heroRate').textContent=pct(n,eligible.length);el('heroBar').style.width=pct(n,eligible.length);
-  el('heroBase').textContent=n+' of '+eligible.length+' answers to human-sourced firmness questions brought up sleeping position when the buyer hadn’t mentioned it.';
+  el('heroCount').textContent=n+' of '+eligible.length;
+  el('allThemes').onclick=()=>{expanded=true;chart();};
   el('origin').onchange=el('engine').onchange=()=>{story=false;reset();};
   el('trace').onclick=()=>{chosen='Sleeping position';story=true;reset();};
   el('more').onclick=()=>{expanded=!expanded;chart();};
@@ -84,7 +84,7 @@ async function load(){
     el('notes').insertAdjacentHTML('beforeend','<p><b>Spot check.</b> On '+audit.test.length+' investigator-labeled passages about sleep from firmness answers, agreement with the labels was '+Object.entries(audit.models).map(([k,v])=>esc(k)+' '+v.labels.filter((p,i)=>p===audit.test[i].gold).length+'/'+audit.test.length).join(', ')+'. The published rules were corrected on this set after four missed plurals. Their updated score is a regression check. This small single-theme check does not estimate corpus-wide accuracy. <a href="evaluation.json">Inspect passages and labels</a>.</p>');
   }
 }
-load().catch(e=>{if(!D)el('heroBase').textContent='The capture could not load. Refresh to retry.';console.error(e);});
+load().catch(e=>{if(!D)el('chart').textContent='The capture could not load. Refresh to retry.';console.error(e);});
 
 function attachPointerGrid(canvas) {
   const area = canvas.parentElement;
