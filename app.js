@@ -4,7 +4,7 @@
    validation.json (sample checks) and, on demand, evidence.json (the quoted passage behind each tag).
    Nothing is typed in: the HTML only holds fallbacks for readers without JavaScript. */
 (async function () {
-  const VER = '?v=2026-12-11l';
+  const VER = '?v=2026-12-11m';
   const $ = s => document.querySelector(s);
   const $$ = s => [...document.querySelectorAll(s)];
   const fmt = n => Number(n).toLocaleString('en-US');
@@ -320,10 +320,10 @@
       vt.map(v => `<tr><td>${esc(TI[v.id].name)}</td><td>${v.yes}/${v.judged}<span class="meterc"><i style="width:${(100 * v.yes) / Math.max(1, v.judged)}%"></i></span></td><td>${v.gold_tp + v.gold_fn ? `${v.gold_fn} of ${v.gold_tp + v.gold_fn}` : '–'}</td></tr>`).join('') + '</tbody>';
   }
   /* n8n discovery run: capture.json gains Qwen's findings when the MacBook publisher pushes a finished run */
-  function n8nBlock(cap) {
+  function n8nBlock(cap, help) {
     const d = cap && cap.analysis_run && cap.discovery && Array.isArray(cap.discovery.findings) ? cap.discovery : null;
     if (!d) {
-      $('#n8nCheck').innerHTML = '<h4>1 · n8n discovery run (MacBook)</h4><p class="note">Still running. n8n sends each answer chunk to Qwen 2.5 7B through LiteLLM and keeps every buying phrase it names. When the run finishes, its publisher pushes the results to capture.json and this box fills in on its own: how many of Qwen’s phrases fall under the 23 themes, and which ones do not.</p>';
+      $('#n8nCheck').innerHTML = '<h4>1 · n8n discovery run (MacBook + Mac mini)</h4><p class="note">Still running, on two machines. n8n on the MacBook sends each answer chunk to Qwen 2.5 7B through LiteLLM and keeps every buying phrase it names. To finish sooner, the same model file on the Mac mini reads the queue from the other end, with the same prompt and the same word-for-word check, and saves into the same database (analysis/n8n_helper.py). When every chunk has a result, n8n proves nothing was skipped, its publisher pushes the results to capture.json and this box fills in on its own: how many of Qwen’s phrases fall under the 23 themes, and which ones do not.</p>';
       return;
     }
     const tests = T.flatMap(t => [rx[t.id] && new RegExp(rx[t.id].source, 'i'), t.aliases && new RegExp(t.aliases, 'i')]).filter(Boolean);   // rule or short alias, as in qwen_summary.py
@@ -342,11 +342,13 @@
       else if (brandRx.some(r => r.test(ph))) named++;
       else { const k = ph.toLowerCase().replace(/\s+/g, ' ').slice(0, 60); miss[k] = (miss[k] || 0) + 1; }
     }
-    $('#n8nCheck').innerHTML = `<h4>1 · n8n discovery run (MacBook)</h4><p class="note">Qwen 2.5 7B, called by n8n through LiteLLM, read ${fmt(d.chunks)} chunks of ${fmt(d.answers)} answers and named ${fmt(phrases.length)} buying phrases found word for word in the text. <b>${pct(covered, phrases.length)}%</b> fall under one of the ${T.length} themes and <b>${pct(named, phrases.length)}%</b> are brand, product or store names, which the Brands section counts. The rest is a long tail: no other phrase was named more than ${fmt(ranked(miss)[0]?.[1] || 0)} times. The most frequent of those:</p>
+    const helper = help && help.chunks ? ` The Mac mini read ${fmt(help.chunks)} of those chunks with the same model file, prompt and check, to finish sooner${help.test_chunks ? `; on ${fmt(help.test_chunks)} chunks read on both machines, ${fmt(help.test_identical)} came back identical and ${fmt(help.test_phrases_shared)} of the MacBook’s ${fmt(help.test_phrases_macbook)} phrases were named by both, since the same model on a different chip can word a phrase differently` : ''}.` : '';
+    $('#n8nCheck').innerHTML = `<h4>1 · n8n discovery run (MacBook${help && help.chunks ? ' + Mac mini' : ''})</h4><p class="note">Qwen 2.5 7B, called by n8n through LiteLLM, read ${fmt(d.chunks)} chunks of ${fmt(d.answers)} answers and named ${fmt(phrases.length)} buying phrases found word for word in the text.${helper} <b>${pct(covered, phrases.length)}%</b> fall under one of the ${T.length} themes and <b>${pct(named, phrases.length)}%</b> are brand, product or store names, which the Brands section counts. The rest is a long tail: no other phrase was named more than ${fmt(ranked(miss)[0]?.[1] || 0)} times. The most frequent of those:</p>
       <ul class="cross">${ranked(miss).slice(0, 12).map(([k, n]) => `<li><span>${esc(k)}</span><span>${fmt(n)}</span></li>`).join('')}</ul>`;
   }
   n8nBlock(null);
-  const loadCapture = () => fetch('capture.json' + VER).then(r => r.json()).then(n8nBlock).catch(() => {});
+  const loadCapture = () => Promise.all([fetch('capture.json' + VER).then(r => r.json()),
+    fetch('helper.json' + VER).then(r => (r.ok ? r.json() : null)).catch(() => null)]).then(([c, h]) => n8nBlock(c, h)).catch(() => {});
   if (QW) {
     $('#crossCheck').innerHTML = `<h4>2 · Second local-model pass (Mac mini)</h4><p class="note">${esc(QW.summary)}</p><ul class="cross">${QW.uncovered.slice(0, 16).map(([s, n]) => `<li><span>${esc(s)}</span><span>${n}</span></li>`).join('')}</ul>`;
   } else {

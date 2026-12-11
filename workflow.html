@@ -8,8 +8,8 @@
 <link rel="icon" href="favicon.svg?v=1" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png?v=1" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=1">
-<link rel="stylesheet" href="style.css?v=2026-12-11l">
-<script defer src="scroll.js?v=2026-12-11l"></script>
+<link rel="stylesheet" href="style.css?v=2026-12-11m">
+<script defer src="scroll.js?v=2026-12-11m"></script>
 <style>
   .wf{max-width:62rem}
   .wf ol.run{list-style:none;margin:0 0 56px;padding:0;counter-reset:s}
@@ -38,13 +38,13 @@
 <section class="paper wf">
   <p class="eyebrow">How the pipeline runs</p>
   <h1>From four files to one dashboard.</h1>
-  <p class="dek">Two machines, one site. The MacBook runs the n8n discovery pass, where a local model reads every answer chunk by chunk. The Mac mini runs the counting build in Python. GitHub publishes the page and its data, and the browser computes every number.</p>
+  <p class="dek">Two machines, one site. The MacBook runs the n8n discovery pass, where a local model reads every answer chunk by chunk; for this capture the Mac mini read part of that queue too, to finish sooner. The Mac mini also runs the counting build in Python. GitHub publishes the page and its data, and the browser computes every number.</p>
 
   <h3>The stack, bottom to top</h3>
   <ol class="stack">
     <li><b>Data</b><span>Four CSV files from the exercise page: questions, answers, cited links and Reddit threads.</span></li>
     <li class="up">↑ read by both stages</li>
-    <li><b>Stage 1 · MacBook</b><span><strong>Ollama</strong> runs Qwen 2.5 7B locally. <strong>LiteLLM</strong> puts a standard chat API in front of it. <strong>n8n</strong> runs the 17-step discovery workflow and stores every chunk, phrase and checkpoint in <strong>PostgreSQL</strong>. When a full run finishes, <strong>publish.py</strong> writes the results into <code>capture.json</code> and pushes it to GitHub.</span></li>
+    <li><b>Stage 1 · MacBook</b><span><strong>Ollama</strong> runs Qwen 2.5 7B locally. <strong>LiteLLM</strong> puts a standard chat API in front of it. <strong>n8n</strong> runs the 17-step discovery workflow and stores every chunk, phrase and checkpoint in <strong>PostgreSQL</strong>. When a full run finishes, <strong>publish.py</strong> writes the results into <code>capture.json</code> and pushes it to GitHub. For this capture, <strong>analysis/n8n_helper.py</strong> on the Mac mini also read chunks from the other end of the same queue, with the same model file, prompt and word-for-word check, saving into the same database; n8n’s coverage proof covers both.</span></li>
     <li><b>Stage 2 · Mac mini</b><span><strong>analysis/build.py</strong> (plain Python, no model) reads every answer in full and tags themes, brands, cited sites, Reddit threads and asks, writing <code>atlas.json</code> and <code>evidence.json</code>. Sample checks write <code>validation.json</code>. A second Qwen pass in Ollama writes <code>qwen.json</code>.</span></li>
     <li class="up">↑ git push</li>
     <li><b>Publish</b><span>The “Publish Mattress Atlas” GitHub Action copies the page and the JSON files to GitHub Pages.</span></li>
@@ -63,7 +63,8 @@
       <li><b>07–08 Prepare the text.</b> Adds 160 characters of context on each side and asks for the distinct mattress-buying subjects, each as an exact phrase copied from the chunk.</li>
       <li><b>09 Discover buying subjects.</b> Calls LiteLLM, which passes the request to Qwen 2.5 7B in Ollama (temperature 0, strict JSON).</li>
       <li><b>10 Check every proposed phrase.</b> Keeps a phrase only if it really appears in the chunk. Anything else goes to review.</li>
-      <li><b>11 Checkpoint this chunk.</b> Saves the result in PostgreSQL.</li></ul></li>
+      <li><b>11 Checkpoint this chunk.</b> Saves the result in PostgreSQL.</li>
+      <li><b>Mac mini helper (outside n8n).</b> <code>analysis/n8n_helper.py</code> repeats steps 07–11 on the Mac mini, from the end of the queue. A chunk either machine saved first is never overwritten. Every chunk it saved, and a re-read of chunks the MacBook saved, are logged in <code>analysis/</code>.</li></ul></li>
     <li><h2>Prove nothing was skipped (steps 12–13)</h2><ul class="nodes">
       <li><b>12 Prove full source coverage.</b> Checks that the chunks join back to each full answer and that every chunk has a result.</li>
       <li><b>13 Require complete discovery.</b> Stops the run if anything is missing.</li></ul></li>
@@ -93,6 +94,7 @@ python3 analysis/qwen_summary.py</pre><p>The same Qwen 2.5 7B, in Ollama on the 
       <tr><td>atlas.json</td><td>build.py</td><td>One row per kept answer: question, engine, themes, brands, cited sites, Reddit threads, and whether it asks the shopper back. Plus totals and the worked example.</td></tr>
       <tr><td>evidence.json</td><td>build.py</td><td>For every answer, the quoted passage behind each theme and brand tag.</td></tr>
       <tr><td>validation.json</td><td>score.py</td><td>Sample-check results per theme, for asks and for brand mentions.</td></tr>
+      <tr><td>helper.json</td><td>n8n_helper.py</td><td>How many chunks the Mac mini read, and how often its answers matched the MacBook’s on chunks both read.</td></tr>
       <tr><td>qwen.json</td><td>qwen_summary.py</td><td>What the second Qwen pass found and which subjects no theme covers.</td></tr>
       <tr><td>analysis/themes.py</td><td>by hand</td><td>The 23 themes (name, plain definition, matching phrases) and the brand list.</td></tr>
     </tbody>

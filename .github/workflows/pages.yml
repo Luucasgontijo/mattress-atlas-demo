@@ -28,6 +28,7 @@ jobs:
           cp .nojekyll app.js scroll.js capture.json evaluation.json hanken.woff2 index.html space.woff2 style.css workflow.html workflow.json atlas.json evidence.json validation.json favicon.svg favicon-32.png apple-touch-icon.png site/
           # The local-model cross-check is optional; publish it when present.
           if [ -f qwen.json ]; then cp qwen.json site/; fi
+          if [ -f helper.json ]; then cp helper.json site/; fi
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site
