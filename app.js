@@ -4,7 +4,7 @@
    validation.json (sample checks) and, on demand, evidence.json (the quoted passage behind each tag).
    Nothing is typed in: the HTML only holds fallbacks for readers without JavaScript. */
 (async function () {
-  const VER = '?v=2026-12-11k';
+  const VER = '?v=2026-12-11l';
   const $ = s => document.querySelector(s);
   const $$ = s => [...document.querySelectorAll(s)];
   const fmt = n => Number(n).toLocaleString('en-US');
@@ -328,13 +328,21 @@
     }
     const tests = T.flatMap(t => [rx[t.id] && new RegExp(rx[t.id].source, 'i'), t.aliases && new RegExp(t.aliases, 'i')]).filter(Boolean);   // rule or short alias, as in qwen_summary.py
     const phrases = d.findings.map(f => String(f.quote || '').trim()).filter(Boolean);
+    // Qwen often names a brand or product ("Helix Midnight Luxe") as the subject. Those belong to the
+    // Brands section, so they are counted apart. Names that are also ordinary words count only capitalized.
+    const pat = n => n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/[-\s]+/g, '[-\\s]?');
+    const names = [...A.brands.map(b => b.name), ...Object.keys(A.retail || {})];
+    const common = new Set(['Bear', 'Owl', 'Plank', 'Titan', 'Birch', 'Emma', 'Spindle', 'Cocoon', 'Siena', 'Lull', 'Purple', 'Avocado', 'Big Fig', 'Vaya', 'Layla', 'Puffy']);
+    const brandRx = [new RegExp(`\\b(?:${names.filter(n => !common.has(n)).map(pat).join('|')})\\b`, 'i'),
+      new RegExp(`\\b(?:${names.filter(n => common.has(n)).map(pat).join('|')})\\b`)];
     const miss = {};
-    let covered = 0;
+    let covered = 0, named = 0;
     for (const ph of phrases) {
       if (tests.some(r => r.test(ph))) covered++;
+      else if (brandRx.some(r => r.test(ph))) named++;
       else { const k = ph.toLowerCase().replace(/\s+/g, ' ').slice(0, 60); miss[k] = (miss[k] || 0) + 1; }
     }
-    $('#n8nCheck').innerHTML = `<h4>1 · n8n discovery run (MacBook)</h4><p class="note">Qwen 2.5 7B, called by n8n through LiteLLM, read ${fmt(d.chunks)} chunks of ${fmt(d.answers)} answers and named ${fmt(phrases.length)} buying phrases. <b>${pct(covered, phrases.length)}%</b> of them fall under one of the ${T.length} themes. The most frequent phrases outside the list, with how often Qwen named them:</p>
+    $('#n8nCheck').innerHTML = `<h4>1 · n8n discovery run (MacBook)</h4><p class="note">Qwen 2.5 7B, called by n8n through LiteLLM, read ${fmt(d.chunks)} chunks of ${fmt(d.answers)} answers and named ${fmt(phrases.length)} buying phrases found word for word in the text. <b>${pct(covered, phrases.length)}%</b> fall under one of the ${T.length} themes and <b>${pct(named, phrases.length)}%</b> are brand, product or store names, which the Brands section counts. The rest is a long tail: no other phrase was named more than ${fmt(ranked(miss)[0]?.[1] || 0)} times. The most frequent of those:</p>
       <ul class="cross">${ranked(miss).slice(0, 12).map(([k, n]) => `<li><span>${esc(k)}</span><span>${fmt(n)}</span></li>`).join('')}</ul>`;
   }
   n8nBlock(null);

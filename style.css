@@ -42,7 +42,10 @@ main>section{padding:var(--gap) var(--m)}
 .dark{background:var(--ink);color:var(--paper)}
 .dark .eyebrow{color:var(--citron)}
 /* Dotted dark sections: 28px dot grid, faded at the edges like the OGS contact band. */
-.dotted{position:relative;isolation:isolate}
+.dotted{position:relative;isolation:isolate;overflow:clip}
+/* Pointer glow, as on ogsmedia.com: dots within 130px of the cursor turn citron, fading with distance.
+   A 260px patch follows the cursor (scroll.js sets --dx/--dy/--gx) and its dots sit on the grid below. */
+.dotted:after{content:"";position:absolute;left:0;top:0;width:260px;height:260px;z-index:-1;pointer-events:none;transform:translate(calc(var(--dx,-9999px) - 130px),calc(var(--dy,-9999px) - 130px));background-image:radial-gradient(circle,var(--citron) 2.5px,transparent 2.8px);background-size:28px 28px;background-position:calc(var(--gx,0px) + 130px - var(--dx,0px)) calc(130px - var(--dy,0px));-webkit-mask-image:radial-gradient(circle closest-side,#000,transparent);mask-image:radial-gradient(circle closest-side,#000,transparent)}
 .dotted:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:radial-gradient(circle,#f4efe833 1.5px,transparent 1.8px);background-size:28px 28px;background-position:center top;-webkit-mask-image:linear-gradient(transparent,#000 96px calc(100% - 96px),transparent);mask-image:linear-gradient(transparent,#000 96px calc(100% - 96px),transparent)}
 .big{font-size:var(--s4);line-height:.95;margin:0 0 clamp(28px,3vw,44px);max-width:15ch}
 .statement,.lede{font-family:var(--display);font-size:var(--s3);line-height:1.22;letter-spacing:-.012em;max-width:34ch;margin:0}
@@ -124,8 +127,9 @@ mark{background:var(--citron);color:var(--ink);padding:0 2px}
 .textbtn{display:inline-flex;align-items:center;gap:10px;margin-top:14px;padding:10px 16px;background:transparent;color:inherit;border:1px solid currentColor;font-size:16px}
 .textbtn:hover,.textbtn:focus-visible{background:var(--paper-ink);color:var(--paper);border-color:var(--paper-ink)}
 /* Paged boxes: fixed height, the list scrolls inside, the page buttons stay at the bottom. */
-#themeDetail .quotes,.leadbox #leaderChart{overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
-#themeDetail .quotes{border-bottom:1px solid var(--line)}
+/* The scrollbar sits in a 16px strip to the right of the rows, so it never covers their lines. */
+#themeDetail .quotes,.leadbox #leaderChart{overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;margin-right:-16px;padding-right:16px}
+#quotePager{border-top:1px solid var(--line);padding-top:14px}
 @media (min-width:1001px){
   .theme-layout{align-items:stretch}
   #themeDetail{position:relative;top:auto;contain:size;display:flex;flex-direction:column}

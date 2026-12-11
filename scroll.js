@@ -4,7 +4,8 @@
       covers 10% of the distance left (the same easing as Lenis with lerp 0.1, which ogsmedia.com
       uses). Touch, keyboard, scrollbar and links keep the browser's own scrolling, and so does
       anyone who has asked their system for reduced motion. A list that scrolls on its own (the
-      theme quotes, the brand leaders) scrolls first; the page takes over at its end. */
+      theme quotes, the brand leaders) scrolls first; the page takes over at its end.
+   3. On dotted backgrounds the dots near the pointer light up citron, as on ogsmedia.com (mouse only). */
 (() => {
   const root = document.documentElement;
   const maxScroll = () => Math.max(0, root.scrollHeight - innerHeight);
@@ -21,7 +22,32 @@
   addEventListener('load', queuePaint);
   paint();
 
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const fields = [...document.querySelectorAll('.dotted')];
+  if (!reduced && fields.length && matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    const inView = new Set();
+    const io = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) inView.add(e.target);
+      else { inView.delete(e.target); e.target.style.setProperty('--dx', '-9999px'); }
+    }));
+    fields.forEach(f => io.observe(f));
+    let px = -9999, py = -9999, queued = false;
+    const light = () => {
+      queued = false;
+      for (const f of inView) {
+        const r = f.getBoundingClientRect();
+        f.style.setProperty('--dx', (px - r.left).toFixed(1) + 'px');
+        f.style.setProperty('--dy', (py - r.top).toFixed(1) + 'px');
+        f.style.setProperty('--gx', (r.width / 2 - 14).toFixed(1) + 'px'); // grid is centred: dots at width/2 + k*28
+      }
+    };
+    const queueLight = () => { if (!queued) { queued = true; requestAnimationFrame(light); } };
+    addEventListener('pointermove', e => { if (e.pointerType === 'mouse' || e.pointerType === 'pen') { px = e.clientX; py = e.clientY; queueLight(); } }, { passive: true });
+    addEventListener('scroll', queueLight, { passive: true });
+    document.documentElement.addEventListener('mouseleave', () => { px = py = -9999; queueLight(); });
+  }
+
+  if (reduced) return;
 
   let target = scrollY, current = scrollY, written = scrollY, last = 0, raf = 0;
   const stop = () => { cancelAnimationFrame(raf); raf = 0; };
