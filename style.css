@@ -119,8 +119,15 @@ select{display:block;font:16px var(--body);padding:9px 12px;margin-top:4px;backg
 .quotes blockquote{margin:0;padding:2px 0 2px 14px;border-left:3px solid var(--coral);font-size:16px;line-height:1.5}
 mark{background:var(--citron);color:var(--ink);padding:0 2px}
 .dark mark{background:transparent;color:var(--citron);text-decoration:underline 2px;text-underline-offset:4px;padding:0}
-.textbtn,#moreQuotes{display:inline-flex;align-items:center;gap:10px;margin-top:14px;padding:10px 16px;background:transparent;color:inherit;border:1px solid currentColor;font-size:16px}
-.textbtn:hover,#moreQuotes:hover,.textbtn:focus-visible,#moreQuotes:focus-visible{background:var(--paper-ink);color:var(--paper);border-color:var(--paper-ink)}
+.textbtn{display:inline-flex;align-items:center;gap:10px;margin-top:14px;padding:10px 16px;background:transparent;color:inherit;border:1px solid currentColor;font-size:16px}
+.textbtn:hover,.textbtn:focus-visible{background:var(--paper-ink);color:var(--paper);border-color:var(--paper-ink)}
+.pager{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin-top:16px}
+.pager button{min-width:36px;height:36px;padding:0 8px;background:transparent;color:var(--paper-ink);border:1px solid var(--line);font:500 14px/1 var(--mono)}
+.pager button:hover:not(:disabled),.pager button:focus-visible{background:var(--paper-ink);color:var(--paper);border-color:var(--paper-ink)}
+.pager button[aria-current=page],.pager button[aria-current=page]:hover{background:var(--paper-ink);color:var(--citron);border-color:var(--paper-ink);cursor:default}
+.pager button:disabled{opacity:.3;cursor:default}
+.pager .gap{min-width:18px;text-align:center;font:14px var(--mono);color:var(--mute-ink)}
+.pager .info{margin-left:10px;font:12px/1.4 var(--mono);color:var(--mute-ink)}
 details{border-top:1px solid var(--line);padding:14px 0;margin-top:10px}
 .dark details{border-color:var(--line-dark)}
 summary{cursor:pointer;font-weight:600;font-size:16px}
@@ -155,7 +162,7 @@ summary{cursor:pointer;font-weight:600;font-size:16px}
 .brandrow small{font:12px var(--mono);color:var(--mute-ink);text-align:right;white-space:nowrap}
 .leadrow{display:grid;grid-template-columns:minmax(9em,13em) 1fr;align-items:center;gap:14px;padding:7px 0;border-top:1px solid var(--line);font-size:15px}
 .leadrow small{display:block;font:12px var(--mono);color:var(--mute-ink)}
-.leadrow .pair{display:grid;gap:3px}
+.leadrow .pair{display:grid;grid-template-columns:minmax(0,1fr) 10.5rem;align-items:center;column-gap:10px;row-gap:5px}
 .leadrow .pair .track{height:8px}
 .leadrow .pair .lead1 i{background:var(--paper-ink)}
 .leadrow .pair .lead2 i{background:#a8a197}

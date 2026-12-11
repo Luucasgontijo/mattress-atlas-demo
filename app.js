@@ -4,7 +4,7 @@
    validation.json (sample checks) and, on demand, evidence.json (the quoted passage behind each tag).
    Nothing is typed in: the HTML only holds fallbacks for readers without JavaScript. */
 (async function () {
-  const VER = '?v=2026-12-11h';
+  const VER = '?v=2026-12-11i';
   const $ = s => document.querySelector(s);
   const $$ = s => [...document.querySelectorAll(s)];
   const fmt = n => Number(n).toLocaleString('en-US');
@@ -118,10 +118,31 @@
       return `<button class="trow" role="listitem" data-id="${s.t.id}" aria-pressed="${s.t.id === current}" aria-label="${esc(s.t.name)}: ${share}% of answers, ${fmt(s.n)} answers">
         <span class="tname">${esc(s.t.name)}</span><span class="track"><i style="width:${share}%"></i>${ticks}</span><span class="tval">${Math.round(share)}%</span></button>`;
     }).join('');
-    for (const b of $$('#themeChart .trow')) b.addEventListener('click', () => { current = b.dataset.id; renderThemes(); if (matchMedia('(max-width:1000px)').matches) $('#themeDetail').scrollIntoView({ block: 'start' }); });
+    for (const b of $$('#themeChart .trow')) b.addEventListener('click', () => { current = b.dataset.id; quotePage = 1; renderThemes(); if (matchMedia('(max-width:1000px)').matches) $('#themeDetail').scrollIntoView({ block: 'start' }); });
     renderDetail(sub, stats);
   }
-  let quoteLimit = 5;
+  /* Numbered pages: first, last and the pages around the current one, so a list never grows. */
+  function pager(nav, page, pages, go, info) {
+    nav.hidden = pages <= 1;
+    if (pages <= 1) { nav.innerHTML = ''; return; }
+    const keep = new Set([1, pages, page - 1, page, page + 1]);
+    if (page <= 3) [2, 3, 4].forEach(n => keep.add(n));
+    if (page >= pages - 2) [pages - 1, pages - 2, pages - 3].forEach(n => keep.add(n));
+    const nums = [...keep].filter(n => n >= 1 && n <= pages).sort((a, b) => a - b);
+    const btn = (n, k, label, text) => `<button type="button" data-p="${n}" data-k="${k}" aria-label="${label}"${k === 'num' && n === page ? ' aria-current="page"' : ''}${n < 1 || n > pages ? ' disabled' : ''}>${text}</button>`;
+    let html = btn(page - 1, 'prev', 'Previous page', '‹'), last = 0;
+    for (const n of nums) { if (n - last > 1) html += '<span class="gap" aria-hidden="true">…</span>'; html += btn(n, 'num', `Page ${n} of ${pages}`, n); last = n; }
+    nav.innerHTML = html + btn(page + 1, 'next', 'Next page', '›') + `<span class="info">${info}</span>`;
+    nav.onclick = e => {
+      const b = e.target.closest('button[data-p]');
+      if (!b || b.disabled) return;
+      const k = b.dataset.k;
+      go(+b.dataset.p);
+      const again = (k !== 'num' && nav.querySelector(`[data-k="${k}"]:not([disabled])`)) || nav.querySelector('[aria-current="page"]');
+      if (again) again.focus({ preventScroll: true });
+    };
+  }
+  let quotePage = 1;
   async function renderDetail(sub, stats) {
     const t = TI[current];
     const s = stats.find(x => x.t.id === current);
@@ -147,7 +168,7 @@
       </div>
       <p class="check">${v && v.judged ? `Sample check: <b>${v.yes} of ${v.judged}</b> random matches confirmed by a reviewer.` : ''} ${brandLine}</p>
       <ol class="quotes" id="quoteList"><li class="who">Loading quotes…</li></ol>
-      <button type="button" id="moreQuotes" hidden>Show more quotes</button>
+      <nav class="pager" id="quotePager" aria-label="Quote pages" hidden></nav>
       <details><summary>How this theme is matched</summary>
         <p class="note">An answer counts once if any of these phrases appears in its text (case ignored, whole words). Headings the answers themselves use for it: ${t.labels.slice(0, 6).map(l => '“' + esc(l[0]) + '”').join(', ') || 'none common'}.</p>
         <ul class="patterns">${t.patterns.map(p => `<li>${esc(p)}</li>`).join('')}</ul>
@@ -160,19 +181,23 @@
     const hash = s => { let h = 0; for (const ch of s) h = (h * 31 + ch.charCodeAt(0)) | 0; return h; };
     const good = r => { const x = ev[r.q + '|' + r.e]?.[t.id] || ''; return x.includes('|') || x.split(' ').length < 8 ? 0 : 1; };
     hits.sort((a, b) => (good(b) - good(a)) || (Q[b.q][1] - Q[a.q][1]) || (hash(a.q + a.e) - hash(b.q + b.e)));
-    const show = hits.slice(0, quoteLimit);
-    list.innerHTML = show.map(r => {
+    const per = 5, pages = Math.ceil(hits.length / per), nav = $('#quotePager');
+    const quote = r => {
       const text = ev[r.q + '|' + r.e]?.[t.id] || '';
       const hi = rx[t.id] ? esc(text).replace(new RegExp(rx[t.id].source, 'gi'), m => `<mark>${m}</mark>`) : esc(text);
       return `<li><p class="who">${ENGINE[r.e]} · ${Q[r.q][1] ? 'asked by a real person' : 'model-written question'}</p><p class="q">${esc(Q[r.q][0])}</p><blockquote>${hi}</blockquote></li>`;
-    }).join('');
-    const more = $('#moreQuotes');
-    more.hidden = hits.length <= quoteLimit;
-    more.textContent = `Show more quotes (${fmt(hits.length - quoteLimit)} left)`;
-    more.onclick = () => { quoteLimit += 5; renderDetail(sub, stats); };
+    };
+    const show = p => {
+      quotePage = Math.min(Math.max(1, p), Math.max(1, pages));
+      const from = (quotePage - 1) * per;
+      list.innerHTML = hits.slice(from, from + per).map(quote).join('') || '<li class="who">No answer in this view raises this theme.</li>';
+      pager(nav, quotePage, pages, go, `Quotes ${fmt(from + 1)}–${fmt(Math.min(from + per, hits.length))} of ${fmt(hits.length)}`);
+    };
+    const go = p => { const above = list.getBoundingClientRect().top < 72; show(p); if (above) list.scrollIntoView({ block: 'start' }); };
+    show(quotePage);
   }
-  fEngine.addEventListener('change', () => { quoteLimit = 5; renderThemes(); });
-  fSource.addEventListener('change', () => { quoteLimit = 5; renderThemes(); });
+  fEngine.addEventListener('change', () => { quotePage = 1; renderThemes(); });
+  fSource.addEventListener('change', () => { quotePage = 1; renderThemes(); });
   renderThemes();
 
   /* ---------- 02 asks ---------- */
@@ -202,11 +227,23 @@
     }).join('');
     const list = themeBrand.filter(x => x.n >= MIN_THEME && x.lead[1]).sort((a, b) => b.n - a.n);
     const maxShare = Math.max(...list.map(x => x.lead[1] / x.n));
-    $('#leaderChart').innerHTML = list.map(x => `<div class="leadrow">
+    const leadRow = x => `<div class="leadrow">
         <span>${esc(x.name)}<small>${fmt(x.n)} answers</small></span>
         <span class="pair"><span class="track lead1"><i style="width:${(100 * x.lead[1] / x.n) / maxShare}%"></i></span><span><b>${esc(x.lead[0])}</b> ${pct1(x.lead[1], x.n)}%</span>
-        <span class="track lead2"><i style="width:${(100 * x.second[1] / x.n) / maxShare}%"></i></span><span>${esc(x.second[0])} ${pct1(x.second[1], x.n)}%</span></span></div>`).join('') +
-      `<p class="note">${themeBrand.filter(x => x.n < MIN_THEME).map(x => x.name).join(', ')} have fewer than ${MIN_THEME} answers to questions without a brand and are left out.</p>`;
+        <span class="track lead2"><i style="width:${(100 * x.second[1] / x.n) / maxShare}%"></i></span><span>${esc(x.second[0])} ${pct1(x.second[1], x.n)}%</span></span></div>`;
+    const LEAD_PER = 7, leadPages = Math.ceil(list.length / LEAD_PER);
+    let leadMin = 0; // tallest page so far, so the page buttons stay put on a shorter last page
+    addEventListener('resize', () => { leadMin = 0; }, { passive: true });
+    const showLead = p => {
+      const from = (p - 1) * LEAD_PER, chart = $('#leaderChart');
+      chart.innerHTML = list.slice(from, from + LEAD_PER).map(leadRow).join('');
+      chart.style.minHeight = '';
+      leadMin = Math.max(leadMin, chart.offsetHeight);
+      chart.style.minHeight = leadMin + 'px';
+      pager($('#leaderPager'), p, leadPages, showLead, `Subjects ${from + 1}–${Math.min(from + LEAD_PER, list.length)} of ${list.length}, largest first`);
+    };
+    showLead(1);
+    $('#leaderNote').textContent = `${themeBrand.filter(x => x.n < MIN_THEME).map(x => x.name).join(', ')} have fewer than ${MIN_THEME} answers to questions without a brand and are left out.`;
     const pages = A.own_sites.flatMap(o => o.pages.map(([title, n]) => [title, n, o.site])).sort((a, b) => b[1] - a[1]).slice(0, 8);
     $('#sitePages').innerHTML = pages.map(([title, n, site]) => `<li><span>${esc(title)}<small>${esc(site)}</small></span><b>${n}</b></li>`).join('');
     $('#ownTable').innerHTML = '<thead><tr><th>Brand site</th><th>Cited in</th><th>Brand named</th></tr></thead><tbody>' +
@@ -253,7 +290,7 @@
     $('#stepCount').innerHTML = `<p class="bignum">${fmt(pos)}</p><p>answers out of ${fmt(rows.length)} bring up sleeping position, counted once per answer. This one is among them.</p>
       <p>The question asked about firmness and said nothing about how anyone sleeps. Of the ${fmt(firmQ.length)} answers to firmness questions like that, <b>${fmt(firmPos)} (${pct(firmPos, firmQ.length)}%)</b> bring up sleeping position anyway.</p>
       <button type="button" class="textbtn" id="openPosition">Open Sleeping position in the theme list</button>`;
-    $('#openPosition').onclick = () => { current = 'position'; fEngine.value = 'all'; fSource.value = 'all'; renderThemes(); $('#themes').scrollIntoView(); };
+    $('#openPosition').onclick = () => { current = 'position'; quotePage = 1; fEngine.value = 'all'; fSource.value = 'all'; renderThemes(); $('#themes').scrollIntoView(); };
   }
   for (const b of $$('.trace-tabs button')) b.addEventListener('click', () => renderTrace(b.dataset.e));
   renderTrace('c');
