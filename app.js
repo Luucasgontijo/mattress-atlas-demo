@@ -66,7 +66,7 @@ function evidence(){
 }
 function reset(){limit=5;el('kind').value='introduced';syncMenus();chart();evidence();}
 async function load(){
-  const response=await fetch('capture.json');if(!response.ok)throw Error(response.status);
+  const response=await fetch('capture.json',{cache:'no-cache'});if(!response.ok)throw Error(response.status);
   D=await response.json();Q=D.questions;A=D.answers.filter(r=>r[2]==='kept');
   hero=A.filter(r=>Q[r[0]][1]&&Q[r[0]][2].includes('Firmness'));
   const eligible=hero.filter(r=>!Q[r[0]][2].includes('Sleeping position'));
@@ -80,7 +80,15 @@ async function load(){
   el('kind').onchange=()=>{limit=5;evidence();};
   const missing=D.answers.filter(r=>r[2]==='missing answer').length;
   el('notes').innerHTML='<p><b>Coverage.</b> '+number(Object.keys(Q).length)+' questions and '+number(D.answers.length)+' answer records. We kept '+number(A.length)+' after excluding '+missing+' unavailable answers and '+(D.answers.length-missing-A.length)+' without a mattress-context match in the question or opening answer text.</p><p><b>Counting.</b> Each engine answer counts once per theme. The base excludes questions that explicitly name that theme. Asked counts use distinct questions with a kept answer in the selected group. Human-sourced and model-written questions can be explored separately.</p><p><b>Interpretation.</b> Phrase rules measure observable mentions in substantive lines. They can miss paraphrases and count passing references. Citations and brands belong to the whole answer. A mention alone cannot establish endorsement, source influence or sales impact. This US snapshot covers November 8–9, 2026.</p>';
-  el('rules').innerHTML='<p>Qwen2.5 7B read '+D.discovery.sample+' sampled answer openings on the MacBook. '+D.discovery.findings.length+' findings passed exact quote verification. Recurrent headings and sampled passages informed the reviewed phrase rules. The rules run across the full capture and discard headings shorter than six words and question-ending passages.</p><h3>Local discovery examples</h3>'+D.discovery.findings.map(x=>'<p><b>'+esc(x.theme)+'</b> · '+esc(x.quote)+'<br><code>'+esc(x.row)+'</code></p>').join('')+'<h3>Theme dictionary</h3>'+Object.entries(D.rules).map(([name,pattern])=>'<p><b>'+esc(name)+'</b><br><code>'+esc(pattern)+'</code></p>').join('');
+  if(D.analysis_run){
+    const completed=new Intl.DateTimeFormat('en-US',{dateStyle:'medium',timeStyle:'short',timeZone:'America/Sao_Paulo'}).format(new Date(D.analysis_run.created_at));
+    el('notes').insertAdjacentHTML('afterbegin','<p><b>Latest full analysis.</b> '+esc(completed)+' (São Paulo) · n8n run '+esc(D.analysis_run.run_id)+'.</p>');
+    const discovery=D.discovery;
+    el('rules').innerHTML='<p>Qwen2.5 7B processed '+number(discovery.chunks)+' chunks covering '+number(discovery.answers)+' answers. '+number(discovery.findings.length)+' chunk-level quotes passed the exact-text check. The chart uses the reviewed theme rules below.</p><h3>Examples from full-text discovery</h3>'+discovery.findings.slice(0,12).map(x=>'<p>'+esc(x.quote)+'<br><code>'+esc(x.row)+'</code></p>').join('')+'<p><a href="capture.json" download>Download all verified quotes with the indexed capture</a>.</p>';
+  }else{
+    el('rules').innerHTML='<p>Qwen2.5 7B read '+D.discovery.sample+' sampled answer openings on the MacBook. '+D.discovery.findings.length+' findings passed exact quote verification. Recurrent headings and sampled passages informed the reviewed phrase rules. The rules run across the full capture and discard headings shorter than six words and question-ending passages.</p><h3>Local discovery examples</h3>'+D.discovery.findings.map(x=>'<p><b>'+esc(x.theme)+'</b> · '+esc(x.quote)+'<br><code>'+esc(x.row)+'</code></p>').join('');
+  }
+  el('rules').insertAdjacentHTML('beforeend','<h3>Theme dictionary</h3>'+Object.entries(D.rules).map(([name,pattern])=>'<p><b>'+esc(name)+'</b><br><code>'+esc(pattern)+'</code></p>').join(''));
   reset();
   const evalResp=await fetch('evaluation.json');if(evalResp.ok){
     const audit=await evalResp.json();
